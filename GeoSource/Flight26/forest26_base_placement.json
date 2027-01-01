@@ -1,0 +1,3709 @@
+{
+  "status": "SOURCE_ONLY_F26_PROPOSAL_GUARDED",
+  "source_archive_sha256": "f47990ce30b2a5ff085706299bb5527d53c63a5f6adab2400c951a1111cd14fb",
+  "version": "Flight26",
+  "phase": "base",
+  "old_map_sha256": "a0bbb23d6cdba16e7d5d32f77d8acffd6d0dec6a95476712b2d05b62a0c6301b",
+  "source_hashes": {
+    "Review13\\far_foliage\\far_cards_manifest.json": "2265da352809435d2eef84c5a10f319a5b7dfd791acb579153405332e3724e54",
+    "Review11\\real_trees_assets\\tree_manifest.json": "b30b71f3364ec8d20e80c15099452ffb0f80c97960b6f5e86801e3df85e55cdf",
+    "ReviewVisual23\\foliage\\tevy_decode\\native_fbx\\native_manifest.json": "f479f756e6a7609b8b808949ae0363c1a8e19bc8e906223db08b7a0828a06d3e",
+    "GeoSource\\Flight26\\geometry_manifest.json": "4fee5fb3691a544587659b829da2de9deae5c732c8672701043091b25e6c9b2e",
+    "GeoSource\\Flight26\\foliage23_placement.json": "06b6373f3b05230dd061296e619decfe28e49218e95d820eac20457d5df23d7c",
+    "GeoSource\\Flight26\\foliage24_placement.json": "cf2f2ff09512552cd820b75b83d8537f6d7be0792e1d77f8f51e9a28fd6c325b",
+    "GeoSource\\Flight26\\foliage25_placement.json": "3ac54fa65bd3dc50bd1cdfc48b547f18e815a19348fc8b8f7cee6e1e12a6c248",
+    "GeoSource\\Flight26\\Relief10_00.mesh.json": "b4779c19027fbf14f2aad74a263e326fd76006f303d81236cb8b07bc11469351",
+    "GeoSource\\Flight26\\Relief10_01.mesh.json": "543c63c2d71af7da4a5f4182b377a3a0fa4a1e77a70a1ee88b8811ec85d3c599",
+    "GeoSource\\Flight26\\Relief10_10.mesh.json": "b52867745f529a5b62d0d011fbbbc00b03ac7dd649a2fabb2a44ec676179319a",
+    "GeoSource\\Flight26\\Relief10_11.mesh.json": "12e1d8ab011d55cf6d405a77aa0865d9efa9ef96ee811053b1b06c354a3ab36a",
+    "GeoSource\\fbx\\Terrain_00_00.fbx": "a7006fd90e9c6653abcae17c3a683b745de3ce5b32f04fd9a1e91744fc58c6f4",
+    "GeoSource\\fbx\\Terrain_00_01.fbx": "2211a44e874fef9e351736181948030903b0853b5ba3f2a9295d3adc1f2e2fe9",
+    "GeoSource\\fbx\\Terrain_00_02.fbx": "31c10441a6e9ebc81bf91b2674006d677dd9a92043ef092ea89519a9842e8c50",
+    "GeoSource\\fbx\\Terrain_00_03.fbx": "448f15958ea1f3514996865f6707e29a83d6096a8951963504aa03f0db78f9b2",
+    "GeoSource\\fbx\\Terrain_01_00.fbx": "9e763d887c7259f4687b7dea702048f78ca697a1a1213b0127b1557a1e61654f",
+    "GeoSource\\fbx\\Terrain_01_03.fbx": "80769cb08b14482ec2532e35a8ffbe96ada661f5d21c1e59398beea73e22b236",
+    "GeoSource\\fbx\\Terrain_02_00.fbx": "dcc6a31435da87b9924bcccb301548298869a761ee5b06f1b89838db8db36a78",
+    "GeoSource\\fbx\\Terrain_02_03.fbx": "06daba28954dea1f7e2ea9c8604d48d26e8353838c6ee4d640fa79d108a6ddf6",
+    "GeoSource\\fbx\\Terrain_03_00.fbx": "8e38d7fd1542d6c9ae416f458486fc4fc9a88cf05cb98e4100b8e07d14a1c42e",
+    "GeoSource\\fbx\\Terrain_03_01.fbx": "09700da60b25a960e97c2db81e42d5b73ec91e4be5da18aaa5b996aaae6c6012",
+    "GeoSource\\fbx\\Terrain_03_02.fbx": "870c114886a71419572148a704800ad4d1dfa45cdc997b84397f176d59d64f45",
+    "GeoSource\\fbx\\Terrain_03_03.fbx": "4c04f60806829527f9ec94c3a65dd7bfafb666893588c815ed42cf3cb6a0cb48",
+    "GeoSource\\fbx\\Asphalt_Roads.fbx": "23cc945039e112394765abf3058f564779af5d30a87b34deca98d487eed9299e",
+    "GeoSource\\fbx\\Track_Roads.fbx": "dea0831cdd2a701ff4642d6592d4557544e1dcc96491a9e7c083eff799f8a321",
+    "GeoSource\\Flight26\\VillageDirt11.mesh.json": "24d735d17a482ab6d0c43827ac34a0cef3fa9a3b6b56b70b3d459deaee83cada",
+    "GeoSource\\Flight26\\StreetSurface10.mesh.json": "be9bbde33b3830eb182b50c94c72ac66c825b1350d283a4dfa0d836c02555087",
+    "GeoSource\\Flight26\\RoadShoulderSkirt16.mesh.json": "89044dd7c6d5b0e69091267a1acb62d23c5cc3a64af73f14c9300a615c7635f1",
+    "GeoSource\\Flight26\\RoadShoulderSkirt23.mesh.json": "b365ebeb259feee6726121c38a2b7ff973fb6992b46d4f4a34bfec396a5c7938",
+    "GeoSource\\Flight26\\RoadShoulderSkirtFullMap25.mesh.json": "091444f4ba75acc82ec3e6919b52e5168df54c195253f3758c69401984f8071a",
+    "GeoSource\\Flight26\\Homes10.mesh.json": "c55aa518342c03a2f6f96d3b6d976932f2fc1a74364cef99030bb0728a4f4c14",
+    "GeoSource\\Flight26\\Fences10.mesh.json": "a8eb0caa073dd691fe6c61df9ec82529786fd4b2fe94d9bd55486512f8fccd89",
+    "GeoSource\\Flight26\\Gardens10.mesh.json": "b1546ba73a3661932aec10b1db0798988edf1e2898ece43fd84af917ab34a60f",
+    "GeoSource\\Flight26\\Ponds10.mesh.json": "5b8e2a3f82afce9567da6907bfc9ad55f7590349bb907ee9b7d8f1cfad71943a",
+    "GeoSource\\Flight26\\UpaBridgeVisual12.mesh.json": "6d56b314ede37126fc7f37cc0fa73a18471a08d806a5be61a96b90981331f6bd",
+    "GeoSource\\Flight26\\UpaWaterVisual13.mesh.json": "56cc06fed05dd8eabbb079719273eeab12bf5413c4cdf914c81c505accec3924",
+    "ReviewVisual25\\integration\\F26_forest_source\\F26_forest_density_all4LOD_PROPOSAL.json": "4de3cb96a9f438200a985a3e31da1ece9af1d598d435a622ca0067c482ef312a",
+    "ReviewVisual25\\integration\\F26_forest_source\\F26_wood_native_mid_SE150k_PROPOSAL.json": "877fa8ef48bde3d3555fe2718cfe03cf478a0d0a18e8eb2338812e5c43a96c8f"
+  },
+  "height_changes": [
+    {
+      "group": "oak_far",
+      "before": [
+        -1471.955,
+        586.034,
+        -3.3,
+        211.3,
+        1.9519787686527545,
+        1.9519787686527545,
+        3.3596170830547503
+      ],
+      "after": [
+        -1471.955,
+        586.034,
+        -3.3,
+        211.3,
+        1.9519787686527545,
+        1.9519787686527545,
+        4.046050793050054
+      ],
+      "terrain": "Terrain_00_01",
+      "source_ground_z_m": -3.2695893453143894,
+      "source_clearance_m": 590.5582674738527,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        -1395.149,
+        786.816,
+        -7.929,
+        103.0,
+        2.3811526764783113,
+        2.3811526764783113,
+        3.1620539105472916
+      ],
+      "after": [
+        -1395.149,
+        786.816,
+        -7.929,
+        103.0,
+        2.3811526764783113,
+        2.3811526764783113,
+        3.8484876205425964
+      ],
+      "terrain": "Terrain_00_00",
+      "source_ground_z_m": -7.899302655574791,
+      "source_clearance_m": 461.7475678887497,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        1358.983,
+        804.358,
+        6.255,
+        3.3,
+        2.2730165910303968,
+        2.2730165910303968,
+        3.0184544953398773
+      ],
+      "after": [
+        1358.983,
+        804.358,
+        6.255,
+        3.3,
+        2.2730165910303968,
+        2.2730165910303968,
+        3.7048882053351817
+      ],
+      "terrain": "Terrain_03_00",
+      "source_ground_z_m": 6.285045559939091,
+      "source_clearance_m": 34.390375342899475,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "birch_far",
+      "before": [
+        1299.082,
+        743.207,
+        4.501,
+        101.4,
+        1.8761421136404481,
+        1.8761421136404481,
+        3.1096852511336315
+      ],
+      "after": [
+        1299.082,
+        743.207,
+        4.501,
+        101.4,
+        1.8761421136404481,
+        1.8761421136404481,
+        3.7406010747515386
+      ],
+      "terrain": "Terrain_03_01",
+      "source_ground_z_m": 4.530722550346583,
+      "source_clearance_m": 112.1932766831695,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "birch_far",
+      "before": [
+        1321.055,
+        620.816,
+        3.278,
+        132.9,
+        2.1757450564770853,
+        2.1757450564770853,
+        3.223178595591511
+      ],
+      "after": [
+        1321.055,
+        620.816,
+        3.278,
+        132.9,
+        2.1757450564770853,
+        2.1757450564770853,
+        3.8540944192094186
+      ],
+      "terrain": "Terrain_03_01",
+      "source_ground_z_m": 3.308202575135353,
+      "source_clearance_m": 179.2513359982561,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "birch_far",
+      "before": [
+        1259.955,
+        761.791,
+        0.273,
+        206.6,
+        2.175584638792467,
+        2.175584638792467,
+        3.222940950631281
+      ],
+      "after": [
+        1259.955,
+        761.791,
+        0.273,
+        206.6,
+        2.175584638792467,
+        2.175584638792467,
+        3.8538567742491883
+      ],
+      "terrain": "Terrain_03_00",
+      "source_ground_z_m": 0.3033661047536836,
+      "source_clearance_m": 68.99885900174661,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        -1350.882,
+        769.397,
+        9.635,
+        160.6,
+        2.4934101009360377,
+        2.4934101009360377,
+        3.3111262617244988
+      ],
+      "after": [
+        -1350.882,
+        769.397,
+        9.635,
+        160.6,
+        2.4934101009360377,
+        2.4934101009360377,
+        3.997559971719803
+      ],
+      "terrain": "Terrain_00_00",
+      "source_ground_z_m": 9.664374055040115,
+      "source_clearance_m": 420.037922036985,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        1366.268,
+        715.038,
+        4.906,
+        144.2,
+        2.4090207783541806,
+        2.4090207783541806,
+        3.199061382343032
+      ],
+      "after": [
+        1366.268,
+        715.038,
+        4.906,
+        144.2,
+        2.4090207783541806,
+        2.4090207783541806,
+        3.8854950923383362
+      ],
+      "terrain": "Terrain_03_01",
+      "source_ground_z_m": 4.935784814827632,
+      "source_clearance_m": 117.43480167271963,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        1366.894,
+        745.969,
+        5.452,
+        41.6,
+        1.7842520550679715,
+        1.7842520550679715,
+        3.0709369286937522
+      ],
+      "after": [
+        1366.894,
+        745.969,
+        5.452,
+        41.6,
+        1.7842520550679715,
+        1.7842520550679715,
+        3.757370638689057
+      ],
+      "terrain": "Terrain_03_01",
+      "source_ground_z_m": 5.481962570751817,
+      "source_clearance_m": 87.1083686039778,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "birch_far",
+      "before": [
+        -1493.714,
+        561.559,
+        -3.566,
+        258.6,
+        1.6141227426286537,
+        1.6141227426286537,
+        2.675390979061852
+      ],
+      "after": [
+        -1493.714,
+        561.559,
+        -3.566,
+        258.6,
+        1.6141227426286537,
+        1.6141227426286537,
+        3.3063068026797593
+      ],
+      "terrain": "Terrain_00_01",
+      "source_ground_z_m": -3.535540572064306,
+      "source_clearance_m": 620.7104145910323,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        1243.812,
+        642.719,
+        1.185,
+        352.3,
+        1.719236968637473,
+        1.719236968637473,
+        2.959037251025158
+      ],
+      "after": [
+        1243.812,
+        642.719,
+        1.185,
+        352.3,
+        1.719236968637473,
+        1.719236968637473,
+        3.645470961020462
+      ],
+      "terrain": "Terrain_03_01",
+      "source_ground_z_m": 1.2151632701443775,
+      "source_clearance_m": 99.49938792624823,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        -1406.015,
+        748.527,
+        -5.094,
+        247.8,
+        2.1939261328897257,
+        2.1939261328897257,
+        2.9134262479195727
+      ],
+      "after": [
+        -1406.015,
+        748.527,
+        -5.094,
+        247.8,
+        2.1939261328897257,
+        2.1939261328897257,
+        3.599859957914877
+      ],
+      "terrain": "Terrain_00_01",
+      "source_ground_z_m": -5.064303181787802,
+      "source_clearance_m": 477.8676859771736,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "birch_far",
+      "before": [
+        1230.408,
+        712.235,
+        -4.95,
+        147.8,
+        1.9325518465958453,
+        1.9325518465958453,
+        2.862908835883723
+      ],
+      "after": [
+        1230.408,
+        712.235,
+        -4.95,
+        147.8,
+        1.9325518465958453,
+        1.9325518465958453,
+        3.4938246595016302
+      ],
+      "terrain": "Terrain_03_01",
+      "source_ground_z_m": -4.91972981452147,
+      "source_clearance_m": 60.55624489312035,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "birch_far",
+      "before": [
+        1284.977,
+        752.287,
+        3.79,
+        206.0,
+        1.953085310226979,
+        1.953085310226979,
+        2.8933273907930874
+      ],
+      "after": [
+        1284.977,
+        752.287,
+        3.79,
+        206.0,
+        1.953085310226979,
+        1.953085310226979,
+        3.5242432144109945
+      ],
+      "terrain": "Terrain_03_00",
+      "source_ground_z_m": 3.819925116043693,
+      "source_clearance_m": 95.76276754892203,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        1355.168,
+        880.889,
+        4.134,
+        134.8,
+        1.6172884293520906,
+        1.6172884293520906,
+        2.783570150831211
+      ],
+      "after": [
+        1355.168,
+        880.889,
+        4.134,
+        134.8,
+        1.6172884293520906,
+        1.6172884293520906,
+        3.470003860826515
+      ],
+      "terrain": "Terrain_03_00",
+      "source_ground_z_m": 4.163557765268013,
+      "source_clearance_m": 33.26639458130333,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        1261.365,
+        684.809,
+        1.593,
+        176.8,
+        1.6920710405045416,
+        1.6920710405045416,
+        2.912281047680064
+      ],
+      "after": [
+        1261.365,
+        684.809,
+        1.593,
+        176.8,
+        1.6920710405045416,
+        1.6920710405045416,
+        3.598714757675368
+      ],
+      "terrain": "Terrain_03_01",
+      "source_ground_z_m": 1.6232106077734711,
+      "source_clearance_m": 99.6424106588275,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        1334.607,
+        637.067,
+        2.879,
+        129.2,
+        1.7750950006411406,
+        1.7750950006411406,
+        3.0551764107122596
+      ],
+      "after": [
+        1334.607,
+        637.067,
+        2.879,
+        129.2,
+        1.7750950006411406,
+        1.7750950006411406,
+        3.7416101207075636
+      ],
+      "terrain": "Terrain_03_01",
+      "source_ground_z_m": 2.9087201208748676,
+      "source_clearance_m": 185.5675566842485,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        1347.593,
+        780.81,
+        5.781,
+        203.7,
+        1.7438083980161356,
+        1.7438083980161356,
+        3.0013279742754952
+      ],
+      "after": [
+        1347.593,
+        780.81,
+        5.781,
+        203.7,
+        1.7438083980161356,
+        1.7438083980161356,
+        3.6877616842707996
+      ],
+      "terrain": "Terrain_03_00",
+      "source_ground_z_m": 5.810815096796687,
+      "source_clearance_m": 60.40455093852133,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "birch_far",
+      "before": [
+        1398.234,
+        809.222,
+        7.011,
+        88.6,
+        1.6434677205077461,
+        1.6434677205077461,
+        2.7240299623467528
+      ],
+      "after": [
+        1398.234,
+        809.222,
+        7.011,
+        88.6,
+        1.6434677205077461,
+        1.6434677205077461,
+        3.35494578596466
+      ],
+      "terrain": "Terrain_03_00",
+      "source_ground_z_m": 7.0408553849565205,
+      "source_clearance_m": 22.268138485167338,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "birch_far",
+      "before": [
+        -1334.128,
+        785.527,
+        9.0,
+        258.1,
+        1.818334455147664,
+        1.818334455147664,
+        2.693705624200382
+      ],
+      "after": [
+        -1334.128,
+        785.527,
+        9.0,
+        258.1,
+        1.818334455147664,
+        1.818334455147664,
+        3.3246214478182887
+      ],
+      "terrain": "Terrain_00_00",
+      "source_ground_z_m": 9.030148170674405,
+      "source_clearance_m": 401.2398565700317,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        -1417.867,
+        751.288,
+        -7.112,
+        100.5,
+        1.6380444193862405,
+        1.6380444193862405,
+        2.81929399158926
+      ],
+      "after": [
+        -1417.867,
+        751.288,
+        -7.112,
+        100.5,
+        1.6380444193862405,
+        1.6380444193862405,
+        3.505727701584564
+      ],
+      "terrain": "Terrain_00_00",
+      "source_ground_z_m": -7.082361687892208,
+      "source_clearance_m": 489.0630657909844,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        -1304.659,
+        825.835,
+        -0.283,
+        264.4,
+        1.7444188683112576,
+        1.7444188683112576,
+        3.0023786754742607
+      ],
+      "after": [
+        -1304.659,
+        825.835,
+        -0.283,
+        264.4,
+        1.7444188683112576,
+        1.7444188683112576,
+        3.6888123854695647
+      ],
+      "terrain": "Terrain_00_00",
+      "source_ground_z_m": -0.25250259888790083,
+      "source_clearance_m": 368.2061282293643,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "birch_far",
+      "before": [
+        -886.706,
+        911.471,
+        0.83,
+        12.6,
+        1.3555294350240632,
+        1.3555294350240632,
+        2.246775370013183
+      ],
+      "after": [
+        -886.706,
+        911.471,
+        0.83,
+        12.6,
+        1.3555294350240632,
+        1.3555294350240632,
+        2.8084692125164787
+      ],
+      "terrain": "Terrain_00_00",
+      "source_ground_z_m": 0.8593834088805745,
+      "source_clearance_m": 32.00685756967182,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        -1437.27,
+        552.502,
+        1.894,
+        58.0,
+        1.819276791473992,
+        1.819276791473992,
+        2.4159103066655727
+      ],
+      "after": [
+        -1437.27,
+        552.502,
+        1.894,
+        58.0,
+        1.819276791473992,
+        1.819276791473992,
+        3.019887883331966
+      ],
+      "terrain": "Terrain_00_01",
+      "source_ground_z_m": 1.9244107527377856,
+      "source_clearance_m": 574.8839616666563,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "birch_far",
+      "before": [
+        -1397.041,
+        558.808,
+        6.382,
+        356.2,
+        1.4978199212804355,
+        1.4978199212804355,
+        2.218890993662017
+      ],
+      "after": [
+        -1397.041,
+        558.808,
+        6.382,
+        356.2,
+        1.4978199212804355,
+        1.4978199212804355,
+        2.7736137420775213
+      ],
+      "terrain": "Terrain_00_01",
+      "source_ground_z_m": 6.41183232140293,
+      "source_clearance_m": 536.8372245114573,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        -1470.272,
+        562.487,
+        -1.622,
+        212.3,
+        1.81594046941843,
+        1.81594046941843,
+        2.4114798346900264
+      ],
+      "after": [
+        -1470.272,
+        562.487,
+        -1.622,
+        212.3,
+        1.81594046941843,
+        1.81594046941843,
+        3.014349793362533
+      ],
+      "terrain": "Terrain_00_01",
+      "source_ground_z_m": -1.5918317153190524,
+      "source_clearance_m": 599.3066729394833,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "birch_far",
+      "before": [
+        -931.063,
+        889.805,
+        -2.868,
+        188.8,
+        1.4466466798872195,
+        1.4466466798872195,
+        2.1430822513488352
+      ],
+      "after": [
+        -931.063,
+        889.805,
+        -2.868,
+        188.8,
+        1.4466466798872195,
+        1.4466466798872195,
+        2.678852814186044
+      ],
+      "terrain": "Terrain_00_00",
+      "source_ground_z_m": -2.8378070200102585,
+      "source_clearance_m": 28.607503954135492,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "birch_far",
+      "before": [
+        -1035.815,
+        865.729,
+        -3.773,
+        18.4,
+        1.442957073141,
+        1.442957073141,
+        2.1376164172635583
+      ],
+      "after": [
+        -1035.815,
+        865.729,
+        -3.773,
+        18.4,
+        1.442957073141,
+        1.442957073141,
+        2.672020521579448
+      ],
+      "terrain": "Terrain_00_00",
+      "source_ground_z_m": -3.742990490923463,
+      "source_clearance_m": 100.46116649423595,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "birch_far",
+      "before": [
+        -1051.973,
+        866.644,
+        -4.951,
+        2.7,
+        1.437342454179362,
+        1.437342454179362,
+        2.1292988436555293
+      ],
+      "after": [
+        -1051.973,
+        866.644,
+        -4.951,
+        2.7,
+        1.437342454179362,
+        1.437342454179362,
+        2.661623554569412
+      ],
+      "terrain": "Terrain_00_00",
+      "source_ground_z_m": -4.9206418657875055,
+      "source_clearance_m": 116.5625827744334,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        -1017.619,
+        859.067,
+        -2.39,
+        0.6,
+        1.7197758925228257,
+        1.7197758925228257,
+        2.2837779953948667
+      ],
+      "after": [
+        -1017.619,
+        859.067,
+        -2.39,
+        0.6,
+        1.7197758925228257,
+        1.7197758925228257,
+        2.8547224942435836
+      ],
+      "terrain": "Terrain_00_00",
+      "source_ground_z_m": -2.360297005657614,
+      "source_clearance_m": 81.49514538335681,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        -1385.259,
+        924.602,
+        -4.421,
+        132.4,
+        1.5900518408330404,
+        1.5900518408330404,
+        2.1115108203456816
+      ],
+      "after": [
+        -1385.259,
+        924.602,
+        -4.421,
+        132.4,
+        1.5900518408330404,
+        1.5900518408330404,
+        2.639388525432102
+      ],
+      "terrain": "Terrain_00_00",
+      "source_ground_z_m": -4.391052900694511,
+      "source_clearance_m": 454.8297243526277,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        900.758,
+        -857.392,
+        -22.772,
+        111.9,
+        1.1275386350904262,
+        1.1275386350904262,
+        1.9406451141210708
+      ],
+      "after": [
+        900.758,
+        -857.392,
+        -22.772,
+        111.9,
+        1.1275386350904262,
+        1.1275386350904262,
+        2.4258063926513387
+      ],
+      "terrain": "Terrain_03_03",
+      "source_ground_z_m": -22.7424363729674,
+      "source_clearance_m": 821.3886185642763,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        -1331.358,
+        935.182,
+        -5.486,
+        340.3,
+        1.4222544668621382,
+        1.4222544668621382,
+        1.8886841415755564
+      ],
+      "after": [
+        -1331.358,
+        935.182,
+        -5.486,
+        340.3,
+        1.4222544668621382,
+        1.4222544668621382,
+        2.3608551769694457
+      ],
+      "terrain": "Terrain_00_00",
+      "source_ground_z_m": -5.456186637391829,
+      "source_clearance_m": 403.89373248092716,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        407.572,
+        -145.841,
+        -26.07,
+        167.9,
+        1.2621110081951719,
+        1.2621110081951719,
+        1.676021486749331
+      ],
+      "after": [
+        407.572,
+        -145.841,
+        -26.07,
+        167.9,
+        1.2621110081951719,
+        1.2621110081951719,
+        2.095026858436664
+      ],
+      "terrain": "Relief10_10",
+      "source_ground_z_m": -26.03069966232108,
+      "source_clearance_m": 16.356778702910628,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        144.504,
+        -559.912,
+        -18.571,
+        320.9,
+        0.9459237222916164,
+        0.9459237222916164,
+        1.6280615074881426
+      ],
+      "after": [
+        144.504,
+        -559.912,
+        -18.571,
+        320.9,
+        0.9459237222916164,
+        0.9459237222916164,
+        2.035076884360178
+      ],
+      "terrain": "Relief10_10",
+      "source_ground_z_m": -18.549493542100667,
+      "source_clearance_m": 199.19690289270397,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        521.437,
+        -1486.3,
+        -5.523,
+        61.8,
+        1.2177575502800562,
+        1.2177575502800562,
+        1.6171222710744206
+      ],
+      "after": [
+        521.437,
+        -1486.3,
+        -5.523,
+        61.8,
+        1.2177575502800562,
+        1.2177575502800562,
+        2.021402838843026
+      ],
+      "terrain": "Terrain_02_03",
+      "source_ground_z_m": -5.493023414570019,
+      "source_clearance_m": 1163.6605740103082,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "birch_far",
+      "before": [
+        460.482,
+        -1359.668,
+        -8.47,
+        249.0,
+        0.9795103822789268,
+        0.9795103822789268,
+        1.451060127160788
+      ],
+      "after": [
+        460.482,
+        -1359.668,
+        -8.47,
+        249.0,
+        0.9795103822789268,
+        0.9795103822789268,
+        1.8138251589509848
+      ],
+      "terrain": "Terrain_02_03",
+      "source_ground_z_m": -8.439629040028747,
+      "source_clearance_m": 1025.8166922647533,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        156.51,
+        -542.398,
+        -18.747,
+        50.8,
+        1.1737966008420653,
+        1.1737966008420653,
+        1.5587442873966333
+      ],
+      "after": [
+        156.51,
+        -542.398,
+        -18.747,
+        50.8,
+        1.1737966008420653,
+        1.1737966008420653,
+        1.9484303592457917
+      ],
+      "terrain": "Relief10_10",
+      "source_ground_z_m": -18.69329018793104,
+      "source_clearance_m": 181.3389227038907,
+      "scope": "existing estimated far root only"
+    },
+    {
+      "group": "oak_far",
+      "before": [
+        -887.38,
+        937.106,
+        -5.473,
+        272.0,
+        1.1092289563550166,
+        1.1092289563550166,
+        1.473001623869883
+      ],
+      "after": [
+        -887.38,
+        937.106,
+        -5.473,
+        272.0,
+        1.1092289563550166,
+        1.1092289563550166,
+        1.8412520298373543
+      ],
+      "terrain": "Terrain_00_00",
+      "source_ground_z_m": -5.443417510129208,
+      "source_clearance_m": 51.48661306810097,
+      "scope": "existing estimated far root only"
+    }
+  ],
+  "new_roots": [
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1212.667,
+        677.917,
+        -6.162349498684555,
+        54.321590990611604,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 57.27054406057294,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1241.313,
+        682.549,
+        -0.09524645343708793,
+        354.3405626432913,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 81.97450424969564,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1220.166,
+        676.88,
+        -3.981242744143894,
+        43.83642740821075,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 64.5969388637079,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1276.499,
+        644.647,
+        2.195429691209077,
+        358.73067670428946,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 128.97083232953682,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1265.483,
+        645.201,
+        1.9921969553648324,
+        170.80038909784895,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 118.57869511248197,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1238.617,
+        690.936,
+        -0.862621178504787,
+        76.66557693948856,
+        4.161802249266767,
+        4.161802249266767,
+        4.161802249266767
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 8.087273154027663,
+      "source_clearance_m": 76.27910367857972,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1207.448,
+        696.348,
+        -10.309461225570077,
+        315.5839922167861,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 45.406532304521804,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1290.361,
+        685.759,
+        2.5235415237531305,
+        184.4739488170545,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 126.07640732514848,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1227.838,
+        677.093,
+        -2.1622624122154472,
+        40.98598642663341,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 71.60569295325067,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1242.385,
+        661.535,
+        0.7650401840188059,
+        304.82663326713237,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 90.99279389058839,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1223.264,
+        715.966,
+        -7.729461814573965,
+        146.68157881697073,
+        3.74562202434009,
+        3.74562202434009,
+        3.74562202434009
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.278545838624897,
+      "source_clearance_m": 52.52877501234935,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1284.696,
+        666.668,
+        2.2955779752486047,
+        283.22427787680783,
+        4.161802249266767,
+        4.161802249266767,
+        4.161802249266767
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 8.087273154027663,
+      "source_clearance_m": 128.13394804034968,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1260.206,
+        712.374,
+        1.7916001932554406,
+        306.8002284895508,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 88.04122928811601,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1273.473,
+        634.548,
+        2.040999151107025,
+        354.4571634724298,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 130.03225907648942,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1285.235,
+        707.46,
+        3.136940089404249,
+        238.2764677423511,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 113.0491448072348,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1206.2,
+        666.222,
+        -7.5824216692813895,
+        175.7811212249768,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 55.76161291990792,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1277.29,
+        688.275,
+        2.2359799059184637,
+        310.0673996330701,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 113.03561502619011,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1253.059,
+        656.754,
+        1.7945831583763987,
+        193.13908124101806,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 102.68363109510508,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1284.889,
+        677.561,
+        2.201265944786449,
+        355.847074783674,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 124.1511021946806,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1257.923,
+        642.896,
+        1.8671531260894754,
+        348.2072052044529,
+        4.161802249266767,
+        4.161802249266767,
+        4.161802249266767
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 8.087273154027663,
+      "source_clearance_m": 112.47264209038323,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1265.751,
+        635.066,
+        1.8953195971736316,
+        284.48813498991984,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 122.69800886255909,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1220.216,
+        667.398,
+        -3.3084981450598856,
+        325.16031640505605,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 68.26533036957017,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1255.19,
+        699.423,
+        1.3877795504183619,
+        34.10782265117672,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 88.35306000508929,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1276.807,
+        704.859,
+        2.7211128429867433,
+        330.3615843778609,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 106.25398829241479,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1276.397,
+        653.6,
+        2.2005600714703877,
+        102.39740322231725,
+        4.161802249266767,
+        4.161802249266767,
+        4.161802249266767
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 8.087273154027663,
+      "source_clearance_m": 125.456471045543,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1241.553,
+        699.09,
+        -0.780253906730626,
+        84.65084275885486,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 75.87747208817707,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1288.253,
+        632.373,
+        2.503693061638071,
+        107.33846088442886,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 144.5222209689308,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1293.213,
+        674.529,
+        2.4305409665592648,
+        92.34432070278841,
+        4.161802249266767,
+        4.161802249266767,
+        4.161802249266767
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 8.087273154027663,
+      "source_clearance_m": 133.00204694196668,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1292.673,
+        694.272,
+        2.8918711887586666,
+        333.2290391495663,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 124.96104511150811,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1290.332,
+        648.351,
+        2.579252042445965,
+        105.98761205395905,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 140.33978297888922,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1252.482,
+        691.838,
+        1.272226959517656,
+        346.3164867402297,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 88.7479459113281,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1210.127,
+        686.168,
+        -8.097772254778329,
+        195.6150306675855,
+        3.74562202434009,
+        3.74562202434009,
+        3.74562202434009
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.278545838624897,
+      "source_clearance_m": 51.77118351759323,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1268.686,
+        707.34,
+        2.281905376832846,
+        203.1052511381036,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 97.80113784697133,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1231.446,
+        661.998,
+        -0.7773068074909927,
+        195.1026389393671,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 80.70648518939679,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1252.526,
+        714.669,
+        1.191272945954335,
+        201.98294871322958,
+        4.161802249266767,
+        4.161802249266767,
+        4.161802249266767
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 8.087273154027663,
+      "source_clearance_m": 80.06698648566662,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1290.874,
+        717.677,
+        3.693065571359359,
+        314.7399210023993,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 114.35747666735331,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1215.203,
+        691.22,
+        -7.043409726152488,
+        118.21705291753992,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 54.53233737399421,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1246.426,
+        707.746,
+        0.09141994000826459,
+        198.39065860294812,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 77.07424143739358,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1277.432,
+        672.696,
+        2.071726860489272,
+        238.02465244144514,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 119.11815131961663,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1233.04,
+        645.071,
+        0.05586886048561879,
+        143.02261445535615,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 88.64588043530118,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1249.147,
+        650.345,
+        1.690378752601917,
+        66.28814875652071,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 101.51659671064792,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1233.122,
+        679.979,
+        -1.392157730404815,
+        61.057082739919835,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 75.38653379735642,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1263.416,
+        696.41,
+        1.8220555517103452,
+        6.77131646221111,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 97.10617918315143,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1258.55,
+        669.175,
+        1.6548327381367092,
+        115.79800910785598,
+        4.161802249266767,
+        4.161802249266767,
+        4.161802249266767
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 8.087273154027663,
+      "source_clearance_m": 103.01326912382902,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1288.378,
+        656.773,
+        2.4841308411903715,
+        244.58528920516116,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 135.3167488197397,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1220.298,
+        653.262,
+        -2.3612791238608875,
+        296.3646145408269,
+        4.161802249266767,
+        4.161802249266767,
+        4.161802249266767
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 8.087273154027663,
+      "source_clearance_m": 73.7411960978464,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1227.507,
+        684.914,
+        -2.962409976005893,
+        9.478590260706255,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 68.31214180012987,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1239.797,
+        653.855,
+        0.7615702541810248,
+        21.902911300159733,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 91.53486457144044,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1217.327,
+        709.387,
+        -8.958823501789333,
+        46.18790118961208,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 49.555268908254135,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1235.738,
+        717.667,
+        -3.363233626145851,
+        224.78791634923957,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 63.40697542362067,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1249.766,
+        666.772,
+        1.4997538778480837,
+        16.518963175501455,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 95.81336615970224,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1210.184,
+        712.994,
+        -11.611149008122434,
+        308.94800886205985,
+        3.537531911876752,
+        3.537531911876752,
+        3.537531911876752
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 6.874182180923514,
+      "source_clearance_m": 41.5761202023583,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1246.551,
+        694.127,
+        0.37409808867559274,
+        8.505881205214362,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 82.39234373026672,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1211.782,
+        718.292,
+        -11.645103072705203,
+        209.9996131146589,
+        3.74562202434009,
+        3.74562202434009,
+        3.74562202434009
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.278545838624897,
+      "source_clearance_m": 41.029049299239816,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1266.653,
+        671.497,
+        1.808054548904537,
+        354.970595972787,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 109.61465061283053,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1271.857,
+        715.81,
+        2.723517076245332,
+        124.39433425609299,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 97.49600138523523,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1293.404,
+        667.086,
+        2.5082232297821543,
+        157.59999962675008,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 136.02190382778517,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1280.4,
+        714.631,
+        3.168834519391182,
+        3.051007754865993,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 105.84151187071735,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1214.729,
+        658.505,
+        -3.9415400721563385,
+        37.18456450413659,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 66.5916817838266,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1249.896,
+        684.94,
+        1.197113246482909,
+        182.2445265914054,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 88.99322351229183,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1293.148,
+        707.897,
+        3.4519723058622405,
+        164.71057446596262,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 120.19513969667531,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1247.262,
+        675.28,
+        0.9743126188930039,
+        189.0433777531164,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 90.24917960170525,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1206.061,
+        672.42,
+        -8.196070668308895,
+        277.92370025319843,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 53.26542172821649,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1207.014,
+        705.04,
+        -11.590183625634783,
+        64.27554637539079,
+        3.74562202434009,
+        3.74562202434009,
+        3.74562202434009
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.278545838624897,
+      "source_clearance_m": 41.685057395852,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1257.584,
+        720.343,
+        1.498441546119423,
+        317.81693355892236,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 82.57378788138755,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1209.358,
+        652.655,
+        -5.345050392403425,
+        333.6991120033877,
+        4.161802249266767,
+        4.161802249266767,
+        4.161802249266767
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 8.087273154027663,
+      "source_clearance_m": 63.86281499272866,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1270.778,
+        680.83,
+        1.868257198868997,
+        121.10368390762865,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 109.86152999488718,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1241.511,
+        715.787,
+        -1.386494149196619,
+        224.8980577450113,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 69.46031654922102,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1268.623,
+        663.463,
+        1.949663637604591,
+        82.49286662705534,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 114.50434638777499,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1206.29,
+        717.559,
+        -13.154842986726353,
+        83.57965820663314,
+        2.9132615744867367,
+        2.9132615744867367,
+        2.9132615744867367
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 5.661091207819363,
+      "source_clearance_m": 36.233603077361124,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        1285.266,
+        696.081,
+        2.736084264341399,
+        314.9780185151722,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 117.42475603877509,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1234.067,
+        672.769,
+        -0.8449275788268789,
+        322.0945220222846,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 79.01409559143616,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1236.673,
+        709.239,
+        -2.4706035113094416,
+        240.63883452964777,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 67.49060024312415,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1250.629,
+        640.333,
+        1.6986588260915774,
+        265.8112791549213,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 106.71084768912078,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NE",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        1230.299,
+        694.576,
+        -3.2994485658658457,
+        359.19550800741115,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_03_01",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 67.20143829860446,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        -1382.139,
+        772.308,
+        -3.0910329666589367,
+        158.85242377882034,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 450.54842434310257,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1371.892,
+        800.372,
+        -6.515687622405771,
+        157.81712429496204,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 437.2188788781079,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        -1387.498,
+        758.71,
+        -1.9095934000861523,
+        245.0145492309442,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 457.88363159649094,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        -1342.752,
+        804.877,
+        -0.5947750524835307,
+        270.10436070732715,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 407.77437706252255,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1325.432,
+        785.885,
+        10.190429551951517,
+        253.0440077364558,
+        3.3294417994134133,
+        3.3294417994134133,
+        3.3294417994134133
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 6.46981852322213,
+      "source_clearance_m": 392.5641310382225,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        -1347.671,
+        816.569,
+        -5.567699691870712,
+        136.30271804152693,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 411.7002737105937,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1381.917,
+        783.641,
+        -5.234073343484659,
+        78.10453485435333,
+        4.3698923617301055,
+        4.3698923617301055,
+        4.3698923617301055
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 8.491636811729046,
+      "source_clearance_m": 448.9274782261985,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        -1372.448,
+        762.714,
+        1.7024889607148492,
+        278.0193914016509,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 442.3840609234712,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1363.863,
+        762.335,
+        4.830058696546253,
+        127.4482848776494,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 433.9740775695149,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        -1382.764,
+        804.663,
+        -8.950042440194204,
+        42.04765490352033,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 447.6295495244332,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1334.455,
+        794.508,
+        5.476093487936332,
+        252.17834274788063,
+        4.161802249266767,
+        4.161802249266767,
+        4.161802249266767
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 8.087273154027663,
+      "source_clearance_m": 400.58952996319624,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        -1365.912,
+        788.495,
+        -1.7464950824742567,
+        200.03332059053284,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 432.4927125809597,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        -1325.891,
+        827.202,
+        -5.428621707821738,
+        299.32905284508183,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 389.3466301976561,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1315.476,
+        827.699,
+        -3.7236437345189053,
+        11.153210786138828,
+        4.161802249266767,
+        4.161802249266767,
+        4.161802249266767
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 8.087273154027663,
+      "source_clearance_m": 378.91980446878983,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1309.598,
+        807.875,
+        6.053331072351431,
+        25.447420506748703,
+        3.74562202434009,
+        3.74562202434009,
+        3.74562202434009
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 7.278545838624897,
+      "source_clearance_m": 374.4863050276127,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        -1317.588,
+        789.257,
+        9.645397064393851,
+        235.5550039607883,
+        3.6979623167554436,
+        3.6979623167554436,
+        3.881027238725847
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 384.376146151642,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1349.477,
+        781.381,
+        7.6747070980604555,
+        25.24817507133093,
+        4.3698923617301055,
+        4.3698923617301055,
+        4.3698923617301055
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 8.491636811729046,
+      "source_clearance_m": 416.9810191215979,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        -1362.914,
+        800.452,
+        -4.2744831586327425,
+        279.06763073989345,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 428.28023836238805,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1366.099,
+        810.814,
+        -7.650434637243121,
+        317.64022619358167,
+        3.74562202434009,
+        3.74562202434009,
+        3.74562202434009
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 7.278545838624897,
+      "source_clearance_m": 430.5039196307624,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1377.85,
+        810.97,
+        -9.248022640580771,
+        140.2204816418219,
+        2.49708134956006,
+        2.49708134956006,
+        2.49708134956006
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 4.852363892416598,
+      "source_clearance_m": 442.20699547986993,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        -1339.75,
+        778.229,
+        11.128005877551654,
+        320.8926265037542,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 407.74803009350825,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1355.675,
+        805.268,
+        -3.834380321126077,
+        201.80959464687362,
+        4.5293980719431675,
+        4.5293980719431675,
+        4.577982474193443
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 8.80159056994701,
+      "source_clearance_m": 420.59984630145243,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        -1382.552,
+        791.444,
+        -6.797951650400178,
+        95.58530944756627,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 448.75913587570005,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        -1342.728,
+        788.576,
+        6.33530625024951,
+        294.0072988766869,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 409.43312382370095,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1315.684,
+        812.675,
+        2.905985508054455,
+        196.05675921315185,
+        3.74562202434009,
+        3.74562202434009,
+        3.74562202434009
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 7.278545838624897,
+      "source_clearance_m": 380.1058833173086,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1315.48,
+        818.507,
+        0.36999830490445196,
+        236.6509874238563,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 379.4523299198251,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1333.666,
+        829.977,
+        -7.861244585001074,
+        128.73901320924944,
+        4.161802249266767,
+        4.161802249266767,
+        4.161802249266767
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 8.087273154027663,
+      "source_clearance_m": 396.9997116599233,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        -1339.975,
+        824.683,
+        -6.828200196272857,
+        203.8148993965022,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 403.5349641572455,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1314.782,
+        838.138,
+        -6.683711840162408,
+        271.97100293683496,
+        4.161802249266767,
+        4.161802249266767,
+        4.161802249266767
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 8.087273154027663,
+      "source_clearance_m": 377.89552672458933,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        -1392.637,
+        802.073,
+        -9.524891922116598,
+        120.8839051849948,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 457.6985436147287,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1318.145,
+        807.222,
+        4.4057267903285435,
+        12.72448407011094,
+        3.74562202434009,
+        3.74562202434009,
+        3.74562202434009
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 7.278545838624897,
+      "source_clearance_m": 383.05603687825334,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        -1331.885,
+        805.739,
+        1.8096375597288767,
+        56.602922108620525,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 396.87529962137415,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        -1355.914,
+        812.968,
+        -6.112127822382171,
+        227.041997148162,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 420.18246793983394,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1357.526,
+        788.916,
+        1.3352876220523413,
+        298.11867432637797,
+        4.3698923617301055,
+        4.3698923617301055,
+        4.3698923617301055
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 8.491636811729046,
+      "source_clearance_m": 424.1087363954464,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1393.068,
+        773.477,
+        -5.837691064058547,
+        164.50937170881932,
+        4.3698923617301055,
+        4.3698923617301055,
+        4.3698923617301055
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 8.491636811729046,
+      "source_clearance_m": 461.22461840105314,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1317.078,
+        799.629,
+        7.155220209897047,
+        100.86944240701348,
+        3.74562202434009,
+        3.74562202434009,
+        3.74562202434009
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 7.278545838624897,
+      "source_clearance_m": 382.8112078243954,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1368.261,
+        756.276,
+        3.9942425710594462,
+        213.09401673257258,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 439.3382700222199,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        -1357.628,
+        780.865,
+        4.332811354448674,
+        328.62805626144024,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 425.13282503629557,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1309.717,
+        819.28,
+        1.3702256950853016,
+        44.749470081543805,
+        3.537531911876752,
+        3.537531911876752,
+        3.537531911876752
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 6.874182180923514,
+      "source_clearance_m": 373.6496986461599,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        -1374.84,
+        780.599,
+        -2.419791593287284,
+        219.12495432151465,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 442.2490238297634,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1325.634,
+        791.344,
+        8.214915599054237,
+        179.78330804639188,
+        3.74562202434009,
+        3.74562202434009,
+        3.74562202434009
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 7.278545838624897,
+      "source_clearance_m": 392.13946785459626,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1357.502,
+        759.882,
+        7.34921158509702,
+        323.16502939116987,
+        3.74562202434009,
+        3.74562202434009,
+        3.74562202434009
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 7.278545838624897,
+      "source_clearance_m": 428.11592518185904,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1393.601,
+        764.405,
+        -4.48997387287952,
+        217.84322430875,
+        4.161802249266767,
+        4.161802249266767,
+        4.161802249266767
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 8.087273154027663,
+      "source_clearance_m": 463.0208711015304,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1334.691,
+        818.282,
+        -3.5915100103599156,
+        236.29180568849424,
+        4.3698923617301055,
+        4.3698923617301055,
+        4.3698923617301055
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 8.491636811729046,
+      "source_clearance_m": 398.6339863593212,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        -1362.95,
+        773.07,
+        4.218741239394025,
+        72.14791906600288,
+        3.6979623167554436,
+        3.6979623167554436,
+        3.881027238725847
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 431.4379625359805,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1309.108,
+        831.689,
+        -3.8595361471518346,
+        181.3480441774693,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 372.3955350390198,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1320.397,
+        780.711,
+        12.099531117981199,
+        224.06134190027035,
+        3.3294417994134133,
+        3.3294417994134133,
+        3.3294417994134133
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 6.46981852322213,
+      "source_clearance_m": 388.23727357525223,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1379.331,
+        756.089,
+        0.7824870813851107,
+        224.27663454260113,
+        3.9537121368034285,
+        3.9537121368034285,
+        3.9537121368034285
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 7.68290949632628,
+      "source_clearance_m": 450.2720011079595,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_birch",
+      "transform": [
+        -1304.15,
+        810.828,
+        6.161924039210854,
+        74.52320395246316,
+        3.74562202434009,
+        3.74562202434009,
+        3.74562202434009
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 7.278545838624897,
+      "source_clearance_m": 368.7808085702249,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "far125",
+      "block": "NW",
+      "asset": "FarFoliage/SM_FF_shore_oak",
+      "transform": [
+        -1353.005,
+        796.887,
+        -0.2784297068580355,
+        283.1302898486136,
+        3.6979623167554436,
+        3.6979623167554436,
+        4.109322958650897
+      ],
+      "source_terrain": "Terrain_00_00",
+      "source_radius_m": 11.170982332142637,
+      "source_clearance_m": 418.81977496117844,
+      "base_triangles": 6,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "native32",
+      "block": "SE_mapped_wood",
+      "asset": "Tevy24/SM_TV_rowan_mid",
+      "transform": [
+        265.154,
+        -277.883,
+        -12.986116808264923,
+        345.2877694399513,
+        0.9067521859550381,
+        0.9067521859550381,
+        0.9067521859550381
+      ],
+      "source_terrain": "Relief10_10",
+      "source_radius_m": 4.498125504345893,
+      "source_clearance_m": 22.88965261859606,
+      "base_triangles": 5598,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "native32",
+      "block": "SE_mapped_wood",
+      "asset": "Tevy24/SM_TV_silver_birch_mid",
+      "transform": [
+        247.652,
+        -237.846,
+        -17.24245912237081,
+        54.13303481524221,
+        0.7846568819453591,
+        0.7846568819453591,
+        0.7846568819453591
+      ],
+      "source_terrain": "Relief10_10",
+      "source_radius_m": 6.203326923034904,
+      "source_clearance_m": 18.87544681100595,
+      "base_triangles": 11108,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "native32",
+      "block": "SE_mapped_wood",
+      "asset": "Tevy24/SM_TV_rowan_mid",
+      "transform": [
+        264.603,
+        -282.576,
+        -13.095125245279219,
+        6.61368447003305,
+        0.6476801328250272,
+        0.6476801328250272,
+        0.6476801328250272
+      ],
+      "source_terrain": "Relief10_10",
+      "source_radius_m": 3.212946788818495,
+      "source_clearance_m": 18.63763721612802,
+      "base_triangles": 5598,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "native32",
+      "block": "SE_mapped_wood",
+      "asset": "Tevy24/SM_TV_grey_alder_mid",
+      "transform": [
+        269.368,
+        -283.573,
+        -13.42831445635374,
+        153.23278149293006,
+        1.0175143397504383,
+        1.0175143397504383,
+        1.0175143397504383
+      ],
+      "source_terrain": "Relief10_10",
+      "source_radius_m": 7.305751897964048,
+      "source_clearance_m": 21.07450879617366,
+      "base_triangles": 7770,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "native32",
+      "block": "SE_mapped_wood",
+      "asset": "Tevy24/SM_TV_silver_birch_mid",
+      "transform": [
+        228.621,
+        -278.872,
+        -13.455096730730462,
+        10.822220366794205,
+        0.7846568819453591,
+        0.7846568819453591,
+        0.7846568819453591
+      ],
+      "source_terrain": "Relief10_10",
+      "source_radius_m": 6.203326923034904,
+      "source_clearance_m": 17.76960123356738,
+      "base_triangles": 11108,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "native32",
+      "block": "SE_mapped_wood",
+      "asset": "Tevy24/SM_TV_grey_alder_mid",
+      "transform": [
+        240.862,
+        -232.636,
+        -17.19889516833546,
+        128.28299327083582,
+        1.0175143397504383,
+        1.0175143397504383,
+        1.0175143397504383
+      ],
+      "source_terrain": "Relief10_10",
+      "source_radius_m": 7.305751897964048,
+      "source_clearance_m": 10.587600282268253,
+      "base_triangles": 7770,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "native32",
+      "block": "SE_mapped_wood",
+      "asset": "Tevy24/SM_TV_silver_birch_mid",
+      "transform": [
+        241.164,
+        -264.425,
+        -14.331702876150793,
+        285.96725192289585,
+        0.6725630416674506,
+        0.6725630416674506,
+        0.6725630416674506
+      ],
+      "source_terrain": "Relief10_10",
+      "source_radius_m": 5.317137362601347,
+      "source_clearance_m": 26.805513329668514,
+      "base_triangles": 11108,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "native32",
+      "block": "SE_mapped_wood",
+      "asset": "Tevy24/SM_TV_silver_birch_mid",
+      "transform": [
+        254.884,
+        -234.995,
+        -17.908951247676004,
+        2.8351678008601544,
+        0.7846568819453591,
+        0.7846568819453591,
+        0.7846568819453591
+      ],
+      "source_terrain": "Relief10_10",
+      "source_radius_m": 6.203326923034904,
+      "source_clearance_m": 24.589523905207567,
+      "base_triangles": 11108,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "native32",
+      "block": "SE_mapped_wood",
+      "asset": "Tevy24/SM_TV_rowan_mid",
+      "transform": [
+        217.457,
+        -229.745,
+        -13.748086385323566,
+        202.55210764040268,
+        1.165824239085049,
+        1.165824239085049,
+        1.165824239085049
+      ],
+      "source_terrain": "Relief10_10",
+      "source_radius_m": 5.783304219873291,
+      "source_clearance_m": 8.337241036042647,
+      "base_triangles": 5598,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "native32",
+      "block": "SE_mapped_wood",
+      "asset": "Tevy24/SM_TV_silver_birch_mid",
+      "transform": [
+        236.65,
+        -273.039,
+        -13.356683932531418,
+        307.77416995441166,
+        0.8407038020843133,
+        0.8407038020843133,
+        0.8407038020843133
+      ],
+      "source_terrain": "Relief10_10",
+      "source_radius_m": 6.646421703251683,
+      "source_clearance_m": 23.942205516618557,
+      "base_triangles": 11108,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "native32",
+      "block": "SE_mapped_wood",
+      "asset": "Tevy24/SM_TV_silver_birch_mid",
+      "transform": [
+        259.671,
+        -292.346,
+        -14.020541529754881,
+        244.24186065114102,
+        0.7846568819453591,
+        0.7846568819453591,
+        0.7846568819453591
+      ],
+      "source_terrain": "Relief10_10",
+      "source_radius_m": 6.203326923034904,
+      "source_clearance_m": 7.997958802094448,
+      "base_triangles": 11108,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "native32",
+      "block": "SE_mapped_wood",
+      "asset": "Tevy24/SM_TV_silver_birch_mid",
+      "transform": [
+        241.003,
+        -284.913,
+        -13.871668434581013,
+        324.63974029778484,
+        0.8407038020843133,
+        0.8407038020843133,
+        0.8407038020843133
+      ],
+      "source_terrain": "Relief10_10",
+      "source_radius_m": 6.646421703251683,
+      "source_clearance_m": 12.283312396945135,
+      "base_triangles": 11108,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "native32",
+      "block": "SE_mapped_wood",
+      "asset": "Tevy24/SM_TV_silver_birch_mid",
+      "transform": [
+        267.507,
+        -258.813,
+        -15.19462298904644,
+        356.2839913980303,
+        0.7286099618064048,
+        0.7286099618064048,
+        0.7286099618064048
+      ],
+      "source_terrain": "Relief10_10",
+      "source_radius_m": 5.760232142818126,
+      "source_clearance_m": 41.27923584564039,
+      "base_triangles": 11108,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "native32",
+      "block": "SE_mapped_wood",
+      "asset": "Tevy24/SM_TV_silver_birch_mid",
+      "transform": [
+        269.344,
+        -249.888,
+        -16.581948094886098,
+        190.80477020570973,
+        0.7286099618064048,
+        0.7286099618064048,
+        0.7286099618064048
+      ],
+      "source_terrain": "Relief10_10",
+      "source_radius_m": 5.760232142818126,
+      "source_clearance_m": 43.613513647972916,
+      "base_triangles": 11108,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "native32",
+      "block": "SE_mapped_wood",
+      "asset": "Tevy24/SM_TV_grey_alder_mid",
+      "transform": [
+        235.715,
+        -237.015,
+        -16.34450340030912,
+        104.75393776141381,
+        1.0175143397504383,
+        1.0175143397504383,
+        1.0175143397504383
+      ],
+      "source_terrain": "Relief10_10",
+      "source_radius_m": 7.305751897964048,
+      "source_clearance_m": 7.946159755623031,
+      "base_triangles": 7770,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    },
+    {
+      "kind": "native32",
+      "block": "SE_mapped_wood",
+      "asset": "Tevy24/SM_TV_grey_alder_mid",
+      "transform": [
+        262.875,
+        -298.027,
+        -14.61275248303205,
+        290.92950859836014,
+        1.0175143397504383,
+        1.0175143397504383,
+        1.0175143397504383
+      ],
+      "source_terrain": "Relief10_10",
+      "source_radius_m": 7.305751897964048,
+      "source_clearance_m": 9.1166136256836,
+      "base_triangles": 7770,
+      "historical_limit": "2017 aggregate canopy/OSM only, no individual species/stem claim"
+    }
+  ],
+  "holds": [],
+  "native_base_triangles_total": 147846,
+  "source_license": "Meta and World Resources Institute 2026 CHMv2; source imagery 2016 Vantor; local acquisition 2017-07-31; CC BY 4.0 https://creativecommons.org/licenses/by/4.0/; https://registry.opendata.aws/dataforgood-fb-forestsv2/ ; OpenStreetMap contributors ODbL 1.0; native model CC0 source manifests preserved.",
+  "runtime_required": "Real editor collision ray per root and exact actor transform readback, warm A/B, LOD transitions/free-flight no naked cards, 1080p normal60. No exact present-day canopy/trunk/species claim."
+}

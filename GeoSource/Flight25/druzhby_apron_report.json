@@ -1,0 +1,11 @@
+{
+  "version": "Flight25",
+  "area_estimated_m2": 247.05499999999995,
+  "changed_pixels": 472,
+  "protected_exact": true,
+  "outside_polygon_exact": true,
+  "texture_before": "8af3ff7896f2abc7c3a5b61702b39e22d23882e2a11a1fd0f9de3026ff0b6ffb",
+  "texture_after": "d482ab3d98c43351ed714140d5723ce6481fdb44044be101fad1a4241329b07b",
+  "no_geometry_or_collision_edit": true,
+  "photo_epoch": "September 2013 (appearance only; precise width not measured)"
+}
