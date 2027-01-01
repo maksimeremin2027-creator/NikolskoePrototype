@@ -1,0 +1,94 @@
+{
+ "version": "Survey33",
+ "resolution_m": 0.5,
+ "street_ways_total": 22,
+ "street_ways_in_core": 7,
+ "street_median_offset_any_m": 0.0,
+ "street_coverage_any": 0.575,
+ "street_worst": [
+  {
+   "osm_id": "39220426",
+   "highway": "tertiary",
+   "offset_any_m": 608.11,
+   "coverage_any": 0.014,
+   "core_length_m": 150.0,
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0563466,37.1613142&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "52292675",
+   "highway": "secondary",
+   "offset_any_m": 218.18,
+   "coverage_any": 0.009,
+   "core_length_m": 102.0,
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0425747,37.1636718&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "52292691",
+   "highway": "secondary",
+   "offset_any_m": 46.47,
+   "coverage_any": 0.042,
+   "core_length_m": 30.0,
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0507216,37.1803957&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "380706772",
+   "highway": "residential",
+   "offset_any_m": 0.0,
+   "coverage_any": 0.959,
+   "core_length_m": 340.0,
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0515519,37.1691528&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "380706773",
+   "highway": "residential",
+   "offset_any_m": 0.0,
+   "coverage_any": 1.0,
+   "core_length_m": 328.0,
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0524439,37.1686237&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1157483207",
+   "highway": "unclassified",
+   "offset_any_m": 0.0,
+   "coverage_any": 1.0,
+   "core_length_m": 174.0,
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0486247,37.1722013&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1415972714",
+   "highway": "secondary",
+   "offset_any_m": 0.0,
+   "coverage_any": 1.0,
+   "core_length_m": 814.0,
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0503158,37.1737825&zoom=18&basemap=satellite"
+  }
+ ],
+ "street_gaps": 11,
+ "street_gap_length_m": 2916.0,
+ "track_ways": 29,
+ "track_coverage_median": 0.0,
+ "buildings_modelled": 369,
+ "buildings_area_m2": 56360.6,
+ "buildings_confirmed_osm": 74,
+ "buildings_ms_only": 263,
+ "buildings_unconfirmed": 32,
+ "reference_osm": {
+  "total": 76,
+  "matched": 76,
+  "missing": 0
+ },
+ "reference_ms": {
+  "total": 337,
+  "matched": 317,
+  "missing": 18
+ },
+ "buildings_in_water": 0,
+ "fences": {
+  "length_estimate_m": 4872.2,
+  "inside_building_m2": 2.4,
+  "inside_water_m2": 0.0,
+  "on_road_axis_px": 0
+ },
+ "plan": "ReviewSurvey34/audit/plan_core.png",
+ "plan_tile": "ReviewSurvey34/audit/plan_tile.png"
+}

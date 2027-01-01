@@ -1,0 +1,20 @@
+{
+ "sealed": [
+  "MoloPavement13",
+  "MoloWearPatch13",
+  "OldPavement",
+  "Patch",
+  "Tarmac"
+ ],
+ "unsealed": [
+  "Chalk",
+  "Dust",
+  "MoloWearDust13",
+  "MoloWearMud13",
+  "Mud"
+ ],
+ "shoulder": [
+  "Bank"
+ ],
+ "plan": "тёмно-красный: дома v33, серый: покрытие v33, синий: улицы OSM, зелёный: контуры OSM, светло-зелёный: контуры Microsoft, оранжевый: камеры панорам"
+}

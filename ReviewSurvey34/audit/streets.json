@@ -1,0 +1,1486 @@
+{
+ "ways": [
+  {
+   "osm_id": "39220425",
+   "highway": "secondary",
+   "kind": "street",
+   "name": null,
+   "length_m": 7688.6,
+   "net_length_m": 1332.0,
+   "median_offset_m": 748.74,
+   "p90_offset_m": 1250.61,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.039,
+   "median_offset_any_m": 35.45,
+   "net_length_core_m": 0.0,
+   "start": [
+    1499.13,
+    1171.05
+   ],
+   "mid": [
+    1129.14,
+    633.88
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0598210,37.1944880&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0549949,37.1888392&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0549949,37.1888392&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "39220426",
+   "highway": "tertiary",
+   "kind": "street",
+   "name": null,
+   "length_m": 2081.8,
+   "net_length_m": 1848.0,
+   "median_offset_m": 659.76,
+   "p90_offset_m": 1368.09,
+   "coverage_3m": 0.004,
+   "coverage_8m": 0.006,
+   "coverage_any_3m": 0.014,
+   "median_offset_any_m": 608.11,
+   "net_length_core_m": 150.0,
+   "start": [
+    -233.98,
+    -17.41
+   ],
+   "mid": [
+    -673.7,
+    784.32
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0491436,37.1680277&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0563466,37.1613142&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0563466,37.1613142&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "52292675",
+   "highway": "secondary",
+   "kind": "street",
+   "name": null,
+   "length_m": 12254.0,
+   "net_length_m": 1604.0,
+   "median_offset_m": 715.43,
+   "p90_offset_m": 1148.24,
+   "coverage_3m": 0.002,
+   "coverage_8m": 0.006,
+   "coverage_any_3m": 0.009,
+   "median_offset_any_m": 218.18,
+   "net_length_core_m": 102.0,
+   "start": [
+    -233.98,
+    -17.41
+   ],
+   "mid": [
+    -519.28,
+    -748.57
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0491436,37.1680277&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0425747,37.1636718&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0425747,37.1636718&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "52292691",
+   "highway": "secondary",
+   "kind": "street",
+   "name": null,
+   "length_m": 93.0,
+   "net_length_m": 96.0,
+   "median_offset_m": 46.47,
+   "p90_offset_m": 83.72,
+   "coverage_3m": 0.042,
+   "coverage_8m": 0.083,
+   "coverage_any_3m": 0.042,
+   "median_offset_any_m": 46.47,
+   "net_length_core_m": 30.0,
+   "start": [
+    619.61,
+    139.22
+   ],
+   "mid": [
+    576.1,
+    158.23
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0505508,37.1810600&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0507216,37.1803957&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0507216,37.1803957&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "380706772",
+   "highway": "residential",
+   "kind": "street",
+   "name": null,
+   "length_m": 388.5,
+   "net_length_m": 394.0,
+   "median_offset_m": 0.0,
+   "p90_offset_m": 80.47,
+   "coverage_3m": 0.67,
+   "coverage_8m": 0.701,
+   "coverage_any_3m": 0.959,
+   "median_offset_any_m": 0.0,
+   "net_length_core_m": 340.0,
+   "start": [
+    -341.06,
+    197.87
+   ],
+   "mid": [
+    -160.29,
+    250.65
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0510777,37.1663929&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0515519,37.1691528&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0515519,37.1691528&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "380706773",
+   "highway": "residential",
+   "kind": "street",
+   "name": null,
+   "length_m": 403.9,
+   "net_length_m": 410.0,
+   "median_offset_m": 87.64,
+   "p90_offset_m": 111.2,
+   "coverage_3m": 0.024,
+   "coverage_8m": 0.049,
+   "coverage_any_3m": 1.0,
+   "median_offset_any_m": 0.0,
+   "net_length_core_m": 328.0,
+   "start": [
+    -371.22,
+    252.79
+   ],
+   "mid": [
+    -194.94,
+    349.94
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0515711,37.1659324&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0524439,37.1686237&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0524439,37.1686237&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "380708626",
+   "highway": "residential",
+   "kind": "street",
+   "name": null,
+   "length_m": 583.4,
+   "net_length_m": 168.0,
+   "median_offset_m": 1432.73,
+   "p90_offset_m": 1441.37,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 1.0,
+   "median_offset_any_m": 0.0,
+   "net_length_core_m": 0.0,
+   "start": [
+    -721.57,
+    -1499.31
+   ],
+   "mid": [
+    -798.3,
+    -1469.21
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0358298,37.1605833&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0361002,37.1594118&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0361002,37.1594118&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "498171220",
+   "highway": "residential",
+   "kind": "street",
+   "name": null,
+   "length_m": 1224.1,
+   "net_length_m": 1146.0,
+   "median_offset_m": 983.02,
+   "p90_offset_m": 1394.43,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 1.0,
+   "median_offset_any_m": 0.0,
+   "net_length_core_m": 0.0,
+   "start": [
+    1052.81,
+    449.23
+   ],
+   "mid": [
+    1112.79,
+    974.73
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0533360,37.1876739&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0580572,37.1885897&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0580572,37.1885897&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "498171221",
+   "highway": "service",
+   "kind": "street",
+   "name": null,
+   "length_m": 530.8,
+   "net_length_m": 546.0,
+   "median_offset_m": 1407.44,
+   "p90_offset_m": 1471.2,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 1.0,
+   "median_offset_any_m": 0.0,
+   "net_length_core_m": 0.0,
+   "start": [
+    1376.94,
+    1039.42
+   ],
+   "mid": [
+    1388.24,
+    1298.88
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0586384,37.1926225&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0609694,37.1927951&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0609694,37.1927951&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "508946700",
+   "highway": "service",
+   "kind": "street",
+   "name": null,
+   "length_m": 388.4,
+   "net_length_m": 396.0,
+   "median_offset_m": 438.21,
+   "p90_offset_m": 518.83,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 1.0,
+   "median_offset_any_m": 0.0,
+   "net_length_core_m": 0.0,
+   "start": [
+    -453.54,
+    -537.65
+   ],
+   "mid": [
+    -273.41,
+    -603.41
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0444696,37.1646756&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0438788,37.1674257&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0438788,37.1674257&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "962494284",
+   "highway": "residential",
+   "kind": "street",
+   "name": null,
+   "length_m": 668.2,
+   "net_length_m": 366.0,
+   "median_offset_m": 1284.83,
+   "p90_offset_m": 1338.2,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 1.0,
+   "median_offset_any_m": 0.0,
+   "net_length_core_m": 0.0,
+   "start": [
+    -764.76,
+    -1339.41
+   ],
+   "mid": [
+    -636.28,
+    -1350.37
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0372664,37.1599240&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0371679,37.1618856&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0371679,37.1618856&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1053293535",
+   "highway": "residential",
+   "kind": "street",
+   "name": null,
+   "length_m": 105.5,
+   "net_length_m": 108.0,
+   "median_offset_m": 915.85,
+   "p90_offset_m": 939.44,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 1.0,
+   "median_offset_any_m": 0.0,
+   "net_length_core_m": 0.0,
+   "start": [
+    1102.28,
+    863.03
+   ],
+   "mid": [
+    1155.28,
+    854.01
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0570537,37.1884291&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0569726,37.1892384&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0569726,37.1892384&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1053293536",
+   "highway": "residential",
+   "kind": "street",
+   "name": null,
+   "length_m": 96.7,
+   "net_length_m": 100.0,
+   "median_offset_m": 733.39,
+   "p90_offset_m": 752.17,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 1.0,
+   "median_offset_any_m": 0.0,
+   "net_length_core_m": 0.0,
+   "start": [
+    1034.81,
+    686.39
+   ],
+   "mid": [
+    1081.22,
+    669.68
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0554667,37.1873991&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0553166,37.1881077&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0553166,37.1881077&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1053293537",
+   "highway": "residential",
+   "kind": "street",
+   "name": null,
+   "length_m": 159.8,
+   "net_length_m": 166.0,
+   "median_offset_m": 1007.82,
+   "p90_offset_m": 1028.34,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 1.0,
+   "median_offset_any_m": 0.0,
+   "net_length_core_m": 0.0,
+   "start": [
+    1112.11,
+    966.77
+   ],
+   "mid": [
+    1187.11,
+    947.56
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0579857,37.1885793&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0578131,37.1897243&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0578131,37.1897243&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1053293538",
+   "highway": "residential",
+   "kind": "street",
+   "name": null,
+   "length_m": 490.6,
+   "net_length_m": 504.0,
+   "median_offset_m": 1237.95,
+   "p90_offset_m": 1409.25,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 1.0,
+   "median_offset_any_m": 0.0,
+   "net_length_core_m": 0.0,
+   "start": [
+    1274.63,
+    929.73
+   ],
+   "mid": [
+    1278.85,
+    1170.06
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0576529,37.1910605&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0598121,37.1911250&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0598121,37.1911250&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1053293539",
+   "highway": "residential",
+   "kind": "street",
+   "name": null,
+   "length_m": 121.7,
+   "net_length_m": 128.0,
+   "median_offset_m": 1146.59,
+   "p90_offset_m": 1166.51,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 1.0,
+   "median_offset_any_m": 0.0,
+   "net_length_core_m": 0.0,
+   "start": [
+    1264.92,
+    1094.3
+   ],
+   "mid": [
+    1205.29,
+    1109.39
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0591315,37.1909123&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0592671,37.1900018&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0592671,37.1900018&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1157483202",
+   "highway": "unclassified",
+   "kind": "street",
+   "name": null,
+   "length_m": 128.8,
+   "net_length_m": 132.0,
+   "median_offset_m": 603.97,
+   "p90_offset_m": 618.23,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 1.0,
+   "median_offset_any_m": 0.0,
+   "net_length_core_m": 0.0,
+   "start": [
+    1038.74,
+    415.89
+   ],
+   "mid": [
+    1100.82,
+    393.66
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0530365,37.1874590&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0528368,37.1884068&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0528368,37.1884068&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1157483207",
+   "highway": "unclassified",
+   "kind": "street",
+   "name": null,
+   "length_m": 166.3,
+   "net_length_m": 174.0,
+   "median_offset_m": 76.79,
+   "p90_offset_m": 137.95,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.08,
+   "coverage_any_3m": 1.0,
+   "median_offset_any_m": 0.0,
+   "net_length_core_m": 174.0,
+   "start": [
+    114.67,
+    -39.1
+   ],
+   "mid": [
+    39.38,
+    -75.16
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0489487,37.1733508&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0486247,37.1722013&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0486247,37.1722013&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1415972714",
+   "highway": "secondary",
+   "kind": "street",
+   "name": "Центральная улица",
+   "length_m": 801.8,
+   "net_length_m": 814.0,
+   "median_offset_m": 0.0,
+   "p90_offset_m": 0.0,
+   "coverage_3m": 1.0,
+   "coverage_8m": 1.0,
+   "coverage_any_3m": 1.0,
+   "median_offset_any_m": 0.0,
+   "net_length_core_m": 814.0,
+   "start": [
+    534.4,
+    176.44
+   ],
+   "mid": [
+    142.95,
+    113.07
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0508852,37.1797590&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0503158,37.1737825&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0503158,37.1737825&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1521280106",
+   "highway": "unclassified",
+   "kind": "street",
+   "name": null,
+   "length_m": 113.5,
+   "net_length_m": 128.0,
+   "median_offset_m": 136.96,
+   "p90_offset_m": 167.63,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 1.0,
+   "median_offset_any_m": 0.0,
+   "net_length_core_m": 0.0,
+   "start": [
+    581.07,
+    98.07
+   ],
+   "mid": [
+    635.22,
+    81.12
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0501811,37.1804716&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0500288,37.1812983&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0500288,37.1812983&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1521280107",
+   "highway": "secondary",
+   "kind": "street",
+   "name": null,
+   "length_m": 142.1,
+   "net_length_m": 150.0,
+   "median_offset_m": 164.9,
+   "p90_offset_m": 212.39,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.08,
+   "median_offset_any_m": 32.42,
+   "net_length_core_m": 0.0,
+   "start": [
+    753.01,
+    129.91
+   ],
+   "mid": [
+    686.87,
+    113.13
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0504671,37.1830967&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0503164,37.1820869&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0503164,37.1820869&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1521288934",
+   "highway": "unclassified",
+   "kind": "street",
+   "name": null,
+   "length_m": 18.9,
+   "net_length_m": 24.0,
+   "median_offset_m": 176.37,
+   "p90_offset_m": 177.49,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 1.0,
+   "median_offset_any_m": 0.0,
+   "net_length_core_m": 0.0,
+   "start": [
+    688.97,
+    95.3
+   ],
+   "mid": [
+    695.11,
+    103.47
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0501562,37.1821189&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0502296,37.1822127&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0502296,37.1822127&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "39220427",
+   "highway": "track",
+   "kind": "track",
+   "name": null,
+   "length_m": 5192.9,
+   "net_length_m": 584.0,
+   "median_offset_m": 1389.26,
+   "p90_offset_m": 1555.86,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.0,
+   "median_offset_any_m": 1324.23,
+   "net_length_core_m": 0.0,
+   "start": [
+    -985.94,
+    1110.54
+   ],
+   "mid": [
+    -1227.78,
+    1266.92
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0592774,37.1565471&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0606823,37.1528548&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0606823,37.1528548&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "131946343",
+   "highway": "track",
+   "kind": "track",
+   "name": null,
+   "length_m": 5581.4,
+   "net_length_m": 2362.0,
+   "median_offset_m": 404.81,
+   "p90_offset_m": 1129.46,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 1.0,
+   "median_offset_any_m": 0.0,
+   "net_length_core_m": 268.0,
+   "start": [
+    770.28,
+    -1498.12
+   ],
+   "mid": [
+    339.89,
+    -560.23
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0358405,37.1833603&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0442667,37.1767893&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0442667,37.1767893&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "177008760",
+   "highway": "track",
+   "kind": "track",
+   "name": null,
+   "length_m": 46.5,
+   "net_length_m": 52.0,
+   "median_offset_m": 186.53,
+   "p90_offset_m": 191.79,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 1.0,
+   "median_offset_any_m": 0.0,
+   "net_length_core_m": 0.0,
+   "start": [
+    688.97,
+    95.3
+   ],
+   "mid": [
+    689.83,
+    71.4
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0501562,37.1821189&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0499414,37.1821321&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0499414,37.1821321&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "380706771",
+   "highway": "track",
+   "kind": "track",
+   "name": null,
+   "length_m": 654.3,
+   "net_length_m": 670.0,
+   "median_offset_m": 100.41,
+   "p90_offset_m": 200.48,
+   "coverage_3m": 0.024,
+   "coverage_8m": 0.048,
+   "coverage_any_3m": 0.039,
+   "median_offset_any_m": 59.3,
+   "net_length_core_m": 406.0,
+   "start": [
+    -88.47,
+    43.0
+   ],
+   "mid": [
+    21.3,
+    -267.17
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0496863,37.1702493&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0468997,37.1719253&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0468997,37.1719253&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "508946699",
+   "highway": "track",
+   "kind": "track",
+   "name": null,
+   "length_m": 585.9,
+   "net_length_m": 598.0,
+   "median_offset_m": 443.0,
+   "p90_offset_m": 611.64,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.0,
+   "median_offset_any_m": 158.55,
+   "net_length_core_m": 0.0,
+   "start": [
+    86.63,
+    -552.34
+   ],
+   "mid": [
+    -141.73,
+    -695.22
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0443376,37.1729226&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0430540,37.1694362&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0430540,37.1694362&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "668242888",
+   "highway": "track",
+   "kind": "track",
+   "name": null,
+   "length_m": 7423.0,
+   "net_length_m": 328.0,
+   "median_offset_m": 1079.6,
+   "p90_offset_m": 1203.51,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.012,
+   "median_offset_any_m": 143.18,
+   "net_length_core_m": 0.0,
+   "start": [
+    1274.63,
+    929.73
+   ],
+   "mid": [
+    1393.09,
+    836.33
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0576529,37.1910605&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0568138,37.1928692&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0568138,37.1928692&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "668768606",
+   "highway": "track",
+   "kind": "track",
+   "name": null,
+   "length_m": 1292.6,
+   "net_length_m": 1302.0,
+   "median_offset_m": 506.0,
+   "p90_offset_m": 881.52,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.0,
+   "median_offset_any_m": 368.34,
+   "net_length_core_m": 20.0,
+   "start": [
+    -281.57,
+    78.27
+   ],
+   "mid": [
+    -698.06,
+    425.73
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0500032,37.1673011&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0531249,37.1609424&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0531249,37.1609424&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "668768607",
+   "highway": "track",
+   "kind": "track",
+   "name": null,
+   "length_m": 1080.7,
+   "net_length_m": 1094.0,
+   "median_offset_m": 518.31,
+   "p90_offset_m": 636.47,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.0,
+   "median_offset_any_m": 350.77,
+   "net_length_core_m": 0.0,
+   "start": [
+    -424.04,
+    34.85
+   ],
+   "mid": [
+    -828.34,
+    -223.98
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0496131,37.1651259&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0472877,37.1589532&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0472877,37.1589532&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "668768608",
+   "highway": "track",
+   "kind": "track",
+   "name": null,
+   "length_m": 4274.9,
+   "net_length_m": 788.0,
+   "median_offset_m": 889.13,
+   "p90_offset_m": 1201.7,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.0,
+   "median_offset_any_m": 777.9,
+   "net_length_core_m": 0.0,
+   "start": [
+    -735.45,
+    -68.71
+   ],
+   "mid": [
+    -1117.8,
+    -131.06
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0486827,37.1603714&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0481225,37.1545339&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0481225,37.1545339&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "668768610",
+   "highway": "track",
+   "kind": "track",
+   "name": null,
+   "length_m": 2724.9,
+   "net_length_m": 354.0,
+   "median_offset_m": 1162.64,
+   "p90_offset_m": 1294.65,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.0,
+   "median_offset_any_m": 1162.64,
+   "net_length_core_m": 0.0,
+   "start": [
+    -794.14,
+    1171.05
+   ],
+   "mid": [
+    -852.25,
+    1336.24
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0598210,37.1594754&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0613051,37.1585882&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0613051,37.1585882&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "737417399",
+   "highway": "track",
+   "kind": "track",
+   "name": null,
+   "length_m": 603.9,
+   "net_length_m": 624.0,
+   "median_offset_m": 442.32,
+   "p90_offset_m": 662.87,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 1.0,
+   "median_offset_any_m": 0.0,
+   "net_length_core_m": 0.0,
+   "start": [
+    498.97,
+    -372.65
+   ],
+   "mid": [
+    420.6,
+    -637.5
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0459520,37.1792181&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0435725,37.1780216&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0435725,37.1780216&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "737417400",
+   "highway": "track",
+   "kind": "track",
+   "name": null,
+   "length_m": 52.5,
+   "net_length_m": 58.0,
+   "median_offset_m": 963.87,
+   "p90_offset_m": 983.74,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.207,
+   "median_offset_any_m": 10.59,
+   "net_length_core_m": 0.0,
+   "start": [
+    707.71,
+    -1067.86
+   ],
+   "mid": [
+    691.56,
+    -1085.43
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0397061,37.1824050&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0395482,37.1821584&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0395482,37.1821584&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "737417401",
+   "highway": "track",
+   "kind": "track",
+   "name": null,
+   "length_m": 958.6,
+   "net_length_m": 432.0,
+   "median_offset_m": 1138.91,
+   "p90_offset_m": 1297.31,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.023,
+   "median_offset_any_m": 38.28,
+   "net_length_core_m": 0.0,
+   "start": [
+    701.61,
+    -1129.04
+   ],
+   "mid": [
+    680.24,
+    -1298.49
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0391564,37.1823119&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0376341,37.1819856&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0376341,37.1819856&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "810456767",
+   "highway": "track",
+   "kind": "track",
+   "name": null,
+   "length_m": 674.4,
+   "net_length_m": 696.0,
+   "median_offset_m": 39.73,
+   "p90_offset_m": 102.61,
+   "coverage_3m": 0.08,
+   "coverage_8m": 0.141,
+   "coverage_any_3m": 0.089,
+   "median_offset_any_m": 39.73,
+   "net_length_core_m": 538.0,
+   "start": [
+    108.51,
+    103.0
+   ],
+   "mid": [
+    222.22,
+    -160.15
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0502254,37.1732567&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0478611,37.1749928&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0478611,37.1749928&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1053293540",
+   "highway": "track",
+   "kind": "track",
+   "name": null,
+   "length_m": 101.5,
+   "net_length_m": 110.0,
+   "median_offset_m": 1104.92,
+   "p90_offset_m": 1121.14,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.073,
+   "median_offset_any_m": 43.46,
+   "net_length_core_m": 0.0,
+   "start": [
+    1146.99,
+    1124.08
+   ],
+   "mid": [
+    1095.03,
+    1131.98
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0593990,37.1891117&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0594700,37.1883185&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0594700,37.1883185&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1053293541",
+   "highway": "track",
+   "kind": "track",
+   "name": null,
+   "length_m": 112.3,
+   "net_length_m": 118.0,
+   "median_offset_m": 856.9,
+   "p90_offset_m": 879.23,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.051,
+   "median_offset_any_m": 47.06,
+   "net_length_core_m": 0.0,
+   "start": [
+    1101.06,
+    858.99
+   ],
+   "mid": [
+    1050.87,
+    863.62
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0570174,37.1884105&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0570590,37.1876443&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0570590,37.1876443&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1053293542",
+   "highway": "track",
+   "kind": "track",
+   "name": null,
+   "length_m": 89.1,
+   "net_length_m": 94.0,
+   "median_offset_m": 891.1,
+   "p90_offset_m": 917.36,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.0,
+   "median_offset_any_m": 63.07,
+   "net_length_core_m": 0.0,
+   "start": [
+    1054.21,
+    870.21
+   ],
+   "mid": [
+    1041.41,
+    912.54
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0571182,37.1876953&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0574985,37.1874999&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0574985,37.1874999&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1460512820",
+   "highway": "track",
+   "kind": "track",
+   "name": null,
+   "length_m": 2959.4,
+   "net_length_m": 3068.0,
+   "median_offset_m": 558.3,
+   "p90_offset_m": 966.14,
+   "coverage_3m": 0.003,
+   "coverage_8m": 0.004,
+   "coverage_any_3m": 0.003,
+   "median_offset_any_m": 540.19,
+   "net_length_core_m": 472.0,
+   "start": [
+    -947.39,
+    1068.51
+   ],
+   "mid": [
+    203.83,
+    807.43
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0588998,37.1571356&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0565541,37.1747120&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0565541,37.1747120&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1509459894",
+   "highway": "track",
+   "kind": "track",
+   "name": null,
+   "length_m": 499.9,
+   "net_length_m": 524.0,
+   "median_offset_m": 209.34,
+   "p90_offset_m": 262.2,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 1.0,
+   "median_offset_any_m": 0.0,
+   "net_length_core_m": 370.0,
+   "start": [
+    637.47,
+    44.5
+   ],
+   "mid": [
+    493.32,
+    -144.54
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0496998,37.1813326&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0480014,37.1791318&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0480014,37.1791318&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1525051487",
+   "highway": "steps",
+   "kind": "track",
+   "name": null,
+   "length_m": 19.2,
+   "net_length_m": 22.0,
+   "median_offset_m": 166.57,
+   "p90_offset_m": 173.24,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.0,
+   "median_offset_any_m": 139.27,
+   "net_length_core_m": 0.0,
+   "start": [
+    264.41,
+    -418.05
+   ],
+   "mid": [
+    255.26,
+    -415.23
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0455441,37.1756369&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0455695,37.1754971&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0455695,37.1754971&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1525051489",
+   "highway": "steps",
+   "kind": "track",
+   "name": null,
+   "length_m": 2.4,
+   "net_length_m": 6.0,
+   "median_offset_m": 217.82,
+   "p90_offset_m": 218.37,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.0,
+   "median_offset_any_m": 28.64,
+   "net_length_core_m": 6.0,
+   "start": [
+    413.05,
+    -302.66
+   ],
+   "mid": [
+    414.26,
+    -302.72
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0465808,37.1779062&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0465803,37.1779248&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0465803,37.1779248&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1525051490",
+   "highway": "steps",
+   "kind": "track",
+   "name": null,
+   "length_m": 3.0,
+   "net_length_m": 6.0,
+   "median_offset_m": 227.48,
+   "p90_offset_m": 227.73,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.0,
+   "median_offset_any_m": 26.88,
+   "net_length_core_m": 6.0,
+   "start": [
+    416.03,
+    -312.84
+   ],
+   "mid": [
+    417.52,
+    -312.52
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0464894,37.1779518&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0464922,37.1779745&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0464922,37.1779745&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1525051491",
+   "highway": "path",
+   "kind": "track",
+   "name": null,
+   "length_m": 49.8,
+   "net_length_m": 58.0,
+   "median_offset_m": 208.29,
+   "p90_offset_m": 223.5,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.0,
+   "median_offset_any_m": 26.97,
+   "net_length_core_m": 58.0,
+   "start": [
+    410.67,
+    -265.38
+   ],
+   "mid": [
+    414.46,
+    -289.11
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0469158,37.1778699&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0467026,37.1779278&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0467026,37.1779278&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1525051492",
+   "highway": "path",
+   "kind": "track",
+   "name": null,
+   "length_m": 36.4,
+   "net_length_m": 42.0,
+   "median_offset_m": 244.47,
+   "p90_offset_m": 253.15,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.143,
+   "median_offset_any_m": 16.5,
+   "net_length_core_m": 10.0,
+   "start": [
+    419.0,
+    -312.21
+   ],
+   "mid": [
+    429.49,
+    -325.35
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0464950,37.1779971&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0463770,37.1781572&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0463770,37.1781572&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1525051493",
+   "highway": "path",
+   "kind": "track",
+   "name": null,
+   "length_m": 29.4,
+   "net_length_m": 36.0,
+   "median_offset_m": 213.73,
+   "p90_offset_m": 224.63,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.167,
+   "median_offset_any_m": 13.25,
+   "net_length_core_m": 36.0,
+   "start": [
+    415.91,
+    -274.64
+   ],
+   "mid": [
+    428.89,
+    -282.19
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0468326,37.1779500&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0467647,37.1781481&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0467647,37.1781481&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1525056107",
+   "highway": "path",
+   "kind": "track",
+   "name": null,
+   "length_m": 27.2,
+   "net_length_m": 30.0,
+   "median_offset_m": 237.24,
+   "p90_offset_m": 244.64,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.2,
+   "median_offset_any_m": 12.0,
+   "net_length_core_m": 30.0,
+   "start": [
+    419.0,
+    -312.21
+   ],
+   "mid": [
+    432.59,
+    -311.66
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0464950,37.1779971&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0464999,37.1782046&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0464999,37.1782046&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1525056108",
+   "highway": "path",
+   "kind": "track",
+   "name": null,
+   "length_m": 14.9,
+   "net_length_m": 20.0,
+   "median_offset_m": 253.04,
+   "p90_offset_m": 259.06,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.0,
+   "median_offset_any_m": 8.83,
+   "net_length_core_m": 0.0,
+   "start": [
+    442.66,
+    -334.83
+   ],
+   "mid": [
+    436.56,
+    -328.84
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0462918,37.1783584&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0463456,37.1782652&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0463456,37.1782652&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1525063137",
+   "highway": "path",
+   "kind": "track",
+   "name": null,
+   "length_m": 62.8,
+   "net_length_m": 72.0,
+   "median_offset_m": 279.55,
+   "p90_offset_m": 283.5,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.0,
+   "median_offset_any_m": 24.4,
+   "net_length_core_m": 0.0,
+   "start": [
+    442.66,
+    -334.83
+   ],
+   "mid": [
+    437.04,
+    -365.01
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0462918,37.1783584&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0460206,37.1782726&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0460206,37.1782726&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1525740531",
+   "highway": "track",
+   "kind": "track",
+   "name": null,
+   "length_m": 67.4,
+   "net_length_m": 72.0,
+   "median_offset_m": 262.34,
+   "p90_offset_m": 286.31,
+   "coverage_3m": 0.0,
+   "coverage_8m": 0.0,
+   "coverage_any_3m": 0.0,
+   "median_offset_any_m": 262.34,
+   "net_length_core_m": 72.0,
+   "start": [
+    364.04,
+    405.04
+   ],
+   "mid": [
+    365.17,
+    440.09
+   ],
+   "start_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0529390,37.1771580&zoom=18&basemap=satellite",
+   "mid_link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0532539,37.1771752&zoom=18&basemap=satellite",
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0532539,37.1771752&zoom=18&basemap=satellite"
+  }
+ ],
+ "gaps": [
+  {
+   "osm_id": "39220426",
+   "highway": "tertiary",
+   "length_m": 800.0,
+   "a": [
+    -239.27,
+    -6.78
+   ],
+   "b": [
+    -600.76,
+    699.9
+   ],
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0524277,37.1652385&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "52292675",
+   "highway": "secondary",
+   "length_m": 740.0,
+   "a": [
+    -241.44,
+    -23.85
+   ],
+   "b": [
+    -503.88,
+    -699.16
+   ],
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0461578,37.1656009&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "52292691",
+   "highway": "secondary",
+   "length_m": 86.0,
+   "a": [
+    619.61,
+    139.22
+   ],
+   "b": [
+    541.65,
+    173.27
+   ],
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0507002,37.1804787&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "380706772",
+   "highway": "residential",
+   "length_m": 116.0,
+   "a": [
+    -341.06,
+    197.87
+   ],
+   "b": [
+    -238.24,
+    235.54
+   ],
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0513556,37.1670917&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "380706773",
+   "highway": "residential",
+   "length_m": 306.0,
+   "a": [
+    -371.22,
+    252.79
+   ],
+   "b": [
+    -101.27,
+    387.43
+   ],
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0522454,37.1679137&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "380706773",
+   "highway": "residential",
+   "length_m": 80.0,
+   "a": [
+    -80.31,
+    392.73
+   ],
+   "b": [
+    -1.12,
+    400.4
+   ],
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0528731,37.1709764&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "508946700",
+   "highway": "service",
+   "length_m": 394.0,
+   "a": [
+    -453.54,
+    -537.65
+   ],
+   "b": [
+    -185.81,
+    -467.75
+   ],
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0438717,37.1673980&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1157483207",
+   "highway": "unclassified",
+   "length_m": 158.0,
+   "a": [
+    102.27,
+    -45.35
+   ],
+   "b": [
+    -29.04,
+    -120.68
+   ],
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0485959,37.1721265&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1521280106",
+   "highway": "unclassified",
+   "length_m": 126.0,
+   "a": [
+    581.07,
+    98.07
+   ],
+   "b": [
+    688.97,
+    95.3
+   ],
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0500288,37.1812712&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1521280107",
+   "highway": "secondary",
+   "length_m": 88.0,
+   "a": [
+    699.59,
+    110.93
+   ],
+   "b": [
+    619.61,
+    139.22
+   ],
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0504114,37.1816706&zoom=18&basemap=satellite"
+  },
+  {
+   "osm_id": "1521288934",
+   "highway": "unclassified",
+   "length_m": 22.0,
+   "a": [
+    688.97,
+    95.3
+   ],
+   "b": [
+    699.59,
+    110.93
+   ],
+   "link": "https://www.google.com/maps/@?api=1&map_action=map&center=54.0502174,37.1821971&zoom=18&basemap=satellite"
+  }
+ ]
+}
