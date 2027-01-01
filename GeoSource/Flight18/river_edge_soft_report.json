@@ -1,0 +1,83 @@
+{
+  "interior_distance_source_pixel_alpha": {
+    "0-1m": {
+      "pixels": 572,
+      "alpha_min_median_max": [
+        0.8766,
+        1.0,
+        1.0
+      ]
+    },
+    "1-2m": {
+      "pixels": 585,
+      "alpha_min_median_max": [
+        0.0,
+        0.5947,
+        1.0
+      ]
+    },
+    "2-3m": {
+      "pixels": 570,
+      "alpha_min_median_max": [
+        0.0,
+        0.0,
+        0.4509
+      ]
+    },
+    "3-4m": {
+      "pixels": 583,
+      "alpha_min_median_max": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "4-5m": {
+      "pixels": 567,
+      "alpha_min_median_max": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "version": "Flight18",
+  "mode": "--apply",
+  "result": "REJECT visual; trial shader and mask restored to prior verified baseline",
+  "original_mask_sha256": "8eb3dad3140948c31c5c2f2b1daeabaa6130958930dabfc8342cae0a0ed7de9d",
+  "new_mask_sha256": "571fe51c7f8f818c3d3fa06d6c2e8d9d0b1a675ba0dc4b713cd1f9ae142954da",
+  "original_hook_sha256": "0aaf1350d19ea1b5572a60220c011d33f49644b1c8311a32a94b0f797a985d29",
+  "new_hook_sha256": "91da5ca886acaa140705e5b047be202993c52433a6c624c9523750b2200b5708",
+  "mask_dimensions": [
+    2048,
+    2048
+  ],
+  "new_runtime_texture_count": 0,
+  "new_geometry_triangles": 0,
+  "river_additional_texture_samples": 2,
+  "pond_material_same_logic": true,
+  "red_channel_byte_exact": true,
+  "outside_mapped_river_plus_2p7m_and_440m_scope_byte_exact": true,
+  "existing_pond_mask_byte_exact": true,
+  "affected_unique_source_pixels": 16031,
+  "shore_green_pixels": 4117,
+  "interior_blue_pixels": 13683,
+  "shore_fade_width_m": "authored 1.8\u20132.95m, not geographic measurement",
+  "green_boundary_cpu_alpha_min_median_max": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "boundary_samples": 619,
+  "preserved_asset_hashes": {
+    "T_Ground.png": "ef3926bc8632d1ad2f4f552340a8f20c6f5b49041dbd0f5c76f0f866ca551b6a",
+    "T_Lawn.png": "d9ac15327c945a292e525284860f6aa6118ccc1fd3aa79ba7937d4cc10688bad",
+    "UpaWaterVisual13.mesh.json": "56cc06fed05dd8eabbb079719273eeab12bf5413c4cdf914c81c505accec3924",
+    "Ponds10.mesh.json": "5b8e2a3f82afce9567da6907bfc9ad55f7590349bb907ee9b7d8f1cfad71943a",
+    "UpaBridgeVisual12.mesh.json": "6d56b314ede37126fc7f37cc0fa73a18471a08d806a5be61a96b90981331f6bd",
+    "StreetSurface10.mesh.json": "be9bbde33b3830eb182b50c94c72ac66c825b1350d283a4dfa0d836c02555087"
+  },
+  "actual_UE_pending": false,
+  "restored_mask_sha256": "8eb3dad3140948c31c5c2f2b1daeabaa6130958930dabfc8342cae0a0ed7de9d",
+  "restored_hook_sha256": "0aaf1350d19ea1b5572a60220c011d33f49644b1c8311a32a94b0f797a985d29"
+}
