@@ -1,0 +1,154 @@
+{
+  "version": "Flight23",
+  "mode": "--apply",
+  "result": "PASS static",
+  "zones": [
+    {
+      "zone": "R01_east_verge",
+      "bounds_m": [
+        -196.0,
+        243.615,
+        -177.0,
+        252.596
+      ],
+      "mask_area_m2": 76.57,
+      "changed_pixels": 121,
+      "average_opacity": 0.383,
+      "max_opacity": 0.573,
+      "old_rgb": [
+        70.34,
+        89.17,
+        48.6
+      ],
+      "new_rgb": [
+        86.15,
+        97.74,
+        59.52
+      ],
+      "protected_exact": true,
+      "outside_mask_exact": true
+    },
+    {
+      "zone": "R05_north_verge",
+      "bounds_m": [
+        -87.0,
+        272.013,
+        -45.0,
+        286.985
+      ],
+      "mask_area_m2": 169.27,
+      "changed_pixels": 251,
+      "average_opacity": 0.475,
+      "max_opacity": 0.742,
+      "old_rgb": [
+        67.24,
+        86.77,
+        47.31
+      ],
+      "new_rgb": [
+        88.83,
+        98.43,
+        62.09
+      ],
+      "protected_exact": true,
+      "outside_mask_exact": true
+    },
+    {
+      "zone": "R05_south_verge",
+      "bounds_m": [
+        -85.0,
+        263.957,
+        -47.0,
+        277.887
+      ],
+      "mask_area_m2": 153.15,
+      "changed_pixels": 227,
+      "average_opacity": 0.391,
+      "max_opacity": 0.63,
+      "old_rgb": [
+        70.13,
+        86.92,
+        48.41
+      ],
+      "new_rgb": [
+        86.65,
+        96.78,
+        59.76
+      ],
+      "protected_exact": true,
+      "outside_mask_exact": true
+    },
+    {
+      "zone": "R08_driveway_fringe",
+      "bounds_m": [
+        153.336,
+        119.0,
+        161.2,
+        145.0
+      ],
+      "mask_area_m2": 99.96,
+      "changed_pixels": 165,
+      "average_opacity": 0.368,
+      "max_opacity": 0.762,
+      "old_rgb": [
+        69.63,
+        87.28,
+        47.01
+      ],
+      "new_rgb": [
+        91.01,
+        96.28,
+        59.33
+      ],
+      "protected_exact": true,
+      "outside_mask_exact": true
+    },
+    {
+      "zone": "R10_lane_gravel_fringe",
+      "bounds_m": [
+        60.867,
+        87.0,
+        75.2,
+        105.0
+      ],
+      "mask_area_m2": 116.73,
+      "changed_pixels": 130,
+      "average_opacity": 0.54,
+      "max_opacity": 0.851,
+      "old_rgb": [
+        82.18,
+        95.44,
+        55.24
+      ],
+      "new_rgb": [
+        117.56,
+        119.09,
+        89.59
+      ],
+      "protected_exact": true,
+      "outside_mask_exact": true
+    }
+  ],
+  "total_changed_pixels": 894,
+  "base_sha256": "dab6506f0e7370f655084d1b9b55bc1fbc3f41d3e25de0e10cc5e458af264b61",
+  "new_sha256": "ef3926bc8632d1ad2f4f552340a8f20c6f5b49041dbd0f5c76f0f866ca551b6a",
+  "materials": [
+    {
+      "slug": "gravel_road",
+      "source": "https://polyhaven.com/a/gravel_road",
+      "license": "CC0",
+      "sha256": "29f4006774495be77f682556ef608b4d51fbc44c0fb7d6d9fb745cc1377821ee"
+    },
+    {
+      "slug": "sparse_grass",
+      "source": "https://polyhaven.com/a/sparse_grass",
+      "license": "CC0",
+      "sha256": "a5d961e1708bd2920cff575b157cd4d1ade1acd78b4ca4865256b20f073a0bdb"
+    }
+  ],
+  "geometry_changes": 0,
+  "collision_changes": 0,
+  "new_runtime_assets": 0,
+  "site_epoch": "September 2013 visual reference, not survey",
+  "actual_UE_pending": true
+}

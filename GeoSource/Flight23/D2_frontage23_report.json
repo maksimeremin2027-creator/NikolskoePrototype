@@ -1,0 +1,42 @@
+{
+  "baseline_scene_sha": "82da1a958713b190eef01d8bbe731d1bda558ae01a5edd9edef2ff2ffa580470",
+  "baseline_mesh_sha": "4bc9e88972bf29aed95fadf35ff01f2ad0f263e5a47faa4689ffeb0eebd4f6df",
+  "scope": "1415972753",
+  "other_fences_unchanged": 125,
+  "rng_exact": true,
+  "old_target_range": [
+    93816,
+    102616,
+    45413,
+    50809
+  ],
+  "new_target_range": [
+    93816,
+    104192,
+    45413,
+    51810
+  ],
+  "old_target_materials": {
+    "Onyx": 336,
+    "Larch": 40,
+    "D2MatteWine": 5010,
+    "Charcoal": 10
+  },
+  "new_target_materials": {
+    "Onyx": 244,
+    "Larch": 40,
+    "D2MatteWine": 6113
+  },
+  "old_counts": {
+    "fence_m": 15722.767851196691,
+    "gates": 146
+  },
+  "new_counts": {
+    "fence_m": 15722.840656040189,
+    "gates": 144
+  },
+  "synthetic_gates_removed": 2,
+  "applied": true,
+  "new_scene_sha": "29472d72a5b795ee65a068f0307043ebc464891baef0f4844cd76fa96294f226",
+  "new_mesh_sha": "c0c2c1b16586040a5dc44a627c1dfaa5644ebddfd4d205072639e8ac037c003d"
+}

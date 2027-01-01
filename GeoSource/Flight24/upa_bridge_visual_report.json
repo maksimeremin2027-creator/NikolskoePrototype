@@ -1,0 +1,38 @@
+{
+  "name": "UpaBridgeVisual12",
+  "category": "detail",
+  "osm_id": "52292691",
+  "old_bridge_length_m": 92.98751486014051,
+  "derived_deck_raise_m": 0.4,
+  "exact_existing_deck_clearance_min": 0.120000000000001,
+  "span_endpoints": [
+    [
+      619.6136150469157,
+      139.22144650936238
+    ],
+    [
+      534.4003684106749,
+      176.44214663141878
+    ]
+  ],
+  "approx_visible_bar_count": 980,
+  "mesh_faces": 8970,
+  "vertices": 11782,
+  "triangles": 17470,
+  "zero_degenerate_faces": true,
+  "collision": "NoCollision/detail",
+  "materials": {
+    "BridgeRoadVisual": 188,
+    "BridgeCenterFade": 90,
+    "BridgeEdgeGrit": 188,
+    "BridgeCenterWorn": 4,
+    "BridgeConcreteDark": 380,
+    "BridgeConcretePaint": 504,
+    "BridgeConcreteWear": 546,
+    "BridgeRailGreen": 5836,
+    "BridgeRailRust": 804,
+    "BridgeRailPost": 390,
+    "BridgeBarrierWhite": 40
+  },
+  "historical_reference": "September 2013 / not modern 2026"
+}

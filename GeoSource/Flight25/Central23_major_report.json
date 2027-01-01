@@ -1,0 +1,37 @@
+{
+  "phase": "major",
+  "dry_virtual_chain": false,
+  "applied": true,
+  "source_sha": "29472d72a5b795ee65a068f0307043ebc464891baef0f4844cd76fa96294f226",
+  "results": {
+    "Homes10": {
+      "targets": {
+        "1415972717": {
+          "old_faces": 240,
+          "new_faces": 73
+        },
+        "1415972769": {
+          "old_faces": 337,
+          "new_faces": 91
+        }
+      },
+      "other_sections_exact": 419
+    },
+    "Fences10": {
+      "targets": {
+        "1415972717": {
+          "old_faces": 327,
+          "new_faces": 265
+        }
+      },
+      "other_sections_exact": 125
+    }
+  },
+  "seed_counts_exact": true,
+  "all_gardens_exact": true,
+  "candidate_source_sha": "93b080a3a1eff60b6b13a15d52febf9585f18b5ca4aac00e1e5c661839f19f40",
+  "candidate_meshes_sha": {
+    "Homes10.mesh.json": "485763f958d24c094636f04d92b485b0876fee7afffd7bc85b382911ce3676ab",
+    "Fences10.mesh.json": "a8eb0caa073dd691fe6c61df9ec82529786fd4b2fe94d9bd55486512f8fccd89"
+  }
+}

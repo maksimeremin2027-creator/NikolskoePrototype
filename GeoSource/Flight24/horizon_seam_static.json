@@ -1,0 +1,18 @@
+{
+  "version": "Flight24",
+  "result": "PASS static",
+  "original_ground_sha256": "b1dcb73c0ad9600b968c118198158e3146175a351125499d4ffa3098fbe4c4f6",
+  "original_hook_sha256": "dfc1825e08994bc55885f30bc570efefa16070e2eadb6f10b0c27a0b4cf87b54",
+  "new_hook_sha256": "7894e75ba587f5965a6c26725c917013f282a9bc0f401ecfb029da3879511b06",
+  "new_texture_sha256": "d0d6b2bcb5aaab8790647f8462ea95c268f737e9ff4b0572c0d2835a2feca1c4",
+  "new_texture_size": [
+    512,
+    512
+  ],
+  "old_transition_m": 200,
+  "new_transition_m": 40,
+  "mirror_boundary_checks": "PASS",
+  "unchanged_ground": true,
+  "DEM_and_collision_untouched": true,
+  "runtime_pending": true
+}
