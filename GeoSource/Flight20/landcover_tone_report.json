@@ -1,0 +1,80 @@
+{
+  "version": "Flight20",
+  "mode": "--apply",
+  "result": "PASS static",
+  "original_ground_sha256": "ef3926bc8632d1ad2f4f552340a8f20c6f5b49041dbd0f5c76f0f866ca551b6a",
+  "new_ground_sha256": "b1dcb73c0ad9600b968c118198158e3146175a351125499d4ffa3098fbe4c4f6",
+  "changed_unique_pixels": 1977931,
+  "source_polygons": [
+    {
+      "osm_farmland_id": "1157483208",
+      "zone": "west_olive_farmland",
+      "osm_full_area_m2": 1700762.5,
+      "inside_playable_area_m2": 1051930.0,
+      "authored_crop_bounds_m": [
+        -1450.0,
+        -1450.0,
+        -333.196,
+        -48.652
+      ],
+      "affected_source_pixels": 1744296,
+      "affected_area_m2": 935713.29,
+      "mean_previous_rgb": [
+        80.39,
+        99.4,
+        59.05
+      ],
+      "mean_new_rgb": [
+        74.17,
+        88.31,
+        54.21
+      ],
+      "average_alpha": 0.6934,
+      "max_alpha": 0.76,
+      "protected_exact": true,
+      "outside_polygon_exact": true,
+      "macro_photo_only_no_rows": true
+    },
+    {
+      "osm_farmland_id": "1146049856",
+      "zone": "east_open_pale_farmland",
+      "osm_full_area_m2": 128336.0,
+      "inside_playable_area_m2": 128336.0,
+      "authored_crop_bounds_m": [
+        594.364,
+        -796.706,
+        1023.725,
+        -373.198
+      ],
+      "affected_source_pixels": 233635,
+      "affected_area_m2": 125331.58,
+      "mean_previous_rgb": [
+        91.63,
+        92.09,
+        67.15
+      ],
+      "mean_new_rgb": [
+        108.52,
+        104.27,
+        79.98
+      ],
+      "average_alpha": 0.6742,
+      "max_alpha": 0.76,
+      "protected_exact": true,
+      "outside_polygon_exact": true,
+      "macro_photo_only_no_rows": true
+    }
+  ],
+  "excluded_other_farmland": [
+    "1147322898",
+    "1147322899",
+    "1373196223"
+  ],
+  "no_new_ground_texture_assets": true,
+  "new_triangles": 0,
+  "geometry_collision_unchanged": true,
+  "source_osm_geometry_unchanged": true,
+  "outer_50m_band_exact": true,
+  "far_ring_geometry_and_texture_unchanged": true,
+  "actual_UE_pending": true
+}

@@ -1,0 +1,116 @@
+{
+  "version": "Flight20",
+  "mode": "--apply",
+  "result": "PASS static",
+  "mesh": "RoadShoulderSkirt16",
+  "category": "detail",
+  "intended_collision": "NoCollision",
+  "new_triangles": 314,
+  "max_allowed_triangles": 1000,
+  "zero_degenerate": true,
+  "source_hashes_unchanged": {
+    "StreetSurface10": "be9bbde33b3830eb182b50c94c72ac66c825b1350d283a4dfa0d836c02555087",
+    "VillageDirt11": "24d735d17a482ab6d0c43827ac34a0cef3fa9a3b6b56b70b3d459deaee83cada",
+    "UpaWaterVisual13": "56cc06fed05dd8eabbb079719273eeab12bf5413c4cdf914c81c505accec3924",
+    "Relief10_00": "b4779c19027fbf14f2aad74a263e326fd76006f303d81236cb8b07bc11469351",
+    "Relief10_01": "543c63c2d71af7da4a5f4182b377a3a0fa4a1e77a70a1ee88b8811ec85d3c599",
+    "Relief10_10": "b52867745f529a5b62d0d011fbbbc00b03ac7dd649a2fabb2a44ec676179319a",
+    "Relief10_11": "12e1d8ab011d55cf6d405a77aa0865d9efa9ef96ee811053b1b06c354a3ab36a"
+  },
+  "sections": [
+    {
+      "zone": "R01",
+      "exact_source_road_id": "380706772",
+      "material": "OldPavement",
+      "strip_segments": 41,
+      "source_edge_length_m": 44.338,
+      "triangles": 82,
+      "area_m2": 17.289,
+      "max_xy_overlap_with_existing_road_top_m2": 0,
+      "min_outer_clearance_beyond_existing_road_edge_m": 0.3451,
+      "max_road_edge_gap_above_actual_relief_m": 0.3233,
+      "sample_width_range_m": [
+        0.3451,
+        0.455
+      ],
+      "sides": {
+        "-1": 24,
+        "1": 17
+      },
+      "skipped": {
+        "existing_top_or_access": 7
+      }
+    },
+    {
+      "zone": "R05",
+      "exact_source_road_id": "380706772",
+      "material": "OldPavement",
+      "strip_segments": 42,
+      "source_edge_length_m": 46.091,
+      "triangles": 84,
+      "area_m2": 18.507,
+      "max_xy_overlap_with_existing_road_top_m2": 0,
+      "min_outer_clearance_beyond_existing_road_edge_m": 0.345,
+      "max_road_edge_gap_above_actual_relief_m": 0.3526,
+      "sample_width_range_m": [
+        0.345,
+        0.455
+      ],
+      "sides": {
+        "-1": 21,
+        "1": 21
+      },
+      "skipped": {
+        "existing_top_or_access": 10
+      }
+    },
+    {
+      "zone": "R08",
+      "exact_source_road_id": "1415972714",
+      "material": "Tarmac",
+      "strip_segments": 37,
+      "source_edge_length_m": 40.629,
+      "triangles": 74,
+      "area_m2": 16.354,
+      "max_xy_overlap_with_existing_road_top_m2": 0,
+      "min_outer_clearance_beyond_existing_road_edge_m": 0.345,
+      "max_road_edge_gap_above_actual_relief_m": 0.3207,
+      "sample_width_range_m": [
+        0.345,
+        0.455
+      ],
+      "sides": {
+        "1": 22,
+        "-1": 15
+      },
+      "skipped": {
+        "existing_top_or_access": 7
+      }
+    },
+    {
+      "zone": "R10",
+      "exact_source_road_id": "1415972714",
+      "material": "Tarmac",
+      "strip_segments": 37,
+      "source_edge_length_m": 40.606,
+      "triangles": 74,
+      "area_m2": 16.52,
+      "max_xy_overlap_with_existing_road_top_m2": 0,
+      "min_outer_clearance_beyond_existing_road_edge_m": 0.345,
+      "max_road_edge_gap_above_actual_relief_m": 0.3118,
+      "sample_width_range_m": [
+        0.345,
+        0.455
+      ],
+      "sides": {
+        "1": 22,
+        "-1": 15
+      },
+      "skipped": {
+        "existing_top_or_access": 7
+      }
+    }
+  ],
+  "new_mesh_sha256": "89044dd7c6d5b0e69091267a1acb62d23c5cc3a64af73f14c9300a615c7635f1",
+  "actual_UE_pending": true
+}
