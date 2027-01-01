@@ -1,0 +1,78 @@
+{
+  "version": "Horizon13",
+  "classification": "visual-only background; known DEM sampled coarse, approximate non-OSM landcover",
+  "dem_sources": [
+    {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N54_00_E037_00_DEM/Copernicus_DSM_COG_10_N54_00_E037_00_DEM.tif",
+      "sha256": "be28e96ff8f3f1ad3c2269cdae1a3f34b8daa0c09efb822d7c1367440b2c635e"
+    },
+    {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N53_00_E037_00_DEM/Copernicus_DSM_COG_10_N53_00_E037_00_DEM.tif",
+      "sha256": "7a913df5b482306a90844273d61b212c1eec1e155c24cb70b9ce3304df85c193"
+    }
+  ],
+  "license_attribution": "Produced using Copernicus WorldDEM-30 \u00a9 DLR e.V. 2010\u20132014 and \u00a9 Airbus Defence and Space GmbH 2014\u20132018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+  "origin": [
+    54.0493,
+    37.1716
+  ],
+  "vertical_reference_m": 173,
+  "inner_m": 1500.0,
+  "outer_m": 9500.0,
+  "source_native_resolution_m": 30,
+  "inner_dem_vs_core_encoding_max_m": 0.003905973566332932,
+  "inner_game_seam_error_m": 0.0,
+  "area_m2": 351999999.9999945,
+  "expected_area_m2": 352000000.0,
+  "corners_exact": true,
+  "all_terrain_outside_playable": true,
+  "triangles": 35728,
+  "vertices": 18664,
+  "parts": [
+    {
+      "name": "DistantHorizon13_North",
+      "vertices": 4666,
+      "triangles": 8932,
+      "min_z": -31.727386,
+      "max_z": 106.785695
+    },
+    {
+      "name": "DistantHorizon13_West",
+      "vertices": 4666,
+      "triangles": 8932,
+      "min_z": -23.641783,
+      "max_z": 98.10763
+    },
+    {
+      "name": "DistantHorizon13_South",
+      "vertices": 4666,
+      "triangles": 8932,
+      "min_z": -32.769332,
+      "max_z": 95.391518
+    },
+    {
+      "name": "DistantHorizon13_East",
+      "vertices": 4666,
+      "triangles": 8932,
+      "min_z": -30.0,
+      "max_z": 106.785695
+    }
+  ],
+  "existing_osm_colour_counts": {
+    "field": 5,
+    "forest": 23,
+    "water": 10
+  },
+  "texture_size": [
+    2048,
+    2048
+  ],
+  "texture_sha256": "faec945219137994c1a6783833e0eb4c99c7cb66cf5a0ebc2662694cbda96781",
+  "files": {
+    "DistantHorizon13_North.mesh.json": "7cbdca471f026d6a760a7ad0ec6251779fb938876c71ef5be7f2b197eb4579e5",
+    "DistantHorizon13_West.mesh.json": "fd95cf106e57b2119a032e72009c838ae8da4ca712060e454c9112e9cb20c64b",
+    "DistantHorizon13_South.mesh.json": "29322eef09943b9afa9fbfdcace3bb01683a809ea6b61a1e59debc70dd9e4db5",
+    "DistantHorizon13_East.mesh.json": "1b5a97275034a0a8d6306be9880070642f4eab4df9826812d5cd34d8f14fe69b"
+  },
+  "core_heightmap_sha256": "5af19ef17b1beaac0cf778a84bf6ff93e049ffbb91a7dc02d7691f1df2df04a7"
+}

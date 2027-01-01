@@ -1,0 +1,40 @@
+{
+  "origin_lat_lon": [
+    54.0493,
+    37.1716
+  ],
+  "size_m": [
+    3000.0,
+    3000.0
+  ],
+  "resolution": [
+    505,
+    505
+  ],
+  "ue_xy_scale_cm": 595.2380952380953,
+  "ue_z_scale": 100,
+  "vertical_reference_m": 173,
+  "dem_min_m": 139.39,
+  "dem_max_m": 206.48,
+  "height_encoding_max_error_m": 0.00391,
+  "counts": {
+    "road": 51,
+    "building": 76,
+    "water": 23,
+    "forest": 23,
+    "field": 5,
+    "settlement": 31
+  },
+  "geodata_source": "https://api.openstreetmap.org/api/0.6/map?bbox=37.1485,54.0358,37.1947,54.0628",
+  "dem_source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N54_00_E037_00_DEM/Copernicus_DSM_COG_10_N54_00_E037_00_DEM.tif",
+  "note": "30 m surface model, oversampled to fit Unreal grid; not 6 m actual accuracy. Local WGS84 tangent-plane approximation. No game scene imported or tested yet.",
+  "satellite_buildings": {
+    "count": 337,
+    "available_height_count": 0,
+    "available_confidence_count": 0,
+    "source": "https://github.com/microsoft/GlobalMLBuildingFootprints",
+    "data_url": "https://minedbuildings.z5.web.core.windows.net/global-buildings/2026-02-03/global-buildings.geojsonl/RegionName=Russia/quadkey=120310300/part-00103-4feead82-d499-422b-94cb-c036c212127a.c000.csv.gz",
+    "license": "CDLA Permissive 2.0",
+    "note": "Separate source layer. Overlaps OSM; do not sum counts; deduplicate and visually check before import."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "conditional: same-pose actual F25 before/after required",
+  "applied": true,
+  "source_sha": "93b080a3a1eff60b6b13a15d52febf9585f18b5ca4aac00e1e5c661839f19f40",
+  "mesh_sha_before": "7282e4ef1e14ddde57d887eeea554ad34341104aa720c2dbb1e0b6d461b6fe9a",
+  "historical_pano": "pZpF4hPBrYMEO0eKcqJlGw",
+  "same_pose_runtime_before": [
+    0.17,
+    173.459,
+    -8.643147847525615,
+    -18.600000381469727,
+    0
+  ],
+  "target": {
+    "1415972742": {
+      "old_faces": 225,
+      "new_faces": 230
+    }
+  },
+  "other_homes_exact": 420,
+  "unchanged_original_target_vertices": 472,
+  "moved_annex_vertices": 46,
+  "added_shutter_vertices": 8,
+  "changed_existing_topology": false,
+  "old_material_slots_exact": true,
+  "fences_gardens_rng_exact": true,
+  "source_sha_after": "fe40050442cd11622a5ddfea6893913f958c23892f8bc564791201724528b726",
+  "mesh_sha_after": "66fd6b8fea36f1cc33fe094758d8988ef6b8f872eff3abdeac747eca0fe08161"
+}

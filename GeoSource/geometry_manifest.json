@@ -1,0 +1,5082 @@
+{
+  "coordinate_convention": "Blender meters X east Y north Z up; UE expected cm X east Y south Z up after FBX axis conversion, check axis marker",
+  "terrain_grid": {
+    "resolution": 253,
+    "spacing_m": 11.904761904761905,
+    "chunks": 16,
+    "native_dem_resolution_about_m": 30,
+    "height_reference_m": 173,
+    "min_relative_m": -33.1484375,
+    "max_relative_m": 33.484375,
+    "extents_m": [
+      -1500,
+      1500,
+      -1500,
+      1500
+    ]
+  },
+  "playerstart": {
+    "ue_x_cm": -1889.134,
+    "ue_y_cm": -6365.029,
+    "ue_z_cm": -656.167,
+    "ue_yaw_deg": -17.165,
+    "terrain_z_cm": -823.167,
+    "description": "On central asphalt street, heading east-northeast, 1.5m above road. Verify UE import axes/scale with reference marker."
+  },
+  "road_segments": [
+    {
+      "osm_id": "39220425",
+      "class": "secondary",
+      "width_m": 6.2,
+      "length_m": 1319.5329865584772,
+      "bridge": false
+    },
+    {
+      "osm_id": "39220426",
+      "class": "tertiary",
+      "width_m": 5.8,
+      "length_m": 1835.4732315731212,
+      "bridge": false
+    },
+    {
+      "osm_id": "39220427",
+      "class": "track",
+      "width_m": 3.1,
+      "length_m": 581.0335294235774,
+      "bridge": false
+    },
+    {
+      "osm_id": "52292675",
+      "class": "secondary",
+      "width_m": 6.2,
+      "length_m": 1591.4555935522812,
+      "bridge": false
+    },
+    {
+      "osm_id": "52292691",
+      "class": "secondary",
+      "width_m": 6.2,
+      "length_m": 92.98751486014051,
+      "bridge": true
+    },
+    {
+      "osm_id": "131946343",
+      "class": "track",
+      "width_m": 3.1,
+      "length_m": 2303.8990234122057,
+      "bridge": false
+    },
+    {
+      "osm_id": "177008760",
+      "class": "track",
+      "width_m": 3.1,
+      "length_m": 46.51422961665224,
+      "bridge": false
+    },
+    {
+      "osm_id": "380706771",
+      "class": "track",
+      "width_m": 3.1,
+      "length_m": 654.2890880506118,
+      "bridge": false
+    },
+    {
+      "osm_id": "380706772",
+      "class": "residential",
+      "width_m": 4.9,
+      "length_m": 388.5259953707442,
+      "bridge": false
+    },
+    {
+      "osm_id": "380706773",
+      "class": "residential",
+      "width_m": 4.9,
+      "length_m": 403.91524392337647,
+      "bridge": false
+    },
+    {
+      "osm_id": "380708626",
+      "class": "residential",
+      "width_m": 4.9,
+      "length_m": 164.58265176933324,
+      "bridge": false
+    },
+    {
+      "osm_id": "498171220",
+      "class": "residential",
+      "width_m": 4.9,
+      "length_m": 1130.7248650376912,
+      "bridge": false
+    },
+    {
+      "osm_id": "498171221",
+      "class": "service",
+      "width_m": 3.8,
+      "length_m": 530.8254155857385,
+      "bridge": false
+    },
+    {
+      "osm_id": "508946699",
+      "class": "track",
+      "width_m": 3.1,
+      "length_m": 585.8572047131383,
+      "bridge": false
+    },
+    {
+      "osm_id": "508946700",
+      "class": "service",
+      "width_m": 3.8,
+      "length_m": 388.3828542252845,
+      "bridge": false
+    },
+    {
+      "osm_id": "668242888",
+      "class": "track",
+      "width_m": 3.1,
+      "length_m": 322.93209570369464,
+      "bridge": false
+    },
+    {
+      "osm_id": "668768606",
+      "class": "track",
+      "width_m": 3.1,
+      "length_m": 1292.6261569544836,
+      "bridge": false
+    },
+    {
+      "osm_id": "668768607",
+      "class": "track",
+      "width_m": 3.1,
+      "length_m": 1080.7427839725199,
+      "bridge": false
+    },
+    {
+      "osm_id": "668768608",
+      "class": "track",
+      "width_m": 3.1,
+      "length_m": 780.8257173682999,
+      "bridge": false
+    },
+    {
+      "osm_id": "668768610",
+      "class": "track",
+      "width_m": 3.1,
+      "length_m": 349.8649495105511,
+      "bridge": false
+    },
+    {
+      "osm_id": "737417399",
+      "class": "track",
+      "width_m": 3.1,
+      "length_m": 603.8739921540058,
+      "bridge": false
+    },
+    {
+      "osm_id": "737417400",
+      "class": "track",
+      "width_m": 3.1,
+      "length_m": 52.54909547670394,
+      "bridge": false
+    },
+    {
+      "osm_id": "737417401",
+      "class": "track",
+      "width_m": 3.1,
+      "length_m": 420.22647032659927,
+      "bridge": false
+    },
+    {
+      "osm_id": "810456767",
+      "class": "track",
+      "width_m": 3.1,
+      "length_m": 674.4421181328253,
+      "bridge": false
+    },
+    {
+      "osm_id": "962494284",
+      "class": "residential",
+      "width_m": 4.9,
+      "length_m": 362.3615643731126,
+      "bridge": false
+    },
+    {
+      "osm_id": "1053293535",
+      "class": "residential",
+      "width_m": 4.9,
+      "length_m": 105.54675387469727,
+      "bridge": false
+    },
+    {
+      "osm_id": "1053293536",
+      "class": "residential",
+      "width_m": 4.9,
+      "length_m": 96.67865357876686,
+      "bridge": false
+    },
+    {
+      "osm_id": "1053293537",
+      "class": "residential",
+      "width_m": 4.9,
+      "length_m": 159.76288477021725,
+      "bridge": false
+    },
+    {
+      "osm_id": "1053293538",
+      "class": "residential",
+      "width_m": 4.9,
+      "length_m": 490.62014575728585,
+      "bridge": false
+    },
+    {
+      "osm_id": "1053293539",
+      "class": "residential",
+      "width_m": 4.9,
+      "length_m": 121.6973286458293,
+      "bridge": false
+    },
+    {
+      "osm_id": "1053293540",
+      "class": "track",
+      "width_m": 3.1,
+      "length_m": 101.54122780568318,
+      "bridge": false
+    },
+    {
+      "osm_id": "1053293541",
+      "class": "track",
+      "width_m": 3.1,
+      "length_m": 112.26356113616836,
+      "bridge": false
+    },
+    {
+      "osm_id": "1053293542",
+      "class": "track",
+      "width_m": 3.1,
+      "length_m": 89.13598557321305,
+      "bridge": false
+    },
+    {
+      "osm_id": "1157483202",
+      "class": "unclassified",
+      "width_m": 4.8,
+      "length_m": 128.76687685923838,
+      "bridge": false
+    },
+    {
+      "osm_id": "1157483207",
+      "class": "unclassified",
+      "width_m": 4.8,
+      "length_m": 166.27828517704026,
+      "bridge": false
+    },
+    {
+      "osm_id": "1415972714",
+      "class": "secondary",
+      "width_m": 6.2,
+      "length_m": 801.7811062287625,
+      "bridge": false
+    },
+    {
+      "osm_id": "1460512820",
+      "class": "track",
+      "width_m": 3.1,
+      "length_m": 2959.390825970804,
+      "bridge": false
+    },
+    {
+      "osm_id": "1509459894",
+      "class": "track",
+      "width_m": 3.1,
+      "length_m": 499.92696486437194,
+      "bridge": false
+    },
+    {
+      "osm_id": "1521280106",
+      "class": "unclassified",
+      "width_m": 4.8,
+      "length_m": 113.5247907153215,
+      "bridge": false
+    },
+    {
+      "osm_id": "1521280107",
+      "class": "secondary",
+      "width_m": 6.2,
+      "length_m": 142.1405009084629,
+      "bridge": false
+    },
+    {
+      "osm_id": "1521288934",
+      "class": "unclassified",
+      "width_m": 4.8,
+      "length_m": 18.918498398387925,
+      "bridge": false
+    },
+    {
+      "osm_id": "1525051487",
+      "class": "steps",
+      "width_m": 1.2,
+      "length_m": 19.16009518892008,
+      "bridge": false
+    },
+    {
+      "osm_id": "1525051489",
+      "class": "steps",
+      "width_m": 1.2,
+      "length_m": 2.4330683109231397,
+      "bridge": false
+    },
+    {
+      "osm_id": "1525051490",
+      "class": "steps",
+      "width_m": 1.2,
+      "length_m": 3.031836541340892,
+      "bridge": false
+    },
+    {
+      "osm_id": "1525051491",
+      "class": "path",
+      "width_m": 1.2,
+      "length_m": 49.82666358571714,
+      "bridge": false
+    },
+    {
+      "osm_id": "1525051492",
+      "class": "path",
+      "width_m": 1.2,
+      "length_m": 36.35666364544852,
+      "bridge": false
+    },
+    {
+      "osm_id": "1525051493",
+      "class": "path",
+      "width_m": 1.2,
+      "length_m": 29.42205483396539,
+      "bridge": false
+    },
+    {
+      "osm_id": "1525056107",
+      "class": "path",
+      "width_m": 1.2,
+      "length_m": 27.204107712578818,
+      "bridge": false
+    },
+    {
+      "osm_id": "1525056108",
+      "class": "path",
+      "width_m": 1.2,
+      "length_m": 14.85124112813437,
+      "bridge": false
+    },
+    {
+      "osm_id": "1525063137",
+      "class": "path",
+      "width_m": 1.2,
+      "length_m": 62.75083235267317,
+      "bridge": false
+    },
+    {
+      "osm_id": "1525740531",
+      "class": "track",
+      "width_m": 3.1,
+      "length_m": 67.39039763040907,
+      "bridge": false
+    }
+  ],
+  "bridge": [
+    {
+      "osm_id": "52292691",
+      "length_m": 92.98751486014051,
+      "minimum_deck_clearance_m": 0.120000000000001,
+      "deck_raise_m": 0.4,
+      "ends_north_xy_m": [
+        [
+          619.6136150469157,
+          139.22144650936238
+        ],
+        [
+          534.4003684106749,
+          176.44214663141878
+        ]
+      ]
+    }
+  ],
+  "building_counts": {
+    "osm_accepted": 76,
+    "ms_accepted": 318,
+    "ms_tiny_or_outside": 3,
+    "ms_duplicate_or_overlap": 16,
+    "osm_exported": 76,
+    "ms_exported": 312,
+    "ms_excluded_road_conflict": 6
+  },
+  "building_metadata": [
+    {
+      "source": "osm",
+      "id": "291375673",
+      "area_m2": 497.48,
+      "placeholder_wall_height_m": 4.7,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        86.54941130272876,
+        -74.8230205463956
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "810456766",
+      "area_m2": 365.47,
+      "placeholder_wall_height_m": 4.7,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        133.9374081828441,
+        -34.49927034362161
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "810456768",
+      "area_m2": 2550.2,
+      "placeholder_wall_height_m": 4.7,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -234.4461378473597,
+        -537.0455055446185
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1053293532",
+      "area_m2": 33.61,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1120.5148943014128,
+        815.5245729868428
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1157483205",
+      "area_m2": 418.89,
+      "placeholder_wall_height_m": 4.7,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1110.5449662778783,
+        412.83180743928455
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972715",
+      "area_m2": 144.73,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        91.95383713902285,
+        77.67483726102186
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972716",
+      "area_m2": 181.47,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        41.1410995721493,
+        61.2349526677936
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972717",
+      "area_m2": 118.85,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        122.6012954531757,
+        83.5350940234391
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972718",
+      "area_m2": 76.57,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        162.2293850348659,
+        51.47342335927469
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972719",
+      "area_m2": 68.16,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        0.3880772378677133,
+        49.8650527949746
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972720",
+      "area_m2": 131.77,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -23.03574084677576,
+        43.49278879368765
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972721",
+      "area_m2": 189.2,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -68.30596039572235,
+        29.010033318557262
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972722",
+      "area_m2": 161.69,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -102.74385805946437,
+        21.632305827243762
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972723",
+      "area_m2": 118.76,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -86.3283546480557,
+        -23.418765866509275
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972724",
+      "area_m2": 118.69,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -82.143015324388,
+        -36.633561386834636
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972725",
+      "area_m2": 118.69,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -47.79572359813989,
+        -25.141225000409424
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972726",
+      "area_m2": 112.52,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -11.511320596455633,
+        -25.73949432810074
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972727",
+      "area_m2": 191.81,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        95.18208302188575,
+        23.772162166394992
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972728",
+      "area_m2": 101.24,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        98.0525446158245,
+        36.166076516557986
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972729",
+      "area_m2": 137.21,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -119.72592148873234,
+        68.1693115720861
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972730",
+      "area_m2": 108.67,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -158.64171740624397,
+        40.71848870235706
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972731",
+      "area_m2": 108.66,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -186.45719435864518,
+        32.403936372569156
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972732",
+      "area_m2": 256.58,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -185.0637187074745,
+        144.73665491520805
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972733",
+      "area_m2": 256.82,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -151.33211070017583,
+        154.33679063776242
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972734",
+      "area_m2": 256.58,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -119.1364370768138,
+        162.37864346005372
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972735",
+      "area_m2": 256.82,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -84.62212476737105,
+        171.76729793142033
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972736",
+      "area_m2": 256.72,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -50.83811814566153,
+        181.3368245256226
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972737",
+      "area_m2": 256.82,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -17.72546877074938,
+        190.93417759971356
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972738",
+      "area_m2": 256.58,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -92.29197194720842,
+        125.89256241923923
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972739",
+      "area_m2": 256.72,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -57.427243903958484,
+        135.22278128196953
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972740",
+      "area_m2": 256.72,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -26.813353452186213,
+        145.21805302542904
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972741",
+      "area_m2": 256.82,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        4.999155303347312,
+        155.260629785253
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972742",
+      "area_m2": 256.58,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        37.51904535302022,
+        184.59530537484673
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972743",
+      "area_m2": 100.99,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -24.8353057594852,
+        81.16706054528545
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972744",
+      "area_m2": 100.92,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        2.616655805709742,
+        89.8071826956635
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972745",
+      "area_m2": 100.97,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        48.16415135573441,
+        107.76361046823433
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972746",
+      "area_m2": 276.97,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -200.91484537637703,
+        214.18783968250486
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972747",
+      "area_m2": 276.96,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -168.22029327870675,
+        223.84919366136808
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972748",
+      "area_m2": 276.97,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -132.34907518410878,
+        232.63123086143264
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972749",
+      "area_m2": 276.97,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -99.3313982977848,
+        242.05884240535525
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972750",
+      "area_m2": 276.9,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -33.692309046364464,
+        261.6431192789655
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972751",
+      "area_m2": 276.96,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -0.32967461529503805,
+        269.6126232524125
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972752",
+      "area_m2": 210.64,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -68.03305094577729,
+        249.98196891159608
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972753",
+      "area_m2": 210.75,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -224.88175326641857,
+        254.4091619361164
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972754",
+      "area_m2": 210.88,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -197.43142915782582,
+        261.52995825898506
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972755",
+      "area_m2": 210.88,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -158.72195278440424,
+        272.8720316511244
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972756",
+      "area_m2": 210.75,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -131.61221966954025,
+        281.03910363528763
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972757",
+      "area_m2": 360.7,
+      "placeholder_wall_height_m": 4.7,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -100.80756551232932,
+        287.4099763123429
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972758",
+      "area_m2": 360.84,
+      "placeholder_wall_height_m": 4.7,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -72.15944182827639,
+        293.9491991956314
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972759",
+      "area_m2": 360.79,
+      "placeholder_wall_height_m": 4.7,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -30.51154940779564,
+        306.27772131679046
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972760",
+      "area_m2": 360.74,
+      "placeholder_wall_height_m": 4.7,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -0.6091338920172138,
+        313.0799044395355
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972761",
+      "area_m2": 102.71,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -212.58117854059572,
+        372.56318016911075
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972762",
+      "area_m2": 102.84,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -182.92356280138532,
+        380.3267681877695
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972763",
+      "area_m2": 102.71,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -152.94500554906838,
+        389.6709002908397
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972764",
+      "area_m2": 102.71,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -122.19356873468575,
+        396.249080246783
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972765",
+      "area_m2": 176.31,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        85.86167948909525,
+        242.87230318119697
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972766",
+      "area_m2": 102.76,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        121.77110490642724,
+        120.47752934225839
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972767",
+      "area_m2": 102.9,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        146.28710660964077,
+        128.88669170536835
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972768",
+      "area_m2": 102.71,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        170.05970297125654,
+        139.1324017717808
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972769",
+      "area_m2": 102.76,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        196.02976622341154,
+        152.23032607483358
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972770",
+      "area_m2": 102.76,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        229.0998417243403,
+        165.58703664484545
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972771",
+      "area_m2": 102.79,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        242.57774781693274,
+        167.6016738225202
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972772",
+      "area_m2": 102.76,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        288.7753136766467,
+        189.59572389464444
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972773",
+      "area_m2": 151.08,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        303.31101679695297,
+        194.27057259424745
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972774",
+      "area_m2": 102.82,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        332.37587321104047,
+        200.04178461977511
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972775",
+      "area_m2": 102.71,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        350.1046168952269,
+        204.07940691893307
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972776",
+      "area_m2": 102.8,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        193.1756791964253,
+        14.035676690290007
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972777",
+      "area_m2": 102.73,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        220.20353947641053,
+        73.99895920605235
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972778",
+      "area_m2": 210.18,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -26.97218675213731,
+        -88.29063951701295
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1415972779",
+      "area_m2": 204.02,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        146.57366153200746,
+        -321.8021147071275
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1525682341",
+      "area_m2": 137.92,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        165.12604593606827,
+        -392.1641529310629
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1525682342",
+      "area_m2": 116.69,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        181.50880021341686,
+        -417.78492094278363
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1525682343",
+      "area_m2": 199.88,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        161.219074251291,
+        -412.09347816108
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1525682344",
+      "area_m2": 195.53,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        183.2813470904258,
+        -376.9875905458597
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1525682345",
+      "area_m2": 72.3,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        187.79172156888,
+        -354.5455341400334
+      ]
+    },
+    {
+      "source": "osm",
+      "id": "1577844216",
+      "area_m2": 61.16,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        80.02414635575593,
+        -98.31373774036119
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "0",
+      "area_m2": 1027.2,
+      "placeholder_wall_height_m": 4.7,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -495.54982670797244,
+        -526.6018602562511
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "1",
+      "area_m2": 14.24,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1137.6088795010028,
+        757.8316593671977
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "2",
+      "area_m2": 48.91,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1062.2924167407702,
+        765.0432895816575
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "3",
+      "area_m2": 18.62,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1074.30055551889,
+        757.9977405314
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "4",
+      "area_m2": 13.36,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1112.2811880172546,
+        356.70356692015076
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "5",
+      "area_m2": 29.06,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1195.4263334810405,
+        1261.031277167718
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "6",
+      "area_m2": 68.26,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1203.8470571130892,
+        933.1170578815977
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "7",
+      "area_m2": 42.63,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        12.93740976223403,
+        -321.88438311651936
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "8",
+      "area_m2": 26.67,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        62.581860579701704,
+        -437.39156200148244
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "9",
+      "area_m2": 6.47,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1271.4496490724919,
+        1374.2441685979447
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "10",
+      "area_m2": 125.08,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        145.2718714149088,
+        -437.03278327994815
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "11",
+      "area_m2": 161.48,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1095.4710524841419,
+        949.3034429067776
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "13",
+      "area_m2": 42.66,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1064.5216275603798,
+        964.4736623091801
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "14",
+      "area_m2": 13.16,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1211.6981917935705,
+        937.5900205920633
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "15",
+      "area_m2": 21.79,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1154.7931376083468,
+        1159.4695762190543
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "16",
+      "area_m2": 129.87,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        100.66732043109104,
+        -356.06064729816796
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "17",
+      "area_m2": 509.16,
+      "placeholder_wall_height_m": 4.7,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1003.1753755358527,
+        660.7800735028757
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "18",
+      "area_m2": 30.58,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        119.01389102778597,
+        -388.58543272945275
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "19",
+      "area_m2": 69.15,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1058.1754297899479,
+        923.6545511810455
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "20",
+      "area_m2": 11.7,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1119.12843135043,
+        888.0215309643393
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "22",
+      "area_m2": 73.74,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1244.3939424300227,
+        950.3195401726803
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "23",
+      "area_m2": 15.77,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1244.2368742359965,
+        1483.5844745914949
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "24",
+      "area_m2": 418.91,
+      "placeholder_wall_height_m": 4.7,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -298.3246836201726,
+        -791.5966276213677
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "25",
+      "area_m2": 22.15,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -342.1880702983145,
+        -696.3426073422937
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "26",
+      "area_m2": 109.44,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1106.965958421884,
+        1032.8246069305524
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "27",
+      "area_m2": 83.6,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1182.4784185584172,
+        1347.8012053011457
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "28",
+      "area_m2": 126.34,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        61.739867735775434,
+        -516.4117344088371
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "29",
+      "area_m2": 22.56,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1194.1584749139354,
+        1351.0431129221063
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "30",
+      "area_m2": 83.67,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1252.6380856127146,
+        1284.510376668157
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "31",
+      "area_m2": 92.43,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1292.6091663837547,
+        1150.0411386174605
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "32",
+      "area_m2": 60.2,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1189.0046872711127,
+        1246.905057852667
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "33",
+      "area_m2": 179.21,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1199.43183275622,
+        1304.9066276027418
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "34",
+      "area_m2": 71.91,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1313.5264214654835,
+        1327.2476128899889
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "35",
+      "area_m2": 15.43,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1315.4243951488284,
+        1284.787218777489
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "36",
+      "area_m2": 77.49,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1218.4687848655838,
+        967.3248340897406
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "37",
+      "area_m2": 36.95,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1278.3691691385989,
+        1390.8909042446583
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "38",
+      "area_m2": 54.85,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -652.3765367465973,
+        -1337.2948329941503
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "39",
+      "area_m2": 8.78,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -303.38098245992853,
+        -559.0151101916646
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "40",
+      "area_m2": 19.57,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        13.393967591678297,
+        -296.45220122364935
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "41",
+      "area_m2": 65.63,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -796.2003211659912,
+        -1495.097680527421
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "42",
+      "area_m2": 14.29,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1185.8214437518789,
+        1275.171231520524
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "43",
+      "area_m2": 1407.93,
+      "placeholder_wall_height_m": 4.7,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -331.96991975483996,
+        -506.81610091844624
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "44",
+      "area_m2": 42.33,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        966.3943056737027,
+        689.1733369162102
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "45",
+      "area_m2": 22.71,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1149.6756930907388,
+        1266.740221036208
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "46",
+      "area_m2": 76.82,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1235.6330582089379,
+        1493.112887863888
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "47",
+      "area_m2": 11.35,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1093.759703766269,
+        876.3421320541987
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "48",
+      "area_m2": 49.88,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        43.98702017085873,
+        -309.3551082369239
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "49",
+      "area_m2": 136.04,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        51.92862580693103,
+        -420.6996650006661
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "50",
+      "area_m2": 131.22,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1315.5074754201476,
+        1380.5241026131137
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "51",
+      "area_m2": 10.31,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -117.69991043114801,
+        -691.4111057652042
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "52",
+      "area_m2": 68.09,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1073.7079721497,
+        818.9713295451282
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "53",
+      "area_m2": 42.93,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1185.3359871178238,
+        856.8178904760694
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "54",
+      "area_m2": 93.66,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1240.2363459164121,
+        1080.3415578493064
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "55",
+      "area_m2": 17.53,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1116.4685354016365,
+        729.9557634648077
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "56",
+      "area_m2": 21.66,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1275.4251135956672,
+        1265.7780833723953
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "57",
+      "area_m2": 57.58,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1042.4074060895127,
+        732.6072765129801
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "58",
+      "area_m2": 39.96,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        76.24521802877834,
+        -273.3841707953813
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "59",
+      "area_m2": 9.0,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1113.1306314095602,
+        744.7655981703115
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "60",
+      "area_m2": 12.64,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -251.44303305621256,
+        -574.4739786793731
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "61",
+      "area_m2": 27.32,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        63.86600026036457,
+        -383.83521748580114
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "62",
+      "area_m2": 19.4,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1261.3902862321872,
+        1421.805182850598
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "63",
+      "area_m2": 94.37,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -386.92793979499976,
+        -453.85220999914
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "64",
+      "area_m2": 51.45,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1095.3655185790956,
+        979.9982865221556
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "65",
+      "area_m2": 16.16,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -197.4328815303506,
+        -529.3140480540412
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "66",
+      "area_m2": 41.07,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1158.817196576429,
+        770.0717099648502
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "67",
+      "area_m2": 18.39,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1227.5735366487338,
+        1406.8155747821288
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "68",
+      "area_m2": 179.15,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -612.6385251892183,
+        -1407.064688434408
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "69",
+      "area_m2": 22.68,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1114.6519029390724,
+        826.6145803257713
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "70",
+      "area_m2": 37.01,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        43.69330974461597,
+        -264.52164373290134
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "71",
+      "area_m2": 96.76,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1163.1484992331946,
+        1301.4799332357916
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "72",
+      "area_m2": 134.9,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1090.8951240395631,
+        725.8389399232033
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "73",
+      "area_m2": 20.58,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1320.4151565550678,
+        1358.1083609372895
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "74",
+      "area_m2": 8.43,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1344.3453310851883,
+        1305.1244410434788
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "75",
+      "area_m2": 55.85,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1065.0272257729684,
+        1043.235668164103
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "76",
+      "area_m2": 33.39,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1339.5895886955595,
+        1328.293274719095
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "77",
+      "area_m2": 17.31,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -608.3910900078513,
+        -1415.7389076352845
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "78",
+      "area_m2": 53.19,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -8.877306306159166,
+        -274.7771092434402
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "79",
+      "area_m2": 13.7,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1097.2150977005322,
+        715.0764687655479
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "80",
+      "area_m2": 7.02,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1184.7968973886868,
+        1317.9563868331802
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "81",
+      "area_m2": 43.17,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1045.6828629767604,
+        793.0101163267719
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "82",
+      "area_m2": 23.61,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        50.81464763771438,
+        -239.09840823506897
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "83",
+      "area_m2": 84.72,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        101.03313008569786,
+        -390.7887852232406
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "84",
+      "area_m2": 12.81,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -290.2526772950597,
+        -707.9280579862044
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "86",
+      "area_m2": 14.46,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1228.0279931665152,
+        1493.2040910659666
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "87",
+      "area_m2": 34.86,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1261.8895797044247,
+        1414.7225361404621
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "88",
+      "area_m2": 88.78,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1247.3470493959758,
+        1131.567175711636
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "89",
+      "area_m2": 43.11,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1293.2467137745937,
+        1165.4681938323058
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "90",
+      "area_m2": 41.17,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1300.400908831727,
+        1217.1849752256219
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "91",
+      "area_m2": 12.27,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -294.44504403057545,
+        -709.7304959760927
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "92",
+      "area_m2": 89.31,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1210.4702863058203,
+        1443.611867724843
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "93",
+      "area_m2": 109.41,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -192.76641602175337,
+        -734.5715950836279
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "94",
+      "area_m2": 215.7,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1124.6006475397255,
+        900.0700714624095
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "95",
+      "area_m2": 10.74,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1158.257955404401,
+        1153.2954395488748
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "96",
+      "area_m2": 11.97,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1169.1702725812333,
+        1242.324089992061
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "98",
+      "area_m2": 50.96,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1076.7771518945203,
+        878.5108201991997
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "99",
+      "area_m2": 8.22,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1254.8711471284255,
+        1133.6328675552963
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "100",
+      "area_m2": 105.13,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -673.6798794487792,
+        -1422.1610249383048
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "101",
+      "area_m2": 104.95,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1092.7063820239969,
+        1045.2287951777635
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "102",
+      "area_m2": 51.48,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1278.1437131291273,
+        1353.6721351012661
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "103",
+      "area_m2": 252.91,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1275.8343261146879,
+        1415.0389160372197
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "104",
+      "area_m2": 431.39,
+      "placeholder_wall_height_m": 4.7,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        972.6785525168926,
+        696.1482993844147
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "105",
+      "area_m2": 138.86,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        34.08470938377535,
+        -273.2184508469835
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "106",
+      "area_m2": 69.48,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        955.1476776838409,
+        679.6860463770525
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "107",
+      "area_m2": 27.39,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -622.8782783534446,
+        -1458.194760586028
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "109",
+      "area_m2": 14.79,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1190.0410708621498,
+        1132.3865362340607
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "110",
+      "area_m2": 8.14,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1241.5978377339102,
+        1402.082863259013
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "111",
+      "area_m2": 72.0,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1260.8700799440467,
+        1197.5096113745199
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "112",
+      "area_m2": 95.97,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1166.9168737441664,
+        902.9363664045122
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "113",
+      "area_m2": 234.36,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -281.27227716452416,
+        -686.0027155141482
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "115",
+      "area_m2": 96.95,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -190.70069051073258,
+        -750.6801646076731
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "116",
+      "area_m2": 14.28,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1163.4096226120892,
+        1320.3079587915565
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "117",
+      "area_m2": 33.14,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1272.3085258516742,
+        1354.5844063355921
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "118",
+      "area_m2": 12.24,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -313.70100104716846,
+        -554.9404145840999
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "119",
+      "area_m2": 7.85,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1242.4198724934806,
+        1128.2361767717418
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "120",
+      "area_m2": 44.01,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1072.114881911134,
+        904.0373334087772
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "121",
+      "area_m2": 36.24,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1156.065842260936,
+        761.1307556295037
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "122",
+      "area_m2": 37.04,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1218.857443349134,
+        930.7226611622532
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "124",
+      "area_m2": 75.3,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1238.8775500614831,
+        349.74017509771977
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "125",
+      "area_m2": 93.95,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -712.4701036976194,
+        -1279.912185908481
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "126",
+      "area_m2": 877.23,
+      "placeholder_wall_height_m": 4.7,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -415.2015749227621,
+        -605.3212194151777
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "127",
+      "area_m2": 157.36,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1147.088953945723,
+        893.437852599403
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "128",
+      "area_m2": 16.82,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -194.05859593283873,
+        -537.5123371796758
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "129",
+      "area_m2": 39.88,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1134.9823822168833,
+        888.4653105074741
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "130",
+      "area_m2": 11.05,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1183.3561416824539,
+        1333.0896169117632
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "131",
+      "area_m2": 35.85,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1227.6065432853861,
+        1053.510610592392
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "132",
+      "area_m2": 218.44,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1019.328407898023,
+        847.6742642519355
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "133",
+      "area_m2": 398.46,
+      "placeholder_wall_height_m": 4.7,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -249.30158253262468,
+        -766.8339458299905
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "134",
+      "area_m2": 82.72,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1087.5899001021508,
+        1018.2608588726548
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "136",
+      "area_m2": 68.06,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        11.622938901333717,
+        -288.8912246489928
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "137",
+      "area_m2": 13.72,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        31.234192052751702,
+        -437.0489487127028
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "138",
+      "area_m2": 504.55,
+      "placeholder_wall_height_m": 4.7,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -316.22787673449346,
+        -239.2089732006627
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "140",
+      "area_m2": 68.33,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1229.3531523287104,
+        1012.5970394697611
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "141",
+      "area_m2": 51.11,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1285.1392682112983,
+        997.4854601896443
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "142",
+      "area_m2": 51.43,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1135.1941172175552,
+        875.7757390124272
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "143",
+      "area_m2": 11.84,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1066.9074095086132,
+        800.2924285337255
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "144",
+      "area_m2": 27.82,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1228.5336811642696,
+        1414.921340620313
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "145",
+      "area_m2": 1821.09,
+      "placeholder_wall_height_m": 4.7,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -350.029665331136,
+        -424.4980944484497
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "146",
+      "area_m2": 32.04,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1172.1497609376333,
+        356.5244044919989
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "147",
+      "area_m2": 19.25,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1110.8875989068324,
+        352.1162732640314
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "148",
+      "area_m2": 35.99,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1174.498259270485,
+        1304.503969835091
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "149",
+      "area_m2": 48.44,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1273.026591824876,
+        1003.4770281789545
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "150",
+      "area_m2": 9.85,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1292.8544441675244,
+        1103.3046188248245
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "151",
+      "area_m2": 15.79,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1212.6058229002306,
+        975.5246881610084
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "152",
+      "area_m2": 22.75,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1267.3142041091494,
+        1237.4827448660849
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "154",
+      "area_m2": 107.2,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -416.18796696553125,
+        -565.9327310516761
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "155",
+      "area_m2": 9.01,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -402.376558468854,
+        467.4612859776811
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "156",
+      "area_m2": 18.03,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1171.1512815888057,
+        1293.053242146817
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "157",
+      "area_m2": 96.06,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1237.6571543829923,
+        1258.260792659902
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "158",
+      "area_m2": 37.8,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        24.33833390743486,
+        -353.7996945132562
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "159",
+      "area_m2": 23.09,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        986.9501560298698,
+        624.6071326118647
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "160",
+      "area_m2": 89.64,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        31.13175414011167,
+        -353.65840179833566
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "161",
+      "area_m2": 47.7,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        45.76052838766907,
+        -252.9847693872429
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "162",
+      "area_m2": 21.74,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1233.2745048766794,
+        1157.3459979662412
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "163",
+      "area_m2": 119.81,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        116.54714974436307,
+        -330.4482313813009
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "164",
+      "area_m2": 47.62,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        217.8261999358148,
+        -307.444878663506
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "165",
+      "area_m2": 82.21,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1080.2738066451104,
+        999.1953911580318
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "166",
+      "area_m2": 22.0,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1084.838172327824,
+        792.4739454042431
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "167",
+      "area_m2": 17.14,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1227.0249537457516,
+        1125.405409951003
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "168",
+      "area_m2": 46.41,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1314.618243942316,
+        1300.0265856783833
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "169",
+      "area_m2": 32.34,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -292.3156730287635,
+        -549.7860195763525
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "170",
+      "area_m2": 18.11,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -174.8747866443971,
+        -565.2139456077131
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "171",
+      "area_m2": 15.31,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        121.13683974779845,
+        -403.0833193094875
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "173",
+      "area_m2": 1399.66,
+      "placeholder_wall_height_m": 4.7,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -356.6305022713014,
+        -722.0635032578738
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "174",
+      "area_m2": 18.7,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        314.53237522247093,
+        -158.63921088336008
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "175",
+      "area_m2": 57.82,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -855.8568344582447,
+        -1411.8554548103107
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "176",
+      "area_m2": 200.97,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        24.52287841702518,
+        -336.4028604037209
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "177",
+      "area_m2": 29.99,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1300.51503462304,
+        1223.0443542796647
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "179",
+      "area_m2": 28.6,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1119.6578255987229,
+        1086.5541748327264
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "180",
+      "area_m2": 15.2,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1183.5177339832958,
+        1256.923632841246
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "181",
+      "area_m2": 16.28,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1028.8702178199717,
+        706.1139018706624
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "182",
+      "area_m2": 28.69,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1108.6131138853984,
+        784.9426139259937
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "183",
+      "area_m2": 21.14,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        45.80828294517375,
+        -322.6041706592732
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "184",
+      "area_m2": 212.81,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1199.1293687888835,
+        1176.9045246464316
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "185",
+      "area_m2": 30.04,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1086.0622836643176,
+        888.3645234493606
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "186",
+      "area_m2": 121.46,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1177.5067161516995,
+        1374.4298132460356
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "187",
+      "area_m2": 62.6,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1131.2631022540359,
+        363.86928912027645
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "188",
+      "area_m2": 18.33,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1194.3976973744766,
+        1155.080474177839
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "189",
+      "area_m2": 24.79,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        31.201292698652676,
+        -379.8114006224587
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "190",
+      "area_m2": 45.82,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1243.3192153721848,
+        1269.1441560409087
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "191",
+      "area_m2": 7.31,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1307.664658252489,
+        1385.4133728654858
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "193",
+      "area_m2": 269.41,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1218.1629623301915,
+        1478.485037482096
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "194",
+      "area_m2": 15.26,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1231.940945609225,
+        1072.1573372612409
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "195",
+      "area_m2": 13.68,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1145.194218064199,
+        905.2002384544247
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "197",
+      "area_m2": 13.45,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        105.96007373611475,
+        -377.02767631976917
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "198",
+      "area_m2": 39.99,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1212.5873609300068,
+        998.5431139600252
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "199",
+      "area_m2": 13.52,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -200.90661182672932,
+        -521.4782043427181
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "200",
+      "area_m2": 36.88,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1280.0870162570498,
+        1315.5355063081247
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "201",
+      "area_m2": 27.69,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        196.70516325048118,
+        -320.42759825185146
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "202",
+      "area_m2": 75.84,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        985.0670931822175,
+        725.171229522479
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "203",
+      "area_m2": 255.41,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1202.25090443045,
+        1377.6055953361529
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "204",
+      "area_m2": 57.1,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1309.4999273129,
+        1358.3875878190074
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "205",
+      "area_m2": 24.99,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        993.0437085745767,
+        631.8681267455685
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "206",
+      "area_m2": 210.7,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1197.0120507836466,
+        1149.5509119111598
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "207",
+      "area_m2": 25.82,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1044.4933734314145,
+        939.9815383524208
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "208",
+      "area_m2": 9.16,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1180.5935028775266,
+        1455.5903898814774
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "209",
+      "area_m2": 137.36,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1012.4377798842532,
+        727.6353059943551
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "210",
+      "area_m2": 61.28,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1270.547664399262,
+        1031.2268396056759
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "211",
+      "area_m2": 12.05,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -3.5564615446826418,
+        -290.627818918758
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "212",
+      "area_m2": 9.9,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        45.788588340842736,
+        -319.3735788118601
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "213",
+      "area_m2": 89.55,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        101.24790029171692,
+        -333.1054261647214
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "214",
+      "area_m2": 54.73,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1302.8119128480596,
+        1227.5980444954691
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "215",
+      "area_m2": 88.21,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        25.612982024978482,
+        -249.30428813528007
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "216",
+      "area_m2": 31.07,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -617.7094543979458,
+        -1384.1777629174358
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "217",
+      "area_m2": 1035.81,
+      "placeholder_wall_height_m": 4.7,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -410.50191874350173,
+        -723.948918215391
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "218",
+      "area_m2": 16.1,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1220.8266013593893,
+        1139.7367421672536
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "220",
+      "area_m2": 153.45,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -824.9418798247906,
+        -1452.7263843392166
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "221",
+      "area_m2": 36.54,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1312.8556728103292,
+        1342.218979968356
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "222",
+      "area_m2": 21.41,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -177.52222876533287,
+        -763.9484657679096
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "223",
+      "area_m2": 202.49,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1061.8072202425992,
+        718.4907557277418
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "224",
+      "area_m2": 21.74,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1110.8458602257137,
+        346.4628071762538
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "225",
+      "area_m2": 27.79,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        40.41504479123756,
+        -490.36130788727263
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "226",
+      "area_m2": 49.57,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1115.1603100171048,
+        746.2933534358135
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "227",
+      "area_m2": 11.51,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -286.0343712624498,
+        -586.4892417234214
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "228",
+      "area_m2": 42.66,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1053.8378162988563,
+        751.8968634187022
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "229",
+      "area_m2": 42.71,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1078.330714509355,
+        872.7369563572778
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "230",
+      "area_m2": 12.74,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1081.5009228931126,
+        962.8103767332401
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "231",
+      "area_m2": 104.72,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1111.40264912761,
+        1055.610972618012
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "232",
+      "area_m2": 12.12,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -831.2453000117772,
+        -1443.2588922552254
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "233",
+      "area_m2": 49.28,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        19.923325798534133,
+        -318.5013780261422
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "234",
+      "area_m2": 9.16,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1103.0725155272346,
+        1093.8635511562939
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "235",
+      "area_m2": 147.56,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1181.5296360417472,
+        1359.2087721120242
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "236",
+      "area_m2": 92.86,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1270.593697121122,
+        1253.4806739162893
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "238",
+      "area_m2": 14.36,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -190.52753695182727,
+        -544.6860491721869
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "239",
+      "area_m2": 8.0,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1095.495230654772,
+        711.0625762345703
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "240",
+      "area_m2": 11.06,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1309.2127144691904,
+        1210.955193900985
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "241",
+      "area_m2": 48.14,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        281.98450012419215,
+        -140.71064013866427
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "242",
+      "area_m2": 20.38,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1321.0081899304582,
+        1334.7280958491272
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "243",
+      "area_m2": 41.67,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1221.3128981195932,
+        1151.3307426527006
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "244",
+      "area_m2": 32.48,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1258.0995504702662,
+        1143.7261165010805
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "245",
+      "area_m2": 16.4,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -436.96199626682653,
+        449.8286082258336
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "246",
+      "area_m2": 61.61,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1298.895925440378,
+        1190.6938449121694
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "247",
+      "area_m2": 45.16,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -226.79742668157624,
+        287.5062572845511
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "248",
+      "area_m2": 109.76,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        3.8729651365557114,
+        -269.1402748112853
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "249",
+      "area_m2": 64.12,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1205.0819750696878,
+        1128.4553777348701
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "250",
+      "area_m2": 48.39,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        55.644492632122244,
+        -368.19659355717124
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "251",
+      "area_m2": 79.14,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1081.5523371796448,
+        846.8193828203771
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "252",
+      "area_m2": 30.88,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1126.737036739919,
+        1100.3829482176295
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "253",
+      "area_m2": 15.84,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1311.7091030799158,
+        1291.4831425429347
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "254",
+      "area_m2": 26.04,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -734.8861110187426,
+        -1290.834823138386
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "255",
+      "area_m2": 26.01,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1049.0100283699014,
+        730.5564736268655
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "256",
+      "area_m2": 74.46,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1205.6286756574714,
+        1357.950649690598
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "257",
+      "area_m2": 11.27,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -366.3310460800311,
+        -408.0992532439069
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "258",
+      "area_m2": 10.34,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1014.0350597881638,
+        735.8869343099338
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "259",
+      "area_m2": 24.41,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1187.3364478831418,
+        1285.6653289015355
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "260",
+      "area_m2": 16.15,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1272.5442918481988,
+        1428.3307228262374
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "261",
+      "area_m2": 23.01,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1215.4050149335221,
+        1011.1270899992753
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "262",
+      "area_m2": 57.75,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1233.7170777695912,
+        1481.0161207323274
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "263",
+      "area_m2": 176.67,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -149.9230277069188,
+        -529.1164664153098
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "264",
+      "area_m2": 16.15,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        134.40279841065052,
+        -346.58627853962275
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "265",
+      "area_m2": 48.57,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1110.6615284442069,
+        892.4564991866928
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "266",
+      "area_m2": 11.07,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -304.2754521515582,
+        -566.4596744317948
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "267",
+      "area_m2": 37.69,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1092.8137947779935,
+        987.5578687060569
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "268",
+      "area_m2": 15.77,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1214.829969869671,
+        1491.2686470865397
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "270",
+      "area_m2": 81.22,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1232.2956386343894,
+        1083.3270051039945
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "271",
+      "area_m2": 17.46,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        314.506579616919,
+        -148.24635057432374
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "272",
+      "area_m2": 53.02,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1050.2685107301982,
+        769.5144088563297
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "273",
+      "area_m2": 22.64,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1303.6483903018745,
+        1147.3437664696548
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "274",
+      "area_m2": 18.41,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1260.2076717274483,
+        1211.3949551074459
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "275",
+      "area_m2": 14.88,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1068.1596182881449,
+        941.2258633361618
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "276",
+      "area_m2": 44.94,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1217.5454703282703,
+        923.2732937830408
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "277",
+      "area_m2": 18.4,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1275.6202951550508,
+        1314.9720152730526
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "278",
+      "area_m2": 20.82,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1297.1072804697344,
+        1102.053127497071
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "279",
+      "area_m2": 38.36,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1239.559362387011,
+        1329.6698219309574
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "280",
+      "area_m2": 51.68,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1250.528806561846,
+        1393.8500177390524
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "281",
+      "area_m2": 132.83,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1262.4913972117845,
+        1346.9556904763954
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "282",
+      "area_m2": 319.35,
+      "placeholder_wall_height_m": 4.7,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -406.6110902263097,
+        -539.5771488074887
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "283",
+      "area_m2": 12.36,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1226.2742917677788,
+        1498.4309393507667
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "284",
+      "area_m2": 19.45,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -322.60283403038653,
+        -665.71933144249
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "285",
+      "area_m2": 11.85,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        51.05423623540727,
+        -261.59157124612244
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "286",
+      "area_m2": 19.6,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        51.27385253389123,
+        -359.04667050642723
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "287",
+      "area_m2": 31.87,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1064.2683538622293,
+        858.9405082272108
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "288",
+      "area_m2": 58.11,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        36.89315226223184,
+        -369.6607459198592
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "290",
+      "area_m2": 28.02,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        196.56949352306185,
+        -325.39134278451405
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "291",
+      "area_m2": 51.78,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1157.163223062612,
+        1313.626760100412
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "292",
+      "area_m2": 17.29,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1197.2430778409966,
+        337.31063696623073
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "293",
+      "area_m2": 94.62,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1200.868393773965,
+        1342.8071680168835
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "294",
+      "area_m2": 46.86,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1017.252166520801,
+        747.1429393702937
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "295",
+      "area_m2": 46.8,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1265.7682560977476,
+        1208.6756017128237
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "296",
+      "area_m2": 27.48,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -222.87867134757704,
+        297.7306826497211
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "297",
+      "area_m2": 62.41,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1054.0101826008602,
+        692.9962214138371
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "299",
+      "area_m2": 28.0,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1306.1733338174763,
+        1234.2081858244665
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "301",
+      "area_m2": 17.84,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1110.116959632026,
+        1088.4411764368133
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "302",
+      "area_m2": 227.35,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1129.3936180407036,
+        740.0108293972485
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "303",
+      "area_m2": 43.17,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1281.2043726101022,
+        1083.1284335656378
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "304",
+      "area_m2": 80.66,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -271.26774931034976,
+        245.96770389575153
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "305",
+      "area_m2": 56.32,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        44.12266904936145,
+        -498.0349590436542
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "306",
+      "area_m2": 23.08,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1223.262074784792,
+        1031.360083243213
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "307",
+      "area_m2": 17.61,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        45.11917952311611,
+        -240.98620938112268
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "309",
+      "area_m2": 74.01,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1235.611980007577,
+        1026.1186595835863
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "311",
+      "area_m2": 35.59,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1067.248011440129,
+        794.4372914048843
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "312",
+      "area_m2": 32.8,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1068.3657922315338,
+        726.6675443788799
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "313",
+      "area_m2": 96.97,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1184.9927473308703,
+        344.7756972664805
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "314",
+      "area_m2": 12.95,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1177.8018108285398,
+        1260.2540931255512
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "315",
+      "area_m2": 55.79,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1199.9311631838177,
+        866.195181561168
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "316",
+      "area_m2": 23.64,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1227.3126193073138,
+        1149.9148955412707
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "317",
+      "area_m2": 46.21,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1312.160600877626,
+        1347.975920001253
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "318",
+      "area_m2": 63.08,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -756.6350617807883,
+        -1312.02307272558
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "319",
+      "area_m2": 32.95,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        90.72559379069376,
+        -368.32467550006555
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "321",
+      "area_m2": 138.53,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1285.1548316946144,
+        1098.270777507281
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "322",
+      "area_m2": 37.68,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1210.1114641763447,
+        1493.5609328333724
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "323",
+      "area_m2": 62.82,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1271.555122256293,
+        1362.540472069172
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "324",
+      "area_m2": 86.69,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1349.9361395225744,
+        1316.4669884233083
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "325",
+      "area_m2": 16.12,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -255.59557479505423,
+        -564.3249880027101
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "326",
+      "area_m2": 10.78,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1119.3690616350132,
+        320.95610865516903
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "328",
+      "area_m2": 27.2,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        195.15274606496058,
+        -358.2344755233645
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "329",
+      "area_m2": 54.37,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1190.843021708272,
+        1190.988779207796
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "330",
+      "area_m2": 160.04,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1085.0774699719364,
+        769.118557282329
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "331",
+      "area_m2": 44.24,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1179.017509109317,
+        1327.1267267336461
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "332",
+      "area_m2": 9.53,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -311.94270961529793,
+        -551.4881376958642
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "333",
+      "area_m2": 39.35,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        -174.90562864845532,
+        -444.26153219113127
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "334",
+      "area_m2": 214.95,
+      "placeholder_wall_height_m": 3.8,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        40.0296675188637,
+        -385.2524950516086
+      ]
+    },
+    {
+      "source": "ms",
+      "id": "335",
+      "area_m2": 9.73,
+      "placeholder_wall_height_m": 3.0,
+      "estimated": true,
+      "centroid_xy_north_m": [
+        1268.9479492690812,
+        1041.054290946478
+      ]
+    }
+  ],
+  "materials": {
+    "Grass_earth": [
+      0.22,
+      0.31,
+      0.095
+    ],
+    "Meadow": [
+      0.32,
+      0.39,
+      0.125
+    ],
+    "Forest_floor": [
+      0.085,
+      0.17,
+      0.047
+    ],
+    "Field_soil": [
+      0.29,
+      0.21,
+      0.1
+    ],
+    "Settlement_ground": [
+      0.26,
+      0.3,
+      0.15
+    ],
+    "Water": [
+      0.025,
+      0.11,
+      0.14
+    ],
+    "Asphalt": [
+      0.11,
+      0.115,
+      0.12
+    ],
+    "Dirt_road": [
+      0.33,
+      0.27,
+      0.19
+    ],
+    "Track": [
+      0.29,
+      0.3,
+      0.17
+    ],
+    "Bridge_deck": [
+      0.18,
+      0.19,
+      0.2
+    ],
+    "Bridge_structure": [
+      0.28,
+      0.28,
+      0.27
+    ],
+    "Wall_Warm": [
+      0.62,
+      0.5,
+      0.34
+    ],
+    "Wall_Grey": [
+      0.48,
+      0.46,
+      0.41
+    ],
+    "Wall_Timber": [
+      0.33,
+      0.26,
+      0.18
+    ],
+    "Roof_Grey": [
+      0.26,
+      0.28,
+      0.29
+    ],
+    "Roof_Rust": [
+      0.36,
+      0.18,
+      0.11
+    ],
+    "Roof_Green": [
+      0.2,
+      0.26,
+      0.16
+    ],
+    "Roof_Slate": [
+      0.18,
+      0.2,
+      0.21
+    ]
+  },
+  "meshes": [
+    {
+      "name": "Terrain_00_00",
+      "category": "terrain",
+      "vertices": 4096,
+      "faces": 7938,
+      "triangles_if_fan": 7938,
+      "relative_fbx": "fbx/Terrain_00_00.fbx",
+      "sha256": "a7006fd90e9c6653abcae17c3a683b745de3ce5b32f04fd9a1e91744fc58c6f4",
+      "bytes": 191548
+    },
+    {
+      "name": "Terrain_01_00",
+      "category": "terrain",
+      "vertices": 4096,
+      "faces": 7938,
+      "triangles_if_fan": 7938,
+      "relative_fbx": "fbx/Terrain_01_00.fbx",
+      "sha256": "9e763d887c7259f4687b7dea702048f78ca697a1a1213b0127b1557a1e61654f",
+      "bytes": 185852
+    },
+    {
+      "name": "Terrain_02_00",
+      "category": "terrain",
+      "vertices": 4096,
+      "faces": 7938,
+      "triangles_if_fan": 7938,
+      "relative_fbx": "fbx/Terrain_02_00.fbx",
+      "sha256": "dcc6a31435da87b9924bcccb301548298869a761ee5b06f1b89838db8db36a78",
+      "bytes": 184684
+    },
+    {
+      "name": "Terrain_03_00",
+      "category": "terrain",
+      "vertices": 4096,
+      "faces": 7938,
+      "triangles_if_fan": 7938,
+      "relative_fbx": "fbx/Terrain_03_00.fbx",
+      "sha256": "8e38d7fd1542d6c9ae416f458486fc4fc9a88cf05cb98e4100b8e07d14a1c42e",
+      "bytes": 192924
+    },
+    {
+      "name": "Terrain_00_01",
+      "category": "terrain",
+      "vertices": 4096,
+      "faces": 7938,
+      "triangles_if_fan": 7938,
+      "relative_fbx": "fbx/Terrain_00_01.fbx",
+      "sha256": "2211a44e874fef9e351736181948030903b0853b5ba3f2a9295d3adc1f2e2fe9",
+      "bytes": 187292
+    },
+    {
+      "name": "Terrain_01_01",
+      "category": "terrain",
+      "vertices": 4096,
+      "faces": 7938,
+      "triangles_if_fan": 7938,
+      "relative_fbx": "fbx/Terrain_01_01.fbx",
+      "sha256": "8a3ef98f726e69676ecd42c895b0a86b9c1210c63a8f4a49c3d86234f336fa88",
+      "bytes": 190828
+    },
+    {
+      "name": "Terrain_02_01",
+      "category": "terrain",
+      "vertices": 4096,
+      "faces": 7938,
+      "triangles_if_fan": 7938,
+      "relative_fbx": "fbx/Terrain_02_01.fbx",
+      "sha256": "cf11e23e0d97d8a201aa33116d25bde1766b4728fea5b7e0f723bfe486cd70b8",
+      "bytes": 193948
+    },
+    {
+      "name": "Terrain_03_01",
+      "category": "terrain",
+      "vertices": 4096,
+      "faces": 7938,
+      "triangles_if_fan": 7938,
+      "relative_fbx": "fbx/Terrain_03_01.fbx",
+      "sha256": "09700da60b25a960e97c2db81e42d5b73ec91e4be5da18aaa5b996aaae6c6012",
+      "bytes": 194332
+    },
+    {
+      "name": "Terrain_00_02",
+      "category": "terrain",
+      "vertices": 4096,
+      "faces": 7938,
+      "triangles_if_fan": 7938,
+      "relative_fbx": "fbx/Terrain_00_02.fbx",
+      "sha256": "31c10441a6e9ebc81bf91b2674006d677dd9a92043ef092ea89519a9842e8c50",
+      "bytes": 188204
+    },
+    {
+      "name": "Terrain_01_02",
+      "category": "terrain",
+      "vertices": 4096,
+      "faces": 7938,
+      "triangles_if_fan": 7938,
+      "relative_fbx": "fbx/Terrain_01_02.fbx",
+      "sha256": "6cbbaeceb6e37c702b1d2f49f5d537e3bf915f31bd82e76a970058f0b3fcd3ad",
+      "bytes": 191116
+    },
+    {
+      "name": "Terrain_02_02",
+      "category": "terrain",
+      "vertices": 4096,
+      "faces": 7938,
+      "triangles_if_fan": 7938,
+      "relative_fbx": "fbx/Terrain_02_02.fbx",
+      "sha256": "d672167c66c653ec2313e9dd3cba9b22663fa663c6103d0bee8473c5f2d1e960",
+      "bytes": 193772
+    },
+    {
+      "name": "Terrain_03_02",
+      "category": "terrain",
+      "vertices": 4096,
+      "faces": 7938,
+      "triangles_if_fan": 7938,
+      "relative_fbx": "fbx/Terrain_03_02.fbx",
+      "sha256": "870c114886a71419572148a704800ad4d1dfa45cdc997b84397f176d59d64f45",
+      "bytes": 191052
+    },
+    {
+      "name": "Terrain_00_03",
+      "category": "terrain",
+      "vertices": 4096,
+      "faces": 7938,
+      "triangles_if_fan": 7938,
+      "relative_fbx": "fbx/Terrain_00_03.fbx",
+      "sha256": "448f15958ea1f3514996865f6707e29a83d6096a8951963504aa03f0db78f9b2",
+      "bytes": 193116
+    },
+    {
+      "name": "Terrain_01_03",
+      "category": "terrain",
+      "vertices": 4096,
+      "faces": 7938,
+      "triangles_if_fan": 7938,
+      "relative_fbx": "fbx/Terrain_01_03.fbx",
+      "sha256": "80769cb08b14482ec2532e35a8ffbe96ada661f5d21c1e59398beea73e22b236",
+      "bytes": 194844
+    },
+    {
+      "name": "Terrain_02_03",
+      "category": "terrain",
+      "vertices": 4096,
+      "faces": 7938,
+      "triangles_if_fan": 7938,
+      "relative_fbx": "fbx/Terrain_02_03.fbx",
+      "sha256": "06daba28954dea1f7e2ea9c8604d48d26e8353838c6ee4d640fa79d108a6ddf6",
+      "bytes": 193676
+    },
+    {
+      "name": "Terrain_03_03",
+      "category": "terrain",
+      "vertices": 4096,
+      "faces": 7938,
+      "triangles_if_fan": 7938,
+      "relative_fbx": "fbx/Terrain_03_03.fbx",
+      "sha256": "4c04f60806829527f9ec94c3a65dd7bfafb666893588c815ed42cf3cb6a0cb48",
+      "bytes": 194268
+    },
+    {
+      "name": "Asphalt_Roads",
+      "category": "road",
+      "vertices": 8703,
+      "faces": 11584,
+      "triangles_if_fan": 11584,
+      "relative_fbx": "fbx/Asphalt_Roads.fbx",
+      "sha256": "23cc945039e112394765abf3058f564779af5d30a87b34deca98d487eed9299e",
+      "bytes": 409740
+    },
+    {
+      "name": "Dirt_road_Roads",
+      "category": "road",
+      "vertices": 12942,
+      "faces": 17176,
+      "triangles_if_fan": 17176,
+      "relative_fbx": "fbx/Dirt_road_Roads.fbx",
+      "sha256": "da289b242e762025055bfbef65b712f64771b10a40c382fe818274da08c2d0a6",
+      "bytes": 596684
+    },
+    {
+      "name": "Track_Roads",
+      "category": "road",
+      "vertices": 16311,
+      "faces": 21648,
+      "triangles_if_fan": 21648,
+      "relative_fbx": "fbx/Track_Roads.fbx",
+      "sha256": "dea0831cdd2a701ff4642d6592d4557544e1dcc96491a9e7c083eff799f8a321",
+      "bytes": 748492
+    },
+    {
+      "name": "Upa_Bridge_Deck",
+      "category": "bridge",
+      "vertices": 144,
+      "faces": 188,
+      "triangles_if_fan": 188,
+      "relative_fbx": "fbx/Upa_Bridge_Deck.fbx",
+      "sha256": "19064d83a6270da3a4515ae8fb5238a8ad547379b47872d1e1d50587a4f601df",
+      "bytes": 21724
+    },
+    {
+      "name": "Upa_Bridge_Structure",
+      "category": "bridge_structure",
+      "vertices": 288,
+      "faces": 376,
+      "triangles_if_fan": 376,
+      "relative_fbx": "fbx/Upa_Bridge_Structure.fbx",
+      "sha256": "d94073c6070b4529fe5bd43543f5dc090754909469619822434aa1128124b865",
+      "bytes": 23756
+    },
+    {
+      "name": "Upa_Streams_Water",
+      "category": "water",
+      "vertices": 8823,
+      "faces": 11696,
+      "triangles_if_fan": 11696,
+      "relative_fbx": "fbx/Upa_Streams_Water.fbx",
+      "sha256": "9c8918be13473a9cd73eb01d69342294c87dc124603ebdfd349ac4cffa49544f",
+      "bytes": 409724
+    },
+    {
+      "name": "Houses_1_1",
+      "category": "buildings",
+      "vertices": 556,
+      "faces": 335,
+      "triangles_if_fan": 720,
+      "relative_fbx": "fbx/Houses_1_1.fbx",
+      "sha256": "501f63b412b875234247883ec179eb06f3bc4e136dd4aafb3fff4d7b98f5f746",
+      "bytes": 51788
+    },
+    {
+      "name": "Houses_0_1",
+      "category": "buildings",
+      "vertices": 586,
+      "faces": 351,
+      "triangles_if_fan": 763,
+      "relative_fbx": "fbx/Houses_0_1.fbx",
+      "sha256": "d9e2491c0800f0189c83059297b2f44f3b30f865bf07f3551e0c76bd4b336bc4",
+      "bytes": 53180
+    },
+    {
+      "name": "Houses_1_0",
+      "category": "buildings",
+      "vertices": 2080,
+      "faces": 1273,
+      "triangles_if_fan": 2654,
+      "relative_fbx": "fbx/Houses_1_0.fbx",
+      "sha256": "720997ea925b9554cd00482a41a6765bf84054fa415ed974aa02aa3529ba69dc",
+      "bytes": 131596
+    },
+    {
+      "name": "Houses_0_0",
+      "category": "buildings",
+      "vertices": 380,
+      "faces": 230,
+      "triangles_if_fan": 490,
+      "relative_fbx": "fbx/Houses_0_0.fbx",
+      "sha256": "d29fc7f51e1a0591ed861a361446061db0fc78915595019713a938d9fe866b88",
+      "bytes": 42060
+    },
+    {
+      "name": "Spawn_Axis_Check",
+      "category": "debug",
+      "vertices": 3,
+      "faces": 1,
+      "triangles_if_fan": 1,
+      "relative_fbx": "fbx/Spawn_Axis_Check.fbx",
+      "sha256": "360ed4f0d72a7d5a14ecfd379b267c2daa071afa7b9dcef1ba996228ac5b0bcc",
+      "bytes": 15164
+    }
+  ],
+  "limitations": [
+    "Prototype roads and bridge approximated from OSM centerlines, widths assumed by class, drainage/water widths approximate. No measured heights or facade/roof identifications. Buildings are placeholders; no automatic satellite texture use. Forest surface uses mapped polygon color, not 3D vegetation. Realistic materials, vegetation and details later.",
+    "This is a static mesh seed, not a fully playable game or editor-tested package."
+  ],
+  "qa_summary": {
+    "fbx_roundtrip_count": 27,
+    "fbx_roundtrip_max_error_m": 0.00018308675930711615,
+    "terrain_seams_verified": 24,
+    "surface_clearance": {
+      "Asphalt_Roads": {
+        "samples": 46336,
+        "min_m": 0.055424923665723824,
+        "negative_samples": 0
+      },
+      "Dirt_road_Roads": {
+        "samples": 68704,
+        "min_m": 0.061998672724485004,
+        "negative_samples": 0
+      },
+      "Track_Roads": {
+        "samples": 86592,
+        "min_m": 0.00024588895171362424,
+        "negative_samples": 0
+      },
+      "Upa_Bridge_Deck": {
+        "samples": 752,
+        "min_m": 0.1141011539414869,
+        "negative_samples": 0
+      },
+      "Upa_Streams_Water": {
+        "samples": 46784,
+        "min_m": -0.10539881945622298,
+        "negative_samples": 136
+      }
+    }
+  }
+}
