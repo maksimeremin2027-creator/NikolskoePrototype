@@ -1,0 +1,1466 @@
+[
+ {
+  "street": "Дружбы",
+  "id": "1415972753",
+  "x": -224.88,
+  "y": 254.41,
+  "camera": [
+   -202.639,
+   238.551,
+   -4.526,
+   -135.3,
+   0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ArdQGMA4TyoOfjjwHXgovw&heading=314.7&pitch=0&fov=90",
+  "outline": [
+   [
+    -215.53,
+    261.55
+   ],
+   [
+    -213.37,
+    251.92
+   ],
+   [
+    -234.23,
+    247.28
+   ],
+   [
+    -236.39,
+    256.89
+   ],
+   [
+    -215.53,
+    261.55
+   ]
+  ],
+  "pano": "ArdQGMA4TyoOfjjwHXgovw"
+ },
+ {
+  "street": "Дружбы",
+  "id": "1415972746",
+  "x": -203.08,
+  "y": 212.86,
+  "camera": [
+   -202.638541461749,
+   238.55085078227054,
+   -4.526038943343556,
+   86,
+   0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ArdQGMA4TyoOfjjwHXgovw&heading=176&pitch=0&fov=90",
+  "outline": [
+   [
+    -197.39,
+    220.6
+   ],
+   [
+    -196.57,
+    216.84
+   ],
+   [
+    -192.32,
+    217.76
+   ],
+   [
+    -190.44,
+    209.1
+   ],
+   [
+    -213.03,
+    204.21
+   ],
+   [
+    -215.73,
+    216.62
+   ],
+   [
+    -197.39,
+    220.6
+   ]
+  ],
+  "pano": "ArdQGMA4TyoOfjjwHXgovw"
+ },
+ {
+  "street": "Дружбы",
+  "id": "1415972754",
+  "x": -197.43,
+  "y": 261.53,
+  "camera": [
+   -188.04552735710902,
+   242.6023863217683,
+   -4.73777878875959,
+   -104.60000000000002,
+   0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HlpTqeu0qlguGK5Qo0eV5Q&heading=345.4&pitch=0&fov=90",
+  "outline": [
+   [
+    -188.08,
+    268.67
+   ],
+   [
+    -185.92,
+    259.04
+   ],
+   [
+    -206.78,
+    254.39
+   ],
+   [
+    -208.94,
+    264.02
+   ],
+   [
+    -188.08,
+    268.67
+   ]
+  ],
+  "pano": "HlpTqeu0qlguGK5Qo0eV5Q"
+ },
+ {
+  "street": "Дружбы",
+  "id": "1415972747",
+  "x": -170.39,
+  "y": 222.52,
+  "camera": [
+   -177.919,
+   244.884,
+   -4.898751555453256,
+   74.1,
+   0.0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yiiu8OursDoWdSHOwlf8nA&heading=164.1&pitch=0.0&fov=90",
+  "outline": [
+   [
+    -164.7,
+    230.26
+   ],
+   [
+    -163.88,
+    226.5
+   ],
+   [
+    -159.63,
+    227.42
+   ],
+   [
+    -157.74,
+    218.76
+   ],
+   [
+    -180.34,
+    213.87
+   ],
+   [
+    -183.03,
+    226.28
+   ],
+   [
+    -164.7,
+    230.26
+   ]
+  ],
+  "pano": "yiiu8OursDoWdSHOwlf8nA"
+ },
+ {
+  "street": "Дружбы",
+  "id": "1415972755",
+  "x": -158.72,
+  "y": 272.87,
+  "camera": [
+   -152.74196091818268,
+   252.11904260267934,
+   -5.958681981102579,
+   -104.60000000000002,
+   0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nsj2627VRSgYlQQT-QVyzQ&heading=345.4&pitch=0&fov=90",
+  "outline": [
+   [
+    -149.37,
+    280.01
+   ],
+   [
+    -147.21,
+    270.38
+   ],
+   [
+    -168.08,
+    265.73
+   ],
+   [
+    -170.23,
+    275.36
+   ],
+   [
+    -149.37,
+    280.01
+   ]
+  ],
+  "pano": "nsj2627VRSgYlQQT-QVyzQ"
+ },
+ {
+  "street": "Дружбы",
+  "id": "1415972748",
+  "x": -134.52,
+  "y": 231.3,
+  "camera": [
+   -143.57875322839206,
+   254.81264590162084,
+   -6.340633973467172,
+   74.1,
+   0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=1LC4yFcDSSXhP0cSM22udg&heading=164.1&pitch=0&fov=90",
+  "outline": [
+   [
+    -128.83,
+    239.04
+   ],
+   [
+    -128.01,
+    235.28
+   ],
+   [
+    -123.75,
+    236.2
+   ],
+   [
+    -121.87,
+    227.54
+   ],
+   [
+    -144.46,
+    222.66
+   ],
+   [
+    -147.17,
+    235.07
+   ],
+   [
+    -128.83,
+    239.04
+   ]
+  ],
+  "pano": "1LC4yFcDSSXhP0cSM22udg"
+ },
+ {
+  "street": "Дружбы",
+  "id": "1415972756",
+  "x": -131.61,
+  "y": 281.04,
+  "camera": [
+   -124.892,
+   259.844,
+   -6.9464,
+   -104.6,
+   0.0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jY5qU-8RZZLbcHBXLf_N1A&heading=345.4&pitch=0.0&fov=90",
+  "outline": [
+   [
+    -122.26,
+    288.17
+   ],
+   [
+    -120.1,
+    278.55
+   ],
+   [
+    -140.97,
+    273.9
+   ],
+   [
+    -143.12,
+    283.53
+   ],
+   [
+    -122.26,
+    288.17
+   ]
+  ],
+  "pano": "jY5qU-8RZZLbcHBXLf_N1A"
+ },
+ {
+  "street": "Дружбы",
+  "id": "1415972749",
+  "x": -101.5,
+  "y": 240.73,
+  "camera": [
+   -105.112,
+   265.22,
+   -7.476768265951302,
+   74.0,
+   0.0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=iRMdk3lkAD837Cne4h4GvA&heading=164.0&pitch=0.0&fov=90",
+  "outline": [
+   [
+    -95.81,
+    248.47
+   ],
+   [
+    -94.99,
+    244.71
+   ],
+   [
+    -90.73,
+    245.63
+   ],
+   [
+    -88.85,
+    236.97
+   ],
+   [
+    -111.45,
+    232.08
+   ],
+   [
+    -114.15,
+    244.49
+   ],
+   [
+    -95.81,
+    248.47
+   ]
+  ],
+  "pano": "iRMdk3lkAD837Cne4h4GvA"
+ },
+ {
+  "street": "Дружбы",
+  "id": "1415972757",
+  "x": -101.05,
+  "y": 288.41,
+  "camera": [
+   -94.972,
+   267.835,
+   -7.764678354305275,
+   -104.7,
+   0.0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vI4VE91_l4lBSxuaMNeByQ&heading=345.3&pitch=0.0&fov=90",
+  "outline": [
+   [
+    -92.16,
+    299.91
+   ],
+   [
+    -88.96,
+    289.41
+   ],
+   [
+    -92.01,
+    288.48
+   ],
+   [
+    -90.3,
+    282.85
+   ],
+   [
+    -107.12,
+    277.76
+   ],
+   [
+    -109.12,
+    284.34
+   ],
+   [
+    -111.94,
+    283.49
+   ],
+   [
+    -114.84,
+    293.04
+   ],
+   [
+    -92.16,
+    299.91
+   ]
+  ],
+  "pano": "vI4VE91_l4lBSxuaMNeByQ"
+ },
+ {
+  "street": "Дружбы",
+  "id": "1415972758",
+  "x": -72.34,
+  "y": 294.96,
+  "camera": [
+   -63.389,
+   275.026,
+   -7.9836,
+   -104.8,
+   0.0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Ij7C2XQfXICcu2Tiox3x1g&heading=345.2&pitch=0.0&fov=90",
+  "outline": [
+   [
+    -62.78,
+    305.91
+   ],
+   [
+    -60.21,
+    295.23
+   ],
+   [
+    -63.32,
+    294.49
+   ],
+   [
+    -61.94,
+    288.77
+   ],
+   [
+    -79.04,
+    284.7
+   ],
+   [
+    -80.64,
+    291.38
+   ],
+   [
+    -83.5,
+    290.7
+   ],
+   [
+    -85.84,
+    300.41
+   ],
+   [
+    -62.78,
+    305.91
+   ]
+  ],
+  "pano": "Ij7C2XQfXICcu2Tiox3x1g"
+ },
+ {
+  "street": "Дружбы",
+  "id": "1415972752",
+  "x": -68.03,
+  "y": 249.98,
+  "camera": [
+   -74.334,
+   272.499,
+   -7.9392,
+   75.4,
+   0.0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SWL0kZ6mgwn1a4YCVG-wJw&heading=165.4&pitch=0.0&fov=90",
+  "outline": [
+   [
+    -58.68,
+    257.12
+   ],
+   [
+    -56.53,
+    247.5
+   ],
+   [
+    -77.39,
+    242.85
+   ],
+   [
+    -79.54,
+    252.46
+   ],
+   [
+    -58.68,
+    257.12
+   ]
+  ],
+  "pano": "SWL0kZ6mgwn1a4YCVG-wJw"
+ },
+ {
+  "street": "Дружбы",
+  "id": "1415972750",
+  "x": -35.86,
+  "y": 260.32,
+  "camera": [
+   -41.474,
+   280.97,
+   -8.2314,
+   73.9,
+   0.0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yqLatQHH8wvv3dREb6rcrg&heading=163.9&pitch=0.0&fov=90",
+  "outline": [
+   [
+    -30.17,
+    268.05
+   ],
+   [
+    -29.36,
+    264.3
+   ],
+   [
+    -25.1,
+    265.22
+   ],
+   [
+    -23.21,
+    256.56
+   ],
+   [
+    -45.81,
+    251.66
+   ],
+   [
+    -48.51,
+    264.07
+   ],
+   [
+    -30.17,
+    268.05
+   ]
+  ],
+  "pano": "yqLatQHH8wvv3dREb6rcrg"
+ },
+ {
+  "street": "Дружбы",
+  "id": "1415972759",
+  "x": -30.69,
+  "y": 307.29,
+  "camera": [
+   -19.466,
+   288.015,
+   -8.677,
+   -104.8,
+   0.0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Y_1KuJpn62-IPsKcjsLr_Q&heading=345.2&pitch=0.0&fov=90",
+  "outline": [
+   [
+    -21.13,
+    318.25
+   ],
+   [
+    -18.57,
+    307.56
+   ],
+   [
+    -21.67,
+    306.81
+   ],
+   [
+    -20.3,
+    301.1
+   ],
+   [
+    -37.39,
+    297.02
+   ],
+   [
+    -39.0,
+    303.71
+   ],
+   [
+    -41.85,
+    303.03
+   ],
+   [
+    -44.19,
+    312.74
+   ],
+   [
+    -21.13,
+    318.25
+   ]
+  ],
+  "pano": "Y_1KuJpn62-IPsKcjsLr_Q"
+ },
+ {
+  "street": "Дружбы",
+  "id": "1415972751",
+  "x": -2.5,
+  "y": 268.29,
+  "camera": [
+   -8.999,
+   292.078,
+   -8.889514080502519,
+   73.9,
+   0.0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BK2gJS4QE-p4JbMcHgLO2A&heading=163.9&pitch=0.0&fov=90",
+  "outline": [
+   [
+    3.19,
+    276.02
+   ],
+   [
+    4.01,
+    272.27
+   ],
+   [
+    8.27,
+    273.19
+   ],
+   [
+    10.15,
+    264.53
+   ],
+   [
+    -12.44,
+    259.63
+   ],
+   [
+    -15.15,
+    272.04
+   ],
+   [
+    3.19,
+    276.02
+   ]
+  ],
+  "pano": "BK2gJS4QE-p4JbMcHgLO2A"
+ },
+ {
+  "street": "Дружбы",
+  "id": "1415972760",
+  "x": -0.79,
+  "y": 314.09,
+  "camera": [
+   4.945,
+   293.391,
+   -9.0642,
+   -104.8,
+   0.0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3kUgD294pJAabssCzQjDog&heading=345.2&pitch=0.0&fov=90",
+  "outline": [
+   [
+    8.77,
+    325.05
+   ],
+   [
+    11.34,
+    314.36
+   ],
+   [
+    8.23,
+    313.62
+   ],
+   [
+    9.61,
+    307.91
+   ],
+   [
+    -7.49,
+    303.83
+   ],
+   [
+    -9.09,
+    310.51
+   ],
+   [
+    -11.95,
+    309.83
+   ],
+   [
+    -14.29,
+    319.54
+   ],
+   [
+    8.77,
+    325.05
+   ]
+  ],
+  "pano": "3kUgD294pJAabssCzQjDog"
+ },
+ {
+  "street": "Молодёжная",
+  "id": "1415972732",
+  "x": -185.06,
+  "y": 144.74,
+  "camera": [
+   -183.559,
+   123.449,
+   -4.99423564106111,
+   -104.6,
+   0.0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=liW28ShsT3BnDmW4gJBh0g&heading=345.4&pitch=0.0&fov=90",
+  "outline": [
+   [
+    -175.42,
+    153.23
+   ],
+   [
+    -172.37,
+    142.62
+   ],
+   [
+    -194.71,
+    136.24
+   ],
+   [
+    -197.75,
+    146.86
+   ],
+   [
+    -175.42,
+    153.23
+   ]
+  ],
+  "pano": "liW28ShsT3BnDmW4gJBh0g"
+ },
+ {
+  "street": "Молодёжная",
+  "id": "1415972733",
+  "x": -151.33,
+  "y": 154.34,
+  "camera": [
+   -145.75329572545377,
+   133.9232846496541,
+   -5.774914963882358,
+   -104.6,
+   0.0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=G7T3IOhYOZHGR8_h2t_trA&heading=345.4&pitch=0.0&fov=90",
+  "outline": [
+   [
+    -141.69,
+    162.84
+   ],
+   [
+    -138.64,
+    152.21
+   ],
+   [
+    -160.98,
+    145.83
+   ],
+   [
+    -164.02,
+    156.46
+   ],
+   [
+    -141.69,
+    162.84
+   ]
+  ],
+  "pano": "G7T3IOhYOZHGR8_h2t_trA"
+ },
+ {
+  "street": "Молодёжная",
+  "id": "1415972734",
+  "x": -119.14,
+  "y": 162.38,
+  "camera": [
+   -117.26154915598329,
+   141.10251658115908,
+   -6.592661541646729,
+   -104.5,
+   0.0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7lvS8nkxyXUG_kPttMRNkw&heading=345.5&pitch=0.0&fov=90",
+  "outline": [
+   [
+    -109.49,
+    170.88
+   ],
+   [
+    -106.45,
+    160.26
+   ],
+   [
+    -128.78,
+    153.88
+   ],
+   [
+    -131.83,
+    164.5
+   ],
+   [
+    -109.49,
+    170.88
+   ]
+  ],
+  "pano": "7lvS8nkxyXUG_kPttMRNkw"
+ },
+ {
+  "street": "Молодёжная",
+  "id": "1415972738",
+  "x": -92.29,
+  "y": 125.89,
+  "camera": [
+   -94.57949895633539,
+   147.25773403551773,
+   -6.834907062787622,
+   75.5,
+   0.0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bRiskUzNEjphYW5jRd0TTQ&heading=165.5&pitch=0.0&fov=90",
+  "outline": [
+   [
+    -82.65,
+    134.39
+   ],
+   [
+    -79.6,
+    123.77
+   ],
+   [
+    -101.93,
+    117.39
+   ],
+   [
+    -104.98,
+    128.01
+   ],
+   [
+    -82.65,
+    134.39
+   ]
+  ],
+  "pano": "bRiskUzNEjphYW5jRd0TTQ"
+ },
+ {
+  "street": "Молодёжная",
+  "id": "1415972735",
+  "x": -84.62,
+  "y": 171.77,
+  "camera": [
+   -74.386,
+   152.779,
+   -7.0565915268218244,
+   -104.5,
+   0.0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Iv6sd0HxbpI0zTNIogkU0Q&heading=345.5&pitch=0.0&fov=90",
+  "outline": [
+   [
+    -74.98,
+    180.27
+   ],
+   [
+    -71.93,
+    169.64
+   ],
+   [
+    -94.27,
+    163.26
+   ],
+   [
+    -97.31,
+    173.89
+   ],
+   [
+    -74.98,
+    180.27
+   ]
+  ],
+  "pano": "Iv6sd0HxbpI0zTNIogkU0Q"
+ },
+ {
+  "street": "Молодёжная",
+  "id": "1415972739",
+  "x": -57.43,
+  "y": 135.22,
+  "camera": [
+   -64.53544343585945,
+   155.52776399700915,
+   -7.225409988038502,
+   75.5,
+   0.0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MWejkUfb9D7wfEUgC8vLKw&heading=165.5&pitch=0.0&fov=90",
+  "outline": [
+   [
+    -47.79,
+    143.73
+   ],
+   [
+    -44.74,
+    133.1
+   ],
+   [
+    -67.07,
+    126.72
+   ],
+   [
+    -70.12,
+    137.34
+   ],
+   [
+    -47.79,
+    143.73
+   ]
+  ],
+  "pano": "MWejkUfb9D7wfEUgC8vLKw"
+ },
+ {
+  "street": "Молодёжная",
+  "id": "1415972736",
+  "x": -50.84,
+  "y": 181.33,
+  "camera": [
+   -44.09998382749188,
+   162.02802980784054,
+   -7.72149124145451,
+   -104.5,
+   0.0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fjOjGOmOenTid8fp4lUV0Q&heading=345.5&pitch=0.0&fov=90",
+  "outline": [
+   [
+    -41.2,
+    189.84
+   ],
+   [
+    -38.15,
+    179.21
+   ],
+   [
+    -60.48,
+    172.84
+   ],
+   [
+    -63.53,
+    183.45
+   ],
+   [
+    -41.2,
+    189.84
+   ]
+  ],
+  "pano": "fjOjGOmOenTid8fp4lUV0Q"
+ },
+ {
+  "street": "Молодёжная",
+  "id": "1415972740",
+  "x": -26.81,
+  "y": 145.22,
+  "camera": [
+   -33.81675575573084,
+   165.18911797587236,
+   -8.042873612691318,
+   75.5,
+   0.0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9wjjpU4OYw370aaKDMVTTA&heading=165.5&pitch=0.0&fov=90",
+  "outline": [
+   [
+    -17.17,
+    153.72
+   ],
+   [
+    -14.12,
+    143.09
+   ],
+   [
+    -36.46,
+    136.72
+   ],
+   [
+    -39.5,
+    147.34
+   ],
+   [
+    -17.17,
+    153.72
+   ]
+  ],
+  "pano": "9wjjpU4OYw370aaKDMVTTA"
+ },
+ {
+  "street": "Молодёжная",
+  "id": "1415972737",
+  "x": -17.73,
+  "y": 190.93,
+  "camera": [
+   -12.431571261791834,
+   170.83232819126246,
+   -8.471775020808364,
+   -104.5,
+   0.0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KERAV-MJxHFoiCox-acyyg&heading=345.5&pitch=0.0&fov=90",
+  "outline": [
+   [
+    -8.08,
+    199.44
+   ],
+   [
+    -5.04,
+    188.81
+   ],
+   [
+    -27.37,
+    182.43
+   ],
+   [
+    -30.42,
+    193.06
+   ],
+   [
+    -8.08,
+    199.44
+   ]
+  ],
+  "pano": "KERAV-MJxHFoiCox-acyyg"
+ },
+ {
+  "street": "Молодёжная",
+  "id": "1415972741",
+  "x": 5.0,
+  "y": 155.26,
+  "camera": [
+   0.17029549686437942,
+   173.45914793736378,
+   -8.643147906178552,
+   75.5,
+   0.0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=pZpF4hPBrYMEO0eKcqJlGw&heading=165.5&pitch=0.0&fov=90",
+  "outline": [
+   [
+    14.64,
+    163.76
+   ],
+   [
+    17.69,
+    153.13
+   ],
+   [
+    -4.64,
+    146.76
+   ],
+   [
+    -7.69,
+    157.39
+   ],
+   [
+    14.64,
+    163.76
+   ]
+  ],
+  "pano": "pZpF4hPBrYMEO0eKcqJlGw"
+ },
+ {
+  "street": "Молодёжная",
+  "id": "1415972742",
+  "x": 37.52,
+  "y": 184.6,
+  "camera": [
+   0.17,
+   173.459,
+   -8.6431,
+   -18.6,
+   0.0
+  ],
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=pZpF4hPBrYMEO0eKcqJlGw&heading=71.4&pitch=0.0&fov=90",
+  "outline": [
+   [
+    47.16,
+    193.09
+   ],
+   [
+    50.21,
+    182.47
+   ],
+   [
+    27.88,
+    176.1
+   ],
+   [
+    24.83,
+    186.72
+   ],
+   [
+    47.16,
+    193.09
+   ]
+  ],
+  "pano": "pZpF4hPBrYMEO0eKcqJlGw"
+ },
+ {
+  "street": "Центральная",
+  "id": "CentralWest",
+  "camera": [
+   -239.0686781102958,
+   -12.199128987184375,
+   -2.3312965259999996,
+   -10,
+   0
+  ],
+  "pano": "LM6OU_QqCmb4zG4dPq2PhA",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LM6OU_QqCmb4zG4dPq2PhA&heading=80&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "North2731",
+  "camera": [
+   -171.6382112293,
+   14.6923816272,
+   -3.3874263670800002,
+   -118,
+   0
+  ],
+  "pano": "QDpQJHlnCaftuxUc5dqrmA",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QDpQJHlnCaftuxUc5dqrmA&heading=332&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "North2730",
+  "camera": [
+   -152.722311438,
+   22.4504043497,
+   -3.4781239674599997,
+   -106,
+   0
+  ],
+  "pano": "vAG9dwsQ4RxFNevHMlscbA",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vAG9dwsQ4RxFNevHMlscbA&heading=344&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "Western_2722",
+  "camera": [
+   -114.07833333256175,
+   37.02034946376308,
+   -3.594316720980435,
+   74,
+   0
+  ],
+  "pano": "Nlrd-p0hI1GMK22LZxu6QA",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Nlrd-p0hI1GMK22LZxu6QA&heading=164&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "West2722_LaneMidpointB",
+  "camera": [
+   -95.1951826751,
+   43.5762682349,
+   -3.9392443948699998,
+   90,
+   0
+  ],
+  "pano": "rm9PD3y4W0v93ysU73fqew",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rm9PD3y4W0v93ysU73fqew&heading=180&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "Western_2721",
+  "camera": [
+   -68.00685163886902,
+   48.82990772586126,
+   -4.633381401743099,
+   74,
+   0
+  ],
+  "pano": "hAovBGQovndHW7Y13yA0IQ",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hAovBGQovndHW7Y13yA0IQ&heading=164&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "Western_2720",
+  "camera": [
+   -30.69248837318926,
+   57.74551203098541,
+   -5.393394352860909,
+   73,
+   0
+  ],
+  "pano": "xGxiBaUJDI03MPFO6p9Feg",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xGxiBaUJDI03MPFO6p9Feg&heading=163&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "North2743",
+  "camera": [
+   -20.3896108207,
+   60.2498952628,
+   -5.36780929637,
+   -107,
+   0
+  ],
+  "pano": "wHd78fPLPStzqWKqvrYe8A",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wHd78fPLPStzqWKqvrYe8A&heading=343&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "Western_2719",
+  "camera": [
+   0.24234359130035804,
+   65.67049363624824,
+   -5.999922075358903,
+   73,
+   0
+  ],
+  "pano": "oGc1TW-Nqp_KN78bnHzpvw",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oGc1TW-Nqp_KN78bnHzpvw&heading=163&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "North2744",
+  "camera": [
+   10.3552761669,
+   68.6980146991,
+   -6.392088473960001,
+   -107,
+   0
+  ],
+  "pano": "9PzxcGIayNrte0UOuXeh4A",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9PzxcGIayNrte0UOuXeh4A&heading=343&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "Western_2716",
+  "camera": [
+   41.17221124901502,
+   78.02545091360871,
+   -7.763550081053051,
+   73,
+   0
+  ],
+  "pano": "eu0f1Ptkn3MnLLmevqpIHQ",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eu0f1Ptkn3MnLLmevqpIHQ&heading=163&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "North2745",
+  "camera": [
+   51.4161403607,
+   81.2533226346,
+   -8.17485645489,
+   -107,
+   0
+  ],
+  "pano": "j4ttlKhA9ncKrvuLMklQlA",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=j4ttlKhA9ncKrvuLMklQlA&heading=343&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "Western_2715",
+  "camera": [
+   85.46868988080746,
+   92.7846160936098,
+   -8.679302876168533,
+   73,
+   0
+  ],
+  "pano": "YNDqSTBDLvEqDDKuj_zVIw",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=YNDqSTBDLvEqDDKuj_zVIw&heading=163&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "North2766_Memorial_A",
+  "camera": [
+   115.57824366904454,
+   101.66682862231822,
+   -9.140262495337993,
+   -106,
+   0
+  ],
+  "pano": "0vY6qcadrgESmCl2cZ2yVg",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0vY6qcadrgESmCl2cZ2yVg&heading=344&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "Central2717_A",
+  "camera": [
+   115.57824366904454,
+   101.66682862231822,
+   -9.140262495337993,
+   73.69999999999999,
+   0
+  ],
+  "pano": "0vY6qcadrgESmCl2cZ2yVg",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0vY6qcadrgESmCl2cZ2yVg&heading=163.7&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "North2766_Memorial_B",
+  "camera": [
+   126.392007712282,
+   105.00600626530733,
+   -8.627950345443933,
+   -106,
+   0
+  ],
+  "pano": "NWFmreJ2MMjM0mpwHU3SwQ",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NWFmreJ2MMjM0mpwHU3SwQ&heading=344&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "Central2717_B",
+  "camera": [
+   126.392007712282,
+   105.00600626530733,
+   -8.627950345443933,
+   105,
+   0
+  ],
+  "pano": "NWFmreJ2MMjM0mpwHU3SwQ",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NWFmreJ2MMjM0mpwHU3SwQ&heading=195&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "Central2767_A",
+  "camera": [
+   148.14398250648554,
+   111.62870858964864,
+   -8.507533757611276,
+   -116,
+   0
+  ],
+  "pano": "mP1CN8INifZvmst0k0fKKg",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mP1CN8INifZvmst0k0fKKg&heading=334&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "Central2768_A",
+  "camera": [
+   169.64706388273197,
+   118.1289744002296,
+   -9.76467904314673,
+   -116,
+   0
+  ],
+  "pano": "_CK6Mg7pd_KmtYUsEQt-GA",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_CK6Mg7pd_KmtYUsEQt-GA&heading=334&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "Central2768_B",
+  "camera": [
+   191.16979473978202,
+   124.90750501474699,
+   -11.676708342413024,
+   -165,
+   0
+  ],
+  "pano": "Sl_un2uz5sl-5Dwq_vU2oA",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Sl_un2uz5sl-5Dwq_vU2oA&heading=285&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "Eastern_2770",
+  "camera": [
+   235.020885149331,
+   139.31049124607762,
+   -14.711805170900002,
+   -105,
+   0
+  ],
+  "pano": "VeqIdNBZB7wHsfnS3VaKuQ",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VeqIdNBZB7wHsfnS3VaKuQ&heading=345&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "Eastern_2771",
+  "camera": [
+   245.63815438786554,
+   142.78323599472967,
+   -14.8324283536,
+   -105,
+   0
+  ],
+  "pano": "PMmiE5lP0NRsIF2z7bWyng",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PMmiE5lP0NRsIF2z7bWyng&heading=345&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "CentralEast",
+  "camera": [
+   280.7059270619412,
+   153.41295148966665,
+   -15.742167538892984,
+   -14,
+   0
+  ],
+  "pano": "LnyZ2s8f8NFgzeu8wM3tpQ",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LnyZ2s8f8NFgzeu8wM3tpQ&heading=76&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "East2772_BlockPavingApproach",
+  "camera": [
+   291.05465340213163,
+   155.96185708987278,
+   -16.158582209299997,
+   -105,
+   0
+  ],
+  "pano": "3pSlcdD8YtHLz2Uw2uRHsA",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3pSlcdD8YtHLz2Uw2uRHsA&heading=345&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "Eastern_2772",
+  "camera": [
+   291.05465340213163,
+   155.96185708987278,
+   -16.158582209299997,
+   -105,
+   0
+  ],
+  "pano": "3pSlcdD8YtHLz2Uw2uRHsA",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3pSlcdD8YtHLz2Uw2uRHsA&heading=345&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "Eastern_2773",
+  "camera": [
+   313.1406693633303,
+   160.25826565701553,
+   -16.981669246,
+   -105,
+   0
+  ],
+  "pano": "yVA2v9RbrlxiHU9RiJR3nw",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yVA2v9RbrlxiHU9RiJR3nw&heading=345&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "Eastern_2774",
+  "camera": [
+   336.41220397482016,
+   164.12058113075375,
+   -18.0005871692,
+   -105,
+   0
+  ],
+  "pano": "q4b6ZVy7GXnDQKINRbAiBQ",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=q4b6ZVy7GXnDQKINRbAiBQ&heading=345&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "Eastern_2775",
+  "camera": [
+   360.0505288870057,
+   167.88272127382874,
+   -19.4408659834,
+   -105,
+   0
+  ],
+  "pano": "wxncxKvpE_i013frVtQaIA",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wxncxKvpE_i013frVtQaIA&heading=345&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "BridgeWest",
+  "camera": [
+   532.1210286852411,
+   175.4070015621028,
+   -24.982282376364267,
+   14,
+   0
+  ],
+  "pano": "SBxVkK_j-3VCYpm4x1OgEw",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SBxVkK_j-3VCYpm4x1OgEw&heading=104&pitch=0&fov=90"
+ },
+ {
+  "street": "Центральная",
+  "id": "BridgeEast",
+  "camera": [
+   623.6286588735869,
+   135.51495932587886,
+   -26.619449834999998,
+   -166,
+   0
+  ],
+  "pano": "TNKcev4MDNVYDnM6fJi4UQ",
+  "link": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TNKcev4MDNVYDnM6fJi4UQ&heading=284&pitch=0&fov=90"
+ }
+]

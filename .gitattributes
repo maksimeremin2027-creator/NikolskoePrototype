@@ -1,0 +1,7 @@
+# Original working-tree byte hashes are kept, including Windows launcher line endings.
+* -text
+*.uasset binary
+*.umap binary
+*.fbx binary
+*.blend binary
+*.png binary

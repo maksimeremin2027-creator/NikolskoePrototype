@@ -1,0 +1,22 @@
+{
+  "Homes10": [
+    91,
+    "BlockAll",
+    "/Game/Nikolskoe/Survey33/Homes10.Homes10"
+  ],
+  "Fences10": [
+    27,
+    "NoCollision",
+    "/Game/Nikolskoe/Survey33/Fences10.Fences10"
+  ],
+  "StreetSurface10": [
+    11,
+    "BlockAll",
+    "/Game/Nikolskoe/Survey33/StreetSurface10.StreetSurface10"
+  ],
+  "planting": {
+    "replaced": 749,
+    "cleared": 3,
+    "added": 1106
+  }
+}
