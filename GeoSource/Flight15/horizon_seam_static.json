@@ -1,0 +1,18 @@
+{
+  "version": "Flight15",
+  "result": "PASS static",
+  "original_ground_sha256": "a2eefd67c769da931262368490b0ff21c5fb12f8350bb328761bd0fe1c6e9436",
+  "original_hook_sha256": "07e4f6aacdf8f7cbe052f0b4ddcc45eaf8585b1bda26c7864767685ef7d14dca",
+  "new_hook_sha256": "89afc9d01055b33f5da17d4152f59f462652de626e85b7ae95fc9d16bb6f84f3",
+  "new_texture_sha256": "191d1154b08d108cba48c74756eab4a3bf95c96598ac9f4187d33c09c750be1c",
+  "new_texture_size": [
+    512,
+    512
+  ],
+  "old_transition_m": 200,
+  "new_transition_m": 40,
+  "mirror_boundary_checks": "PASS",
+  "unchanged_ground": true,
+  "DEM_and_collision_untouched": true,
+  "runtime_pending": true
+}

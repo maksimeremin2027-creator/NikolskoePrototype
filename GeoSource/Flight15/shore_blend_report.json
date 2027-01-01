@@ -1,0 +1,30 @@
+{
+  "version": "Flight15",
+  "wet_pixels": 250899,
+  "outer_pixels": 20017,
+  "inside_rgb_before": [
+    33.63,
+    62.86,
+    60.54
+  ],
+  "inside_rgb_after": [
+    57.66,
+    71.73,
+    40.53
+  ],
+  "outer_rgb_before": [
+    56.6,
+    75.44,
+    51.5
+  ],
+  "outer_rgb_after": [
+    80.8,
+    90.64,
+    52.83
+  ],
+  "protected_pixels_exact": true,
+  "outside_10m_exact": true,
+  "sha_before": "bc83a28b3f8199cc28922d825127bc35ceff494abe8f5b9940c16ca0e33961e8",
+  "effective_change_count": 363079,
+  "sha_after": "a2eefd67c769da931262368490b0ff21c5fb12f8350bb328761bd0fe1c6e9436"
+}

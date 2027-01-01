@@ -1,0 +1,60 @@
+{
+  "candidate": "Flight14",
+  "dry_run": false,
+  "source_mesh_sha256": "4d6e52fa4c09a697775d3c830c753aff28b5a7fac53b9bd30357be27c3a982c6",
+  "triangles_before": 19068,
+  "triangles_after": 19068,
+  "changed": {
+    "OldPavement": 874,
+    "Patch": 728,
+    "Mud": 496,
+    "Dust": 1216
+  },
+  "before": {
+    "Bank": 6060,
+    "OldPavement": 5828,
+    "Tarmac": 2932,
+    "Chalk": 580,
+    "Mud": 772,
+    "Dust": 1776,
+    "Patch": 1120
+  },
+  "after": {
+    "Bank": 6060,
+    "OldPavement": 4954,
+    "Tarmac": 2932,
+    "Chalk": 580,
+    "MoloPavement13": 874,
+    "Mud": 276,
+    "Dust": 560,
+    "MoloWearPatch13": 728,
+    "MoloWearMud13": 496,
+    "MoloWearDust13": 1216,
+    "Patch": 392
+  },
+  "added_materials": {
+    "MoloPavement13": [
+      0.158,
+      0.151,
+      0.142
+    ],
+    "MoloWearPatch13": [
+      0.138,
+      0.132,
+      0.124
+    ],
+    "MoloWearDust13": [
+      0.174,
+      0.166,
+      0.155
+    ],
+    "MoloWearMud13": [
+      0.119,
+      0.116,
+      0.107
+    ]
+  },
+  "unchanged_other_roads": true,
+  "new_texture_assets": 0,
+  "note": "Pale road end on Druzhby and Centralnaya preserved; only Molodezhnaya surface and wear tint changes. Static proof only; DX11 QA required."
+}
