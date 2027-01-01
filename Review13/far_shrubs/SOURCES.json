@@ -1,0 +1,47 @@
+[
+  {
+    "file": "bush_leafy_a.glb",
+    "source": "https://terraintale.com/library/realistic-surfaces/bush-leafy-a",
+    "download": "https://terraintale.com/library/realistic-surfaces/bush_leafy_a.glb",
+    "license": "CC0 1.0",
+    "author": "TerrainTale; ambientCG; ez-tree by Daniel Greenheck MIT",
+    "sha256": "ec7c3004557989ed310a5fb4281c40c7be3c683bd667574acf3f93060e15e38b",
+    "bytes": 419800
+  },
+  {
+    "file": "bush_leafy_b.glb",
+    "source": "https://terraintale.com/library/realistic-surfaces/bush-leafy-b",
+    "download": "https://terraintale.com/library/realistic-surfaces/bush_leafy_b.glb",
+    "license": "CC0 1.0",
+    "author": "TerrainTale; ambientCG; ez-tree by Daniel Greenheck MIT",
+    "sha256": "34724ce1300724709ae8fb294a2188cddb6f40ac47143e8d4622aeba8180ef52",
+    "bytes": 346780
+  },
+  {
+    "file": "hazel_lod0.glb",
+    "source": "https://tevy.dev/models/hazel-shrub",
+    "download": "https://tevy.dev/models/hazel-shrub/v1/lod0.glb",
+    "license": "CC0 1.0",
+    "author": "Tevy",
+    "sha256": "25408075168c11a8642abf2e90327f916af7075a4f57b33b18223f40c7bb79b6",
+    "bytes": 842352
+  },
+  {
+    "file": "hazel_lod1.glb",
+    "source": "https://tevy.dev/models/hazel-shrub",
+    "download": "https://tevy.dev/models/hazel-shrub/v1/lod1.glb",
+    "license": "CC0 1.0",
+    "author": "Tevy",
+    "sha256": "f99a1c396f82d554b88dc51cc05856f3abeb27c0f07664e4e0f31896bb225c91",
+    "bytes": 253452
+  },
+  {
+    "file": "hazel_lod2.glb",
+    "source": "https://tevy.dev/models/hazel-shrub",
+    "download": "https://tevy.dev/models/hazel-shrub/v1/lod2.glb",
+    "license": "CC0 1.0",
+    "author": "Tevy",
+    "sha256": "64cae6a617c34e83efcd3db9d03976ca334c6327da91b7eb9817248747d2d789",
+    "bytes": 97288
+  }
+]

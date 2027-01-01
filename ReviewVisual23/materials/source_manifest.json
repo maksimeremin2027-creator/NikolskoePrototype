@@ -1,0 +1,326 @@
+{
+  "title": "Nikolskoe rural 2K PBR source asset pack",
+  "scope": "Authentic downloaded source maps, not an Unreal build or game screenshot. No Windows project write. No gameplay or cars.",
+  "generated_utc": "2026-12-31T09:04:36.837171+00:00",
+  "source_provider": "Poly Haven",
+  "license": "CC0 1.0",
+  "license_url": "https://polyhaven.com/license",
+  "materials": [
+    {
+      "asset_id": "gravelly_sand",
+      "author": "Dario Barresi",
+      "physical_tile_m": 2.5,
+      "scale_axis": "width",
+      "source_page": "https://polyhaven.com/a/gravelly_sand",
+      "api_manifest": "https://api.polyhaven.com/files/gravelly_sand",
+      "license": "CC0-1.0",
+      "suggested_use": "Dry dusty fine-gravel road surface; blend with existing gravel road.",
+      "files": [
+        {
+          "path": "Materials/gravelly_sand/gravelly_sand_BaseColor_2K.jpg",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravelly_sand/gravelly_sand_diff_2k.jpg",
+          "source_md5": "b90aa766dac59af8c136321149ca86bc",
+          "source_sha256": "cdab7130a67bc70f8c241b9ab2cd41b731d2baf1ec533939a333573b80070dd6",
+          "source_byte_count": 4402825,
+          "sha256": "cdab7130a67bc70f8c241b9ab2cd41b731d2baf1ec533939a333573b80070dd6",
+          "byte_count": 4402825,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "mode": "RGB",
+          "semantic": "BaseColor",
+          "color_space": "sRGB"
+        },
+        {
+          "path": "Materials/gravelly_sand/gravelly_sand_NormalDX_2K.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/gravelly_sand/gravelly_sand_nor_dx_2k.png",
+          "source_md5": "20873fe0e9b56932ed623311ac954323",
+          "source_sha256": "e037dbfdfc6e591fa2fd817325380569a6c43c3c340376d211d142f2af890a8b",
+          "source_byte_count": 24463131,
+          "sha256": "584c46a66cd77c0336c018d21980ccc7e4809a479ce30c85c225bc37acc7ba44",
+          "byte_count": 10968096,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "mode": "RGB",
+          "semantic": "NormalDX",
+          "color_space": "linear"
+        },
+        {
+          "path": "Materials/gravelly_sand/gravelly_sand_ARM_2K.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/gravelly_sand/gravelly_sand_arm_2k.png",
+          "source_md5": "6e212e2db57fd82ed317f556384a0b04",
+          "source_sha256": "608c0fe4d7546ebc501e2c065e1549e6f2e15a94c51e52c52f5f8feb9251c18e",
+          "source_byte_count": 17412907,
+          "sha256": "2ac3ea4d3e621f517f72d4a57bb981d00b514328dbb84eba70b5a67592d95924",
+          "byte_count": 6419782,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "mode": "RGB",
+          "semantic": "ARM",
+          "color_space": "linear"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_path_2",
+      "author": "Rob Tuytel",
+      "physical_tile_m": 1.0,
+      "scale_axis": "width",
+      "source_page": "https://polyhaven.com/a/grass_path_2",
+      "api_manifest": "https://api.polyhaven.com/files/grass_path_2",
+      "license": "CC0-1.0",
+      "suggested_use": "Transition grass/dirt/gravel at road edges.",
+      "files": [
+        {
+          "path": "Materials/grass_path_2/grass_path_2_BaseColor_2K.jpg",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_path_2/grass_path_2_diff_2k.jpg",
+          "source_md5": "e03c3884e3a1f13dc838a4eee9af4dab",
+          "source_sha256": "e6b353085d0fc0062832e70cfdf1b77f8b886a1fbb303541479e4f99a3b3ee79",
+          "source_byte_count": 2788295,
+          "sha256": "e6b353085d0fc0062832e70cfdf1b77f8b886a1fbb303541479e4f99a3b3ee79",
+          "byte_count": 2788295,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "mode": "RGB",
+          "semantic": "BaseColor",
+          "color_space": "sRGB"
+        },
+        {
+          "path": "Materials/grass_path_2/grass_path_2_NormalDX_2K.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/grass_path_2/grass_path_2_nor_dx_2k.png",
+          "source_md5": "73a02bb597b69ec9a0dfbcd405d1500e",
+          "source_sha256": "cdc8d2a734e6c9e3d5d9ee2e7f968534872de3a93793093cc01ee5119dbf63b9",
+          "source_byte_count": 7614665,
+          "sha256": "2a9f912747686f70c56305ac75c7db881498d8be8a5e3bc0ff55286a06ed00c0",
+          "byte_count": 6592987,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "mode": "RGB",
+          "semantic": "NormalDX",
+          "color_space": "linear"
+        },
+        {
+          "path": "Materials/grass_path_2/grass_path_2_ARM_2K.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/grass_path_2/grass_path_2_arm_2k.png",
+          "source_md5": "83ae762f30c5c72badaa3bc5b48e354d",
+          "source_sha256": "0a7e28e2a227bd24e3b2556c79e9dca7b7b88a236b98586380e5b5b410779b47",
+          "source_byte_count": 5530785,
+          "sha256": "757bfe9426cec4e5041e0455a071d18ab1ebcc177756b698c66b18a973c3e398",
+          "byte_count": 5560222,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "mode": "RGB",
+          "semantic": "ARM",
+          "color_space": "linear"
+        }
+      ]
+    },
+    {
+      "asset_id": "worn_plaster_wall",
+      "author": "Dimitrios Savva",
+      "physical_tile_m": 1.8,
+      "scale_axis": "width",
+      "source_page": "https://polyhaven.com/a/worn_plaster_wall",
+      "api_manifest": "https://api.polyhaven.com/files/worn_plaster_wall",
+      "license": "CC0-1.0",
+      "suggested_use": "Weathered plaster plinths and facades, localized; not a universal wall covering.",
+      "files": [
+        {
+          "path": "Materials/worn_plaster_wall/worn_plaster_wall_BaseColor_2K.jpg",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/worn_plaster_wall/worn_plaster_wall_diff_2k.jpg",
+          "source_md5": "113c336124507f4b3fc7d440f6fd8346",
+          "source_sha256": "1cf28fcd1a0aa5873055fbfaf791e4a1528e03d3eeea8f66af23aba651e71f54",
+          "source_byte_count": 3096042,
+          "sha256": "1cf28fcd1a0aa5873055fbfaf791e4a1528e03d3eeea8f66af23aba651e71f54",
+          "byte_count": 3096042,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "mode": "RGB",
+          "semantic": "BaseColor",
+          "color_space": "sRGB"
+        },
+        {
+          "path": "Materials/worn_plaster_wall/worn_plaster_wall_NormalDX_2K.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/worn_plaster_wall/worn_plaster_wall_nor_dx_2k.png",
+          "source_md5": "b71b8b0ab94aab59dd96ade24f1f80e8",
+          "source_sha256": "326e9b53396de595febb8d1b44519f6b204130d42a602a1065941c8cc1f0cdf1",
+          "source_byte_count": 21442857,
+          "sha256": "c236eac28f55724b4aaa9a17b0b72a58046ad0780a79c23bdbb088b175674e83",
+          "byte_count": 6427718,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "mode": "RGB",
+          "semantic": "NormalDX",
+          "color_space": "linear"
+        },
+        {
+          "path": "Materials/worn_plaster_wall/worn_plaster_wall_ARM_2K.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/worn_plaster_wall/worn_plaster_wall_arm_2k.png",
+          "source_md5": "773f15ae8038d6b86f456fd0480d0d4b",
+          "source_sha256": "7d0150cd60268b96a42602f215c344759b59638999ece4fec3166a060ee92112",
+          "source_byte_count": 15033520,
+          "sha256": "d5fd08fedae6395b67001c5835601f271f8c85609a0671a7cb0400326dc6a9c1",
+          "byte_count": 3764761,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "mode": "RGB",
+          "semantic": "ARM",
+          "color_space": "linear"
+        }
+      ]
+    },
+    {
+      "asset_id": "wood_peeling_paint_weathered",
+      "author": "Dimitrios Savva; Rob Tuytel",
+      "physical_tile_m": 0.8,
+      "scale_axis": "height",
+      "source_page": "https://polyhaven.com/a/wood_peeling_paint_weathered",
+      "api_manifest": "https://api.polyhaven.com/files/wood_peeling_paint_weathered",
+      "license": "CC0-1.0",
+      "suggested_use": "Weathered painted wood on trim, gates and wooden details; mask for repainting.",
+      "files": [
+        {
+          "path": "Materials/wood_peeling_paint_weathered/wood_peeling_paint_weathered_BaseColor_2K.jpg",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_peeling_paint_weathered/wood_peeling_paint_weathered_diff_2k.jpg",
+          "source_md5": "068bc6219393fa397ea419e8b399b310",
+          "source_sha256": "2f8930d993cee4f46d49513fb5434f8b01e4f5ba43f8b4db9e756b7f20dd370c",
+          "source_byte_count": 3287908,
+          "sha256": "2f8930d993cee4f46d49513fb5434f8b01e4f5ba43f8b4db9e756b7f20dd370c",
+          "byte_count": 3287908,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "mode": "RGB",
+          "semantic": "BaseColor",
+          "color_space": "sRGB"
+        },
+        {
+          "path": "Materials/wood_peeling_paint_weathered/wood_peeling_paint_weathered_NormalDX_2K.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/wood_peeling_paint_weathered/wood_peeling_paint_weathered_nor_dx_2k.png",
+          "source_md5": "75467ac46ae6435500074488f1bc4144",
+          "source_sha256": "3fb1418a4fd37396a94ac4cc219e6862fc262be978d82afb40ef2859feb1e3b5",
+          "source_byte_count": 8131414,
+          "sha256": "4571abf51ea71ca10b6fefbbb56f986f9db78414fc5875766af2729ae7feb161",
+          "byte_count": 7584078,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "mode": "RGB",
+          "semantic": "NormalDX",
+          "color_space": "linear"
+        },
+        {
+          "path": "Materials/wood_peeling_paint_weathered/wood_peeling_paint_weathered_ARM_2K.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/wood_peeling_paint_weathered/wood_peeling_paint_weathered_arm_2k.png",
+          "source_md5": "7b2874b52b379124a012e4968dd1bd1c",
+          "source_sha256": "1d671f136b7112141154306e2cd9602aa6acdf1c966e05c7522d487345d0ca8c",
+          "source_byte_count": 2910597,
+          "sha256": "0fb6f9feab0198b9a362c12c77c121557182eb31a864bdd74e504a6ef0c79d6d",
+          "byte_count": 2864214,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "mode": "RGB",
+          "semantic": "ARM",
+          "color_space": "linear"
+        },
+        {
+          "path": "Materials/wood_peeling_paint_weathered/wood_peeling_paint_weathered_PaintMask_2K.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/wood_peeling_paint_weathered/wood_peeling_paint_weathered_mask_2k.png",
+          "source_md5": "65e1048a826353dbf5128e9f20ce40fe",
+          "source_sha256": "eaf293a85c6c9f63b8b4cf2297c0a0a0114f04e12b65d95d199d922eafdbc6f6",
+          "source_byte_count": 2557215,
+          "sha256": "4c4c096059fdf8ded9c925aff3b882d4a0b940a487f6b86f0c4fb4b5aa68eb30",
+          "byte_count": 1479479,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "mode": "L",
+          "semantic": "PaintMask",
+          "color_space": "linear"
+        }
+      ]
+    },
+    {
+      "asset_id": "rusty_painted_metal",
+      "author": "Amal Kumar",
+      "physical_tile_m": 2.2,
+      "scale_axis": "width",
+      "source_page": "https://polyhaven.com/a/rusty_painted_metal",
+      "api_manifest": "https://api.polyhaven.com/files/rusty_painted_metal",
+      "license": "CC0-1.0",
+      "suggested_use": "Use sparingly for localized faded paint/rust on burgundy fence; existing rib geometry remains.",
+      "files": [
+        {
+          "path": "Materials/rusty_painted_metal/rusty_painted_metal_BaseColor_2K.jpg",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_painted_metal/rusty_painted_metal_diff_2k.jpg",
+          "source_md5": "dd4f975d539100c4d31fa91d41e1ea71",
+          "source_sha256": "883118fafabb56304f9e33ea2da3c183379b1c1b1c5a4702fdc335b0cf84614f",
+          "source_byte_count": 1930544,
+          "sha256": "883118fafabb56304f9e33ea2da3c183379b1c1b1c5a4702fdc335b0cf84614f",
+          "byte_count": 1930544,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "mode": "RGB",
+          "semantic": "BaseColor",
+          "color_space": "sRGB"
+        },
+        {
+          "path": "Materials/rusty_painted_metal/rusty_painted_metal_NormalDX_2K.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/rusty_painted_metal/rusty_painted_metal_nor_dx_2k.png",
+          "source_md5": "682cc574fa04e994a8f8a1726c79494b",
+          "source_sha256": "695ca8a02f2c9b24391a16fda502f39c9410484c909bb2b2e94027b62c676f15",
+          "source_byte_count": 23700027,
+          "sha256": "f68beb18bc656573054ca18cda45a1b123cf4f8b7ac0cc3ce7d11901814ab999",
+          "byte_count": 5898689,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "mode": "RGB",
+          "semantic": "NormalDX",
+          "color_space": "linear"
+        },
+        {
+          "path": "Materials/rusty_painted_metal/rusty_painted_metal_ARM_2K.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/rusty_painted_metal/rusty_painted_metal_arm_2k.png",
+          "source_md5": "c62fda6c0c59b85015587be7febc27da",
+          "source_sha256": "46cba1e084bc37cf17a651fcec61d416bb3dd33cd42e2b40c0f593df31a009ae",
+          "source_byte_count": 13785644,
+          "sha256": "296b8cefed47b3457d67119aaa14911e86426e76ca76dcfd9e199c792b162f5d",
+          "byte_count": 3820461,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "mode": "RGB",
+          "semantic": "ARM",
+          "color_space": "linear"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+from pathlib import Path
+import bpy, json, math, sys
+from mathutils import Vector
+O=Path(__file__).parent
+manifest=json.loads((O/'geometry_manifest.json').read_text())
+bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
+scene=bpy.context.scene;scene.unit_settings.system='METRIC';scene.unit_settings.scale_length=1.0;scene.unit_settings.length_unit='METERS'
+materials={}
+for n,col in manifest['materials'].items():
+ m=bpy.data.materials.new(name=n);m.diffuse_color=(*col,1.0);m.use_nodes=True
+ p=m.node_tree.nodes.get('Principled BSDF');p.inputs['Base Color'].default_value=(*col,1.0)
+ p.inputs['Roughness'].default_value=.30 if n=='Water' else .82 if n.startswith('Roof') else .90
+ materials[n]=m
+F=O/'fbx'; F.mkdir(exist_ok=True)
+report=[]
+for spec in manifest['meshes']:
+ if '--' in sys.argv and spec['name'] not in sys.argv[sys.argv.index('--')+1:]:continue
+ name=spec['name']; data=json.loads((O/(name+'.mesh.json')).read_text())
+ mesh=bpy.data.meshes.new(name); mesh.from_pydata(data['v'],[],data['f']); mesh.update(calc_edges=True)
+ changed=mesh.validate(verbose=False)
+ if changed:raise RuntimeError('invalid mesh '+name)
+ ob=bpy.data.objects.new(name,mesh);scene.collection.objects.link(ob)
+ mats=list(dict.fromkeys(data['m']))
+ for mat in mats:mesh.materials.append(materials[mat])
+ for poly,mat in zip(mesh.polygons,data['m']):
+  poly.material_index=mats.index(mat);poly.use_smooth=spec['category'] in ('terrain','road','water','bridge','canopy')
+ uv=mesh.uv_layers.new(name='WorldUV')
+ for poly in mesh.polygons:
+  # Source coordinates are global meters; preserve world continuity on terrain/road.
+  vertical=abs(poly.normal.z)<.68
+  oblique=spec['category'] in ('buildings','detail') and .68<abs(poly.normal.z)<.999
+  if oblique:
+   tangent=Vector((-poly.normal.y,poly.normal.x,0)).normalized()
+   bitangent=poly.normal.cross(tangent)
+  for li in poly.loop_indices:
+   co=mesh.vertices[mesh.loops[li].vertex_index].co
+   if spec['category']=='canopy':
+    uv.data[li].uv=((co.x+.62*co.y)*5,co.z*5)
+   elif oblique:uv.data[li].uv=(co.dot(tangent)/3.,co.dot(bitangent)/3.)
+   elif vertical:
+    hcoord=co.x if abs(poly.normal.y)>abs(poly.normal.x) else co.y
+    uv.data[li].uv=(hcoord/3.,co.z/3.)
+   else:uv.data[li].uv=(co.x/4.,co.y/4.)
+ mesh.calc_loop_triangles()
+ report.append({'name':name,'vertices':len(mesh.vertices),'triangles':len(mesh.loop_triangles),'dimensions_m':list(ob.dimensions),'bounds_m':[list(x) for x in ob.bound_box]})
+ bpy.ops.object.select_all(action='DESELECT');ob.select_set(True);bpy.context.view_layer.objects.active=ob
+ bpy.ops.export_scene.fbx(filepath=str(F/(name+'.fbx')),use_selection=True,object_types={'MESH'},
+  apply_unit_scale=True,apply_scale_options='FBX_SCALE_UNITS',axis_forward='-Y',axis_up='Z',
+  mesh_smooth_type='FACE',add_leaf_bones=False,use_mesh_modifiers=True,
+  bake_anim=False, use_tspace=False,path_mode='AUTO', use_triangles=True)
+ print('export',name,len(mesh.vertices),len(mesh.loop_triangles))
+# Save source blend for later editing; separate FBX per asset for robust UE automated import.
+if '--' not in sys.argv:bpy.ops.wm.save_as_mainfile(filepath=str(O/'Village10.blend'),compress=True)
+(O/'blender_export_report.json').write_text(json.dumps(report,indent=2))
+
+

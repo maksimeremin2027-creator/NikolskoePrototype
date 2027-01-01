@@ -1,0 +1,358 @@
+"""Nikolskoe UE 5.9 standalone flight. Native default pawn handles mouse and WASD."""
+import unreal as u
+import traceback,math
+from pathlib import Path
+V=u.Vector
+P=u.Vector2D
+G=u.GameplayStatics
+WL=u.WidgetLayoutLibrary
+SL=u.SystemLibrary
+QA='-FlightQA' in SL.get_command_line()
+GALLERY='-HouseGallery' in SL.get_command_line()
+assert not (QA and GALLERY),'Choose either FlightQA or HouseGallery'
+world=next(w for w in u.ObjectIterator(u.World) if 'Lvl_Nikolskoe_Flight13' in w.get_path_name() and G.get_player_pawn(w,0))
+pc=G.get_player_controller(world,0)
+pawn=G.get_player_pawn(world,0)
+move=pawn.get_component_by_class(u.FloatingPawnMovement)
+assert move
+def xyz(x,y,z):return V(x*100,-y*100,z*100)
+def fly_to(index):
+ x,y,z,yaw,pitch=views[index]
+ move.stop_movement_immediately()
+ pawn.set_actor_location(xyz(x,y,z),False,True)
+ state['ground_z']=None
+ state['ground_xy']=None
+ state['ground_age']=1.
+ state['speed']=0.
+ state['house_index']=-1
+ state['house_blocked']=False
+ pc.set_control_rotation(u.Rotator(pitch=pitch,yaw=yaw,roll=0))
+ state['expanded']=False
+ state['refresh']=True
+views=[(60,-332,355,-90,-51),(43,-133,34,-55,-29),(721,46,74,-143,-30),(-184,10,35,-17,-15),(25,-325,99,-70,-33),(-202.64,238.55,-4.43,-157,-4),(-154,131.55,-5.45,-44,-4),(-149,101,25,-52,-32)]
+# Street-level tour. Compass heading clockwise from north is UE yaw + 90.
+tour=[views[5],(-202.64,238.55,-4.43,-105,-3),(-162.46,249.01,-5.7,-3,-4),(-74.33,272.5,-8.25,33,-4),(-74.33,272.5,-8.25,-49,-4),views[6],(-54.32,158.73,-7.75,-13,-4),(169.65,118.13,-9.98,-116,-3),(85.47,92.78,-8.95,95,-3),(85.47,92.78,-8.95,170,-4)]
+views.extend(tour)
+def district(x,y):
+ if -240<x<55 and abs(y-291-.259*x)<36:return 'УЛ. ДРУЖБЫ'
+ if -225<x<40 and abs(y-173-.259*x)<36:return 'УЛ. МОЛОДЁЖНАЯ'
+ if -237<x<378 and abs(y-68-.30*x)<33:return 'ЦЕНТРАЛЬНАЯ УЛ.'
+ if math.hypot(x-83,y+76)<72:return 'У ЦЕРКВИ'
+ if math.hypot(x-577,y-158)<78:return 'МОСТ ЧЕРЕЗ УПУ'
+ if math.hypot(x-76,y+195)<75:return 'У ПРУДА'
+ return 'НИКОЛЬСКОЕ'
+places=[(68,-79,20,'2   Церковь'),(577,158,-23,'3   Мост через Упу'),(-65,50,-2,'4   Центральная ул.'),(76,-195,-10,'5   Пруд')]
+state=dict(stop=-1,expanded=False,visible=True,refresh=True,t=0,stage=0,viewport=None,speed=0.,
+ ground_z=None,ground_xy=None,ground_age=1.,mode='ПОЛЁТ',agl=None,qa_motion=None)
+# DefaultPawn already binds its native movement; these keys select the speed
+# profile only (never add a second input). Navigation keys stay separate.
+keys={}
+NAV_KEYS='One Two Three Four Five Six Seven Eight R M H N P Escape'.split()
+MOVE_KEYS='LeftShift RightShift LeftAlt Q E SpaceBar LeftControl RightControl'.split()
+for name in NAV_KEYS+MOVE_KEYS:
+ k=u.Key();k.import_text(name);assert k.export_text()==name;keys[name]=k
+
+# All distances/speeds below use Unreal centimetres. The trace returns real
+# collision surfaces (road, roof, bridge or terrain) rather than the DEM.
+GROUND_MARGIN=55.0
+sphere=pawn.get_component_by_class(u.SphereComponent)
+if sphere:
+ try:GROUND_MARGIN=max(GROUND_MARGIN,float(sphere.get_scaled_sphere_radius())+10.)
+ except Exception:pass
+
+def speed_target(agl,fast=False,slow=False,up=False,down=False):
+ """Adaptive target in cm/s; Alt always wins, even with Shift held."""
+ if slow:
+  return 340.
+ if down:
+  if agl is None:return 1400.  # conservative when the trace misses
+  limit=20500. if fast else 15500.
+  # Braking curve, with the reserved camera clearance removed. The actual
+  # mover deceleration below exceeds this modeled deceleration.
+  distance=max(0.,agl-GROUND_MARGIN)
+  safe=math.sqrt(2.*6000.*distance)
+  return max(260.,min(limit,safe))
+ if up:return 19000. if fast else 12500.
+ ground=0. if agl is None else max(0.,agl)
+ return min(12500. if fast else 7000.,(7500. if fast else 3000.)+ground*.12)
+
+def smooth_speed(current,target,dt,down=False):
+ """Limit speed changes without allowing descent's ceiling to lag."""
+ if current<=0:return target
+ amount=(24000. if target>current else 34000.)*max(0.,min(.1,dt))
+ v=current+max(-amount,min(amount,target-current))
+ # The ceiling is an anti-tunneling guard, not an interpolation target.
+ return min(v,target) if down else v
+
+def surface_z(pos,dt=0.,force=False):
+ state['ground_age']+=max(0.,dt)
+ last=state['ground_xy']
+ # Cache only stationary rays; flying at altitude does not need a new ray
+ # for every tiny position change. Always refresh while descending near ground.
+ if not force and last is not None and state['ground_age']<.10 and math.hypot(pos.x-last[0],pos.y-last[1])<120.:
+  return state['ground_z']
+ state['ground_xy']=(pos.x,pos.y);state['ground_age']=0.
+ trace=SL.line_trace_single(world,V(pos.x,pos.y,max(12000.,pos.z+600.)),V(pos.x,pos.y,-10000.),
+  u.TraceTypeQuery.TRACE_TYPE_QUERY1,True,[pawn],u.DrawDebugTrace.NONE,False)
+ hit=trace if isinstance(trace,u.HitResult) else next((i for i in trace if isinstance(i,u.HitResult)),None) if isinstance(trace,(tuple,list)) else None
+ if hit is None:state['ground_z']=None
+ else:
+  fields=hit.to_dict()
+  state['ground_z']=float(fields['impact_point'].z) if fields['blocking_hit'] else None
+ return state['ground_z']
+
+def speed(fast,slow=False,up=False,down=False,dt=.016):
+ pos=pawn.get_actor_location()
+ floor=surface_z(pos,dt,down and (state['agl'] is None or state['agl']<2500.))
+ agl=None if floor is None else max(0.,pos.z-floor)
+ state['agl']=agl
+ target=speed_target(agl,fast,slow,up,down)
+ v=smooth_speed(state['speed'],target,dt,down)
+ # Changes smaller than 0.12 m/s can accumulate, avoiding needless property writes.
+ if state['speed']<=0. or abs(state['speed']-v)>=12.:
+  move.set_editor_property('max_speed',float(v))
+  move.set_editor_property('acceleration',float(max(2500.,min(27000.,v*3.8))))
+  move.set_editor_property('deceleration',float(max(10000.,min(42000.,v*5.))))
+  state['speed']=v
+ state['mode']='ТОЧНО' if slow else 'СПУСК' if down else 'ПОДЪЁМ' if up else 'ПОЛЁТ'
+ if fast and not slow:state['mode']+=' • ТУРБО'
+ return floor
+
+def protect_position(floor,down=False):
+ pos=pawn.get_actor_location()
+ x=max(-149300.,min(149300.,pos.x));y=max(-149300.,min(149300.,pos.y))
+ z=max(-4400.,min(97000.,pos.z))
+ # A swept DefaultPawn normally stops at its collision sphere. This extra
+ # guard catches low-FPS/high-speed descent through the world or road.
+ # Read-only views/teleports (1–8/R) are not moved unless actively descending.
+ if down and floor is not None:z=max(z,floor+GROUND_MARGIN)
+ if (x,y,z)!=(pos.x,pos.y,pos.z):
+  pawn.set_actor_location(V(x,y,z),False,True)
+  move.stop_movement_immediately()
+  # Cached height must correspond to the newly clamped coordinates.
+  state['ground_xy']=None
+  if floor is not None:state['agl']=max(0.,z-floor)
+
+# Optional route data must exist in this exact candidate. Missing/corrupt does not break flight.
+state['house_index']=-1;state['house_blocked']=False
+house_route=[]
+try:
+ import importlib.util
+ _root=Path(__file__).resolve().parents[2]
+ _nav=Path(__file__).with_name('house_navigation.py')
+ _spec=importlib.util.spec_from_file_location('nikolskoe_house_nav',_nav)
+ _module=importlib.util.module_from_spec(_spec);_spec.loader.exec_module(_module)
+ house_route=_module.load_route(_root/'GeoSource'/Path(__file__).parent.name/'house_index.json')
+except Exception as exc:u.log_warning('HOUSE_ROUTE_UNAVAILABLE '+str(exc))
+def house_action(delta):
+ if not house_route:return False
+ j=_module.next_index(state['house_index'],delta,len(house_route));row=house_route[j]
+ state['house_index']=j;state['house_blocked']=True;state['house_block_reason']='Неизвестная причина'
+ x,y,z,yaw,pitch=row['camera'];pos=xyz(x,y,z)
+ # Query actual collision surface. Never use DEM height, never teleport below roof/road.
+ floor=surface_z(pos,force=True);zz=_module.destination_z(pos.z,floor,GROUND_MARGIN)
+ # Invalidate cache because the trace was made at another position.
+ state['ground_xy']=None;state['ground_z']=None;state['ground_age']=1.
+ if zz is None:
+  state['house_block_reason']='Перепад земли / нет поверхности'
+  u.log_warning('HOUSE_NAV_BLOCKED '+str(j+1)+' ground mismatch');return False
+ dst=V(pos.x,pos.y,zz)
+ # Sweep a slightly enlarged sphere across the stationary target, for lateral walls/trees.
+ radius=max(25.,GROUND_MARGIN-5.)
+ check_trace=SL.sphere_trace_single(world,V(dst.x,dst.y,dst.z+.5),V(dst.x,dst.y,dst.z-.5),radius,
+  u.TraceTypeQuery.TRACE_TYPE_QUERY1,True,[pawn],u.DrawDebugTrace.NONE,False)
+ hit=check_trace if isinstance(check_trace,u.HitResult) else next((i for i in check_trace if isinstance(i,u.HitResult)),None) if isinstance(check_trace,(tuple,list)) else None
+ # UE 5.9 returns None when no collision (older bindings may expose tuple/bool).
+ clear=(check_trace is None or check_trace is False or (hit is not None and not hit.to_dict()['blocking_hit']) or (isinstance(check_trace,(tuple,list)) and hit is None and False in check_trace))
+ if not clear:
+  state['house_block_reason']='Препятствие в пределах камеры'
+  u.log_warning('HOUSE_NAV_BLOCKED '+str(j+1)+' collision');return False
+ move.stop_movement_immediately()
+ previous=pawn.get_actor_location()
+ pawn.set_actor_location(dst,False,True)
+ actual=pawn.get_actor_location()
+ if math.sqrt((actual.x-dst.x)**2+(actual.y-dst.y)**2+(actual.z-dst.z)**2)>5.:
+  pawn.set_actor_location(previous,False,True)
+  state['house_block_reason']='Unreal отклонил позицию'
+  u.log_warning('HOUSE_NAV_BLOCKED '+str(j+1)+' move rejected');return False
+ pc.set_control_rotation(u.Rotator(pitch=pitch,yaw=yaw,roll=0))
+ state['speed']=0.;state['expanded']=False;state['refresh']=True;state['house_blocked']=False;state['house_block_reason']=''
+ u.log('HOUSE_NAV_OK '+str(j+1)+' '+str(pawn.get_actor_location()))
+ return True
+fly_to(0);speed(False)
+fog=G.get_actor_of_class(world,u.ExponentialHeightFog).get_component_by_class(u.ExponentialHeightFogComponent)
+fog.set_fog_height_falloff(.012)
+fog.set_start_distance(69000)
+fog.set_fog_density(.018)
+SL.execute_console_command(world,'r.MotionBlurQuality 0',pc)
+SL.execute_console_command(world,'r.DefaultFeature.AutoExposure.Bias 0',pc)
+SL.execute_console_command(world,'t.MaxFPS 90',pc)
+u.WidgetLibrary.set_input_mode_game_only(pc)
+u.WidgetLibrary.set_focus_to_game_viewport()
+ROOT='/Game/Nikolskoe/Flight13/'
+hud=u.get_default_object(u.WidgetLibrary).call_method('Create',(world,u.load_class(None,'/Game/Nikolskoe/Flight/WBP_Overview.WBP_Overview_C'),pc))
+hud.add_to_viewport(10)
+canvas=next(a for a in u.ObjectIterator(u.CanvasPanel) if a.get_path_name().startswith(hud.get_path_name()+'.'))
+def show(w,on=True):w.set_visibility(u.SlateVisibility.HIT_TEST_INVISIBLE if on else u.SlateVisibility.COLLAPSED)
+def viewport():
+ dim=WL.get_viewport_size(world);scale=WL.get_viewport_scale(world)
+ return dim.x/scale,dim.y/scale
+def rgba(r,g,b,a=1):return u.LinearColor(r,g,b,a)
+ink=rgba(.006,.016,.024,.91);cream=rgba(.97,.98,.90);amber=rgba(1,.68,.18);aqua=rgba(.31,.91,.85)
+def place(item,x,y,w,h):
+ item.slot.set_position(P(x*S,y*S));item.slot.set_size(P(w*S,h*S))
+def new(kind,x,y,w,h):
+ item=kind(outer=hud);canvas.add_child_to_canvas(item);place(item,x,y,w,h)
+ return item
+def rect(x,y,w,h,c):
+ item=new(u.Image,x,y,w,h);item.set_color_and_opacity(c)
+ return item
+def txt(x,y,w,h,string,size,color=cream,center=False):
+ a=new(u.TextBlock,x,y,w,h)
+ a.set_text(string);f=a.get_editor_property('font');f.set_editor_property('size',round(size*S*.76,1))
+ a.set_font(f);a.set_color_and_opacity(u.SlateColor(specified_color=color))
+ if center:a.set_editor_property('justification',u.TextJustify.CENTER)
+ return a
+tex=[u.load_asset(ROOT+n) for n in ('T_Centre','T_Area')]
+arrow=u.load_asset(ROOT+'T_Pointer')
+def build():
+ global S,W,H,markers,status,flight_status,house_status,mini,pointer,chart,area,street
+ canvas.clear_children()
+ width,height=viewport();S=min(width/1280,height/720);W=width/S;H=height/S
+ state['viewport']=(width,height);markers=[]
+ big=state['expanded']
+ if big:
+  rect(0,0,W,H,rgba(.002,.011,.018,.76))
+  x=W/2-478;y=H/2-294
+  rect(x-6,y-6,967,600,ink)
+  chart=(x,y,588)
+  txt(x+620,y+36,340,50,'Никольское',31)
+  txt(x+620,y+84,335,28,'СТРЕЛКА ПОКАЗЫВАЕТ, ГДЕ ВЫ',14,aqua)
+  for j,name in enumerate(['Общий вид','Церковь Николая Чудотворца','Мост через Упу','Центральная улица','Пруд у церкви','Дружбы, начало улицы','Молодёжная, у поворота','Дворы с высоты']):
+   yy=y+119+j*42
+   rect(x+620,yy,31,31,amber);txt(x+620,yy+4,31,27,str(j+1),17,ink,True)
+   txt(x+664,yy+4,292,35,name,16)
+  status=txt(x+620,y+460,320,23,'',16,aqua)
+  flight_status=txt(x+620,y+483,320,28,'',15,cream)
+  house_status=txt(x+620,y+512,326,24,'',13,aqua)
+  txt(x+620,y+537,326,24,'N/P  Дома     R  Ракурсы',14,cream)
+  txt(x+620,y+565,278,24,'M    Закрыть карту',16,amber)
+ else:
+  rect(24,22,335,115,ink);rect(24,22,4,115,amber)
+  street=txt(40,27,305,32,'НИКОЛЬСКОЕ',21)
+  status=txt(40,57,305,24,'',15,aqua)
+  flight_status=txt(40,82,305,24,'',14,cream)
+  house_status=txt(40,107,305,24,'',12,aqua)
+  rect(24,H-236,212,212,ink);chart=(29,H-231,202)
+  rect(24,H-265,212,29,ink);txt(34,H-261,186,25,'M    Карта              Сев. ↑',15,cream)
+  rect(254,H-76,772,52,ink)
+  txt(264,H-71,752,25,'WASD  Полёт     Мышь  Обзор     E / Q  Быстро вверх / вниз',16,cream,True)
+  txt(264,H-47,752,21,'Shift  Турбо       Alt  Точно       H  Скрыть       M  Карта',14,aqua,True)
+  rect(W-237,22,213,119,ink);txt(W-235,81,209,26,'R   Следующий ракурс',14,aqua,True);txt(W-235,28,209,27,'1   Общий вид',17,amber,True)
+  txt(W-235,56,209,26,'6   Дружбы   /   7   Молодёжная',13,cream,True)
+  txt(W-235,108,209,24,'N / P   След. / пред. дом',13,aqua,True)
+  for a,b,c,title in places:
+   width=round(len(title)*8.6+28)
+   markers.append((rect(0,0,width,31,ink),txt(0,0,width,30,'',16,amber,True),rect(0,0,3,13,amber),width))
+ x,y,size=chart
+ mini=new(u.Image,x,y,size,size)
+ area=None
+ pointer=new(u.Image,0,0,22,22);pointer.set_brush_from_texture(arrow,False)
+ state['refresh']=False
+def draw():
+ global area
+ if min(viewport())<=0:return
+ if state['refresh'] or viewport()!=state['viewport']:build()
+ pos=pawn.get_actor_location();x,y,z=pos.x/100,-pos.y/100,pos.z/100
+ if not state['expanded']:
+  label=district(x,y) if z<80 else 'НИКОЛЬСКОЕ'
+  if label!=str(street.get_text()):street.set_text(label)
+ azimuth=(pc.get_control_rotation().yaw+90)%360
+ head=['С','СВ','В','ЮВ','Ю','ЮЗ','З','СЗ'][int((azimuth+22.5)//45)%8]
+ dist=math.hypot(x-83,y+76)
+ val=f'{head}   {round(azimuth)%360:03d}°     До церкви  {round(dist)} м'
+ if val!=str(status.get_text()):status.set_text(val)
+ agl=state['agl']
+ vel=pawn.get_velocity()
+ actual=round(math.sqrt(vel.x**2+vel.y**2+vel.z**2)/100.)
+ agl_text='—' if agl is None else str(round(agl/100.))
+ val=f'{state["mode"]}   {actual} м/с   •   Высота {agl_text} м'
+ if val!=str(flight_status.get_text()):flight_status.set_text(val)
+ j=state['house_index']
+ label=_module.route_label(house_route[j],j,len(house_route),state['house_blocked']) if j>=0 and house_route else ('N/P · Дома '+str(len(house_route)) if house_route else 'Маршрут домов недоступен')
+ if label!=str(house_status.get_text()):house_status.set_text(label)
+ far=abs(x-100)>700 or abs(y)>700
+ if area!=far:mini.set_brush_from_texture(tex[int(far)],False);area=far
+ cx,span=(0,3000) if far else (100,1440)
+ left,top,side=chart
+ r=17 if state['expanded'] else 12
+ place(pointer,left+(.5+(x-cx)/span)*side-r,top+(.5-y/span)*side-r,2*r,2*r)
+ pointer.set_render_transform_angle(azimuth)
+ occupied=[]
+ for (back,label,stem,width),(a,b,c,title) in zip(markers,places):
+  loc=WL.project_world_location_to_widget_position(pc,xyz(a,b,c),False)
+  ok=False
+  if loc and (z>14 or math.hypot(a-x,b-y)<110):
+   px,py=loc.x/S,loc.y/S
+   ok=width/2+8<px<W-width/2-8 and 65<py<H-76 and not (px<248+width/2 and py>H-275) and not (px<362+width/2 and py<150) and not (px>W-205-width/2 and py<150)
+   ok=ok and not any(abs(ox-px)<(width+ow)/2+4 and abs(oy-py)<48 for ox,oy,ow in occupied)
+  for e in [back,label,stem]:show(e,ok)
+  if ok:
+   occupied.append((px,py,width))
+   if str(label.get_text())!=title:label.set_text(title)
+   place(back,px-width/2,py-45,width,31);place(label,px-width/2,py-40,width,30);place(stem,px-1.5,py-14,3,14)
+def action(name):
+ if name=='Escape':SL.execute_console_command(world,'quit',pc);return
+ if name=='H':state['visible']=not state['visible']
+ else:
+  state['visible']=True
+  if name=='M':state['expanded']=not state['expanded'];state['refresh']=True
+  elif name in ('N','P'):
+   house_action(1 if name=='N' else -1)
+  elif name=='R':
+   state['stop']=(state['stop']+1)%len(tour)
+   fly_to(8+state['stop'])
+  else:
+   state['stop']={'Six':0,'Seven':5}.get(name,-1)
+   fly_to(['One','Two','Three','Four','Five','Six','Seven','Eight'].index(name))
+ show(hud,state['visible'])
+def finish():
+ u.unregister_slate_post_tick_callback(handle)
+ u.EditorPythonScripting.set_keep_python_script_alive(False)
+def tick(dt):
+ try:
+  if not SL.is_valid(pc):finish();return
+  for name in NAV_KEYS:
+   if pc.was_input_key_just_pressed(keys[name]):action(name)
+  fast=pc.is_input_key_down(keys['LeftShift']) or pc.is_input_key_down(keys['RightShift'])
+  slow=pc.is_input_key_down(keys['LeftAlt'])
+  up=pc.is_input_key_down(keys['E']) or pc.is_input_key_down(keys['SpaceBar'])
+  down=pc.is_input_key_down(keys['Q']) or pc.is_input_key_down(keys['LeftControl']) or pc.is_input_key_down(keys['RightControl'])
+  vel=pawn.get_velocity()
+  if QA:
+   up=up or state.get('qa_motion')=='up'
+   down=down or state.get('qa_motion')=='down'
+  # Native movement may also descend when flying forward with the camera
+  # tilted down. Apply the same braking/height protection in that case.
+  descending=down or (vel.z < -50. and not up)
+  floor=speed(fast,slow,up and not down,descending,dt)
+  protect_position(floor,descending)
+  if state['visible']:draw()
+  if QA:
+   if state['t']>=7. and dt>0. and dt<3.:state.setdefault('qa_frame_ms',[]).append(dt*1000.)
+   qa_step(min(dt,.06))
+  elif GALLERY:gallery_step(min(dt,.06))
+ except Exception:
+  u.log_error(traceback.format_exc());finish()
+if QA:exec((Path(__file__).parent/'test_flight.py').read_text(encoding='utf-8-sig'))
+if GALLERY:exec((Path(__file__).resolve().parent/'house_gallery_runtime.py').read_text(encoding='utf-8-sig'))
+u.log('FLIGHT13_READY '+pawn.get_class().get_name())
+u.EditorPythonScripting.set_keep_python_script_alive(True)
+handle=u.register_slate_post_tick_callback(tick)
+
+
+
+
+
+
+

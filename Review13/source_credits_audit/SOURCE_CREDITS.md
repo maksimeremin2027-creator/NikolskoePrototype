@@ -1,0 +1,50 @@
+# Никольское — лицензии и происхождение игровых ресурсов
+
+Сверка 31.12.2026. **Flight19 установлен и проверен:** основной ярлык запускает Flight19, SHA 560bda2bb5831abbfc7ff58d095ec5e931ad1d5126896ff826b559a0fba01e1c; финальная галерея 49/49. Flight18 сохранён в истории. Само наличие дополнительных файлов не считается установкой: новые опциональные пакеты растительности и Drive пока не активированы. Никаких загрузок новых материалов и изменений игры в этом аудите.
+
+## Подтверждённые сторонние материалы
+
+Официальные страницы: [Poly Haven CC0](https://polyhaven.com/license), [ambientCG CC0](https://docs.ambientcg.com/license/), [Tevy CC0](https://tevy.dev/models); TerrainTale указывает CC0 непосредственно на страницах моделей [берёзы](https://terraintale.com/library/realistic-surfaces/birch-tree), [дуба](https://terraintale.com/library/realistic-surfaces/oak-tree), [куста A](https://terraintale.com/library/realistic-surfaces/bush-leafy-a) и [куста B](https://terraintale.com/library/realistic-surfaces/bush-leafy-b). Сохранить сведения об авторах и [ez-tree MIT, Daniel Greenheck](https://github.com/dgreenheck/ez-tree/blob/main/LICENSE) как происхождение моделей; это не утверждение, что исходный код ez-tree входит в игру.
+
+| Назначение | Источник и точные производные файлы/пакет | Состояние |
+|---|---|---|
+| Почва, асфальт, кирпич, штукатурка, кровли, щебень | Poly Haven sparse_grass, road_damaged, worn_brick_wall, plaster_brick_01, corrugated_iron, gravel_road. Review11/real_assets/surfaces/{Lawn,Asphalt,Brick,Lime,Ribs,Gravel}/{BaseColor,NormalDX,Roughness,TintDetail}.png; исходные URL/хэши в sources.json | F18, F19 установлен |
+| Трава, сорняки, невысокие кусты | Poly Haven grass_medium_02, weed_plant_02, shrub_04. Review11/real_assets/plants/.../{GrassA,GrassB,WeedA,WeedB,ShrubA,ShrubB}.fbx + AlbedoAlpha.png, NormalDX.png, Roughness.png. Review13/grass_weed_lods — отдельные Grass/Weed A/B LOD1/2 FBX, без новых источников | F18 оригиналы; F19 установлен LOD, optional verge second — только повторное использование |
+| Дуб, берёза и дальние деревья | TerrainTale birch_tree.glb, oak_tree.glb; ambientCG/ez-tree provenance. Review11/real_trees_assets/{birch_tree,oak_tree}_LOD0/1/2.fbx + PNG атласы. Review13/far_foliage — производные из собственных рендеров этих моделей | F18 и F19 установлен; temple_trees/far_foliage_mid — optional reuse |
+| Полноценные кусты | TerrainTale bush-leafy-a/b; [Tevy hazel](https://tevy.dev/models/hazel-shrub) pinned v1 lod0/1/2. Review13/large_shrubs/{bush_leafy_a,bush_leafy_b,hazel}_LOD0/1/2.fbx + tex PNG. C — только предпросмотр, не включён | F18/F19; near_shrubs_broad/far_shrubs optional; crossed cards не равно реальному кусту вблизи |
+| Яблоня | [Tevy apple tree](https://tevy.dev/models/apple-tree), pinned v1. Review13/orchard/OrchardApple_LOD0/1/2.fbx + tex/Bark*, Leaves*, Fruit* | F18 (28 исходных замен и 14 дополнительных садовых в соответствующем импорт-отчёте) / F19 установлен; 4 новых optional roots не утверждаются установлены |
+| Садовые предметы | [Tevy wheelbarrow](https://tevy.dev/models/wheelbarrow), [tilled vegetable bed](https://tevy.dev/models/tilled-vegetable-bed), pinned v1. Review13/orchard/Wheelbarrow_LOD0/1/2.fbx, TilledBed_LOD0/1/2.fbx, соответствующие карты tex | Подготовлено и лицензировано; фактическое размещение не доказано, не заявлять установленными |
+| Цветы | [Poly Haven Periwinkle](https://polyhaven.com/a/periwinkle_plant) Amal Kumar и [Dandelion](https://polyhaven.com/a/dandelion_01) Rico Cilliers/Rob Tuytel. Review13/real_flowers/{Periwinkle_LOD0/1/2,Dandelion_LOD0/1}.fbx + AlbedoAlpha.png | F18 167; F19 установлен 159 исходных цветов + 8 роз |
+| Ель | [Tevy Norway spruce](https://tevy.dev/models/norway-spruce) pinned v1 lod1/2. Review13/house015_trees/SparseSpruce_LOD0/1.fbx + Bark_Color.png, Bark_NormalDX.png, Leaves_Color.png, Leaves_NormalDX.png | F18/F19 установлен 2 |
+| Розы | [Tevy Red Rose Bush](https://tevy.dev/models/red-rose-bush) pinned v1. Review13/tall_roses/RoseBush_LOD0/1/2.fbx, Rose_Red.png, Rose_Pink.png, Rose_NormalDX.png. Розовый атлас — локальная вариация красного | F19 установлен import PASS 8 кустов; F18 не содержит. rose_density — 6 дополнительных exact roots proposed, не F18/F19 |
+| Заборы | [ambientCG CorrugatedSteel002](https://ambientcg.com/view?id=CorrugatedSteel002), Review11/real_trees_assets/fence_red/CorrugatedSteel002_1K-JPG_{AmbientOcclusion,Color,Metalness,NormalDX,Roughness}.jpg; [Poly Haven old_planks_02](https://polyhaven.com/a/old_planks_02), Rob Tuytel, fence_wood/{Diffuse,nor_dx,Rough}.jpg | F18/F19. Outbuilding proposal использует те же карты; четыре новых карты не нужны |
+| Бетон моста и дерево опор | [Poly Haven concrete_wall_001](https://polyhaven.com/a/concrete_wall_001), Dimitrios Savva/Rico Cilliers, Review11/upa_bridge_visual/concrete_wall_001_{diff,nor_dx,rough}_1k.png; [rough_wood](https://polyhaven.com/a/rough_wood), Rob Tuytel, Review13/pole_road_refine/rough_wood_{diff,nor_dx,rough}_1k.png | F18, F19 установлен; 6/6 точных raw SHA |
+| Небо | [Kloppenheim 03 Pure Sky](https://polyhaven.com/a/kloppenheim_03_puresky), Greg Zaal/Jarod Guest, CC0. Review11/real_sky/Kloppenheim03_PureSky_2k.hdr, Kloppenheim03_PureSky_Display.png, 2/2 SHA | F18/F19; фото не Никольского |
+| Вода | [GodotLearning Stylized Water](https://godotlearning.com/shaders/stylized-water) CC0, локальный GodotLearning_CC0_LICENSE.txt; [StockSnap Water Ripple](https://stocksnap.io/photo/water-ripple-8D8D4U1IGU), Bob Richards CC0. Review11/real_water/T_WaterRippleA_DX.png, T_WaterRippleB_DX.png, T_WaterSurfaceRoughness.png; 3/3 производных SHA | F18/F19; roughness — художественная производная, не обмер реки |
+
+Точная пофайловая таблица — credits_index.csv/json (105 строк источников, 28 уникальных страниц, повторы файлов между пакетами намеренно сохранены). 282/282 заявленных файлов девяти подготовленных наборов совпали с локальными контрольными суммами; ещё 6 оригинальных мостовых/деревянных карт, 5 карт неба/воды совпали. 92 исходных файла из манифестов не находятся по пути исходного загрузочного имени (на месте есть проверенный производный набор, это не проверка сырого файла); 2 GLB TerrainTale — документированная PNG-конвертация, контрольная сумма конвертированных файлов отдельно проходит, исходный raw SHA не подтверждён заново. Это разрыв в хранении оригиналов, не отсутствие опубликованной лицензии. 29 локальных импорт-отчётов сохранены в JSON; не утверждаем производительность/визуальную точность по импорту.
+
+## Открытые геоданные — не CC0
+
+- [OpenStreetMap copyright](https://www.openstreetmap.org/copyright), ODbL 1.0, **© OpenStreetMap contributors**. Файл GeoSource/source/nikolskoe.geojson. Сохранять указание источника; перед распространением производной базы отдельно проверить ODbL.
+- [Microsoft Global ML Building Footprints](https://github.com/microsoft/GlobalMLBuildingFootprints), CDLA Permissive 2.0, слой 2026-02-03, URL исходных данных в GeoSource/source/map_metadata_v2.json, ms_buildings.geojson. Сохранить исходное уведомление о лицензии и происхождении.
+- [Copernicus GLO-30](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM), бесплатная лицензия с обязательными указаниями происхождения/оговорками. GeoSource/source/heightmap_505.png, разрешение исходника ~30м. Сохранён точный notice и disclaimer в GeoSource/source/README_v2.txt; для публичного распространения использовать их. Не путать свободное использование продукта с изменившимися правилами доступа к сервису.
+
+## Не разрешено считать игровым ресурсом
+
+Google Maps / StreetView (сентябрь 2013) и спутник — только визуальные ориентиры. Публичные фото храма, почты, ДК и другие местные фото 2024 года не имеют установленной CC0 лицензии; не встраивать пиксели/видео. Esri/Яндекс применялись только для попытки визуальной проверки. Не переносить изображения источников в игру, не распространять как часть пакета. Для отложенных предложений нового источника обязательна предварительная явная лицензия и mанифест SHA. Страницы wood_planks_grey, distressed_painted_planks, raw_plank_wall и другие кандидаты были отвергнуты как визуально неподходящие, не записывать как используемые.
+
+Перед публичным релизом: добавить видимую атрибуцию карты/README игры и проверить комплект обязательных уведомлений геоданных; не заявлять, что все сторонние материалы CC0 или что фотографии конкретного села были лицензированы. Никакого внешнего распространения в этой проверке.
+
+
+## ESA WorldCover 2021 v200 — кандидат, не установлен
+
+© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium
+
+Zanaga, D., Van De Kerchove, R., Daems, D., De Keersmaecker, W., Brockmann, C., Kirches, G., Wevers, J., Cartus, O., Santoro, M., Fritz, S., Lesiv, M., Herold, M., Tsendbazar, N.E., Xu, P., Ramoino, F., Arino, O. (2022). ESA WorldCover 10 m 2021 v200. Zenodo. DOI: 10.5281/zenodo.7254221.
+
+[Официальные данные](https://esa-worldcover.org/en/data-access) · [DOI](https://doi.org/10.5281/zenodo.7254221) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Только кандидат дальних тонов; не включён в 105 записей. 10 м, 11 категорий, 76,7% глобальная точность, не локальная. 2021 не подтверждает 2013 / сегодняшний вид. Нельзя установить отдельные огороды, породы деревьев, заборы, материалы крыш, точные берега. Допустима переработка с атрибуцией, ссылкой на лицензию и указанием изменений; никаких дополнительных ограничений на лицензированный материал, без намёка на одобрение. Детали предлагаемой производной, COG ссылки и ещё не проверенные SHA — worldcover_pending.json.
+
+
+## Flight20 live update
+Flight20 установлена только для полёта после шести отдельных сегментов (41+49); 4+4 нативных дерева из существующих пакетов и 4 поверхности с прежними материалами. Пятое дерево у храма осталось отложено; ESA WorldCover и прочие необязательные пакеты не установлены. Drive19 отдельно, новых источников нет. 105 строк исходного учета сохранены.

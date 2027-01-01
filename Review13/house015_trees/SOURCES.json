@@ -1,0 +1,21 @@
+{
+  "author": "tevy",
+  "asset": "Norway spruce",
+  "license": "CC0 1.0",
+  "source": "https://tevy.dev/models/norway-spruce",
+  "files": [
+    {
+      "url": "https://tevy.dev/models/norway-spruce/v1/lod1.glb",
+      "sha256": "1a99b9b1d8c5307337c204e4db26cecaf6493e4c2e11f51f6254d822dd1e6d07",
+      "size": 1837856,
+      "file": "spruce_lod1.glb"
+    },
+    {
+      "url": "https://tevy.dev/models/norway-spruce/v1/lod2.glb",
+      "sha256": "2dbb026f880470e94924e9eb99acba144a7486ecc27908487235a1558b91285f",
+      "size": 507592,
+      "file": "spruce_lod2.glb"
+    }
+  ],
+  "modification": "Source LOD1+2, upper needle islands thinned based on 2013 visible silhouette while source bark/UV retained; dimensions outside original preserved"
+}

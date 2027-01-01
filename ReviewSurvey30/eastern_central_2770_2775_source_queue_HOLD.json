@@ -1,0 +1,194 @@
+{
+  "status": "SOURCE_ONLY_EASTERN_CENTRAL_HOLD_NO_NATIVE_LAUNCH",
+  "source_date": "2013-09",
+  "candidate_static_source_version": "Survey30 unchanged StreetSurface10 from S29",
+  "source_mesh_sha256": "402a3bb91f954b9a81e56744399dfd2e946748b3815c2aad47b37a2f2110fbd8",
+  "rows": [
+    {
+      "label": "Eastern_2770",
+      "pano": "VeqIdNBZB7wHsfnS3VaKuQ",
+      "gps": [
+        54.0505516,
+        37.1751882
+      ],
+      "xy_m": [
+        235.020885149331,
+        139.31049124607762
+      ],
+      "source_heading": 345,
+      "source_pitch": 0,
+      "source_url_fov_nominal": 90,
+      "ue_yaw_pitch": [
+        -105,
+        0
+      ],
+      "expected_floor_m": -17.3118051709,
+      "expected_eye_m": -14.711805170900002,
+      "eye_clearance_m": 2.6,
+      "source_top": "StreetSurface10/Tarmac",
+      "face_id_S29": 2962,
+      "source_north_edge_distance_m": 3.748,
+      "edge_down_angle_deg": 34.8,
+      "nonhistorical_aux_pitch_deg": -20
+    },
+    {
+      "label": "Eastern_2771",
+      "pano": "PMmiE5lP0NRsIF2z7bWyng",
+      "gps": [
+        54.0505828,
+        37.1753503
+      ],
+      "xy_m": [
+        245.63815438786554,
+        142.78323599472967
+      ],
+      "source_heading": 345,
+      "source_pitch": 0,
+      "source_url_fov_nominal": 90,
+      "ue_yaw_pitch": [
+        -105,
+        0
+      ],
+      "expected_floor_m": -17.4324283536,
+      "expected_eye_m": -14.8324283536,
+      "eye_clearance_m": 2.6,
+      "source_top": "StreetSurface10/Tarmac",
+      "face_id_S29": 2919,
+      "source_north_edge_distance_m": 3.393,
+      "edge_down_angle_deg": 37.5,
+      "nonhistorical_aux_pitch_deg": -20
+    },
+    {
+      "label": "Eastern_2772",
+      "pano": "3pSlcdD8YtHLz2Uw2uRHsA",
+      "gps": [
+        54.0507012,
+        37.1760437
+      ],
+      "xy_m": [
+        291.05465340213163,
+        155.96185708987278
+      ],
+      "source_heading": 345,
+      "source_pitch": 0,
+      "source_url_fov_nominal": 90,
+      "ue_yaw_pitch": [
+        -105,
+        0
+      ],
+      "expected_floor_m": -18.7585822093,
+      "expected_eye_m": -16.158582209299997,
+      "eye_clearance_m": 2.6,
+      "source_top": "StreetSurface10/Tarmac",
+      "face_id_S29": 2745,
+      "source_north_edge_distance_m": 3.06,
+      "edge_down_angle_deg": 40.4,
+      "nonhistorical_aux_pitch_deg": -20
+    },
+    {
+      "label": "Eastern_2773",
+      "pano": "yVA2v9RbrlxiHU9RiJR3nw",
+      "gps": [
+        54.0507398,
+        37.1763809
+      ],
+      "xy_m": [
+        313.1406693633303,
+        160.25826565701553
+      ],
+      "source_heading": 345,
+      "source_pitch": 0,
+      "source_url_fov_nominal": 90,
+      "ue_yaw_pitch": [
+        -105,
+        0
+      ],
+      "expected_floor_m": -19.581669246,
+      "expected_eye_m": -16.981669246,
+      "eye_clearance_m": 2.6,
+      "source_top": "StreetSurface10/Tarmac",
+      "face_id_S29": 2666,
+      "source_north_edge_distance_m": 3.704,
+      "edge_down_angle_deg": 35.1,
+      "nonhistorical_aux_pitch_deg": -20
+    },
+    {
+      "label": "Eastern_2774",
+      "pano": "q4b6ZVy7GXnDQKINRbAiBQ",
+      "gps": [
+        54.0507745,
+        37.1767362
+      ],
+      "xy_m": [
+        336.41220397482016,
+        164.12058113075375
+      ],
+      "source_heading": 345,
+      "source_pitch": 0,
+      "source_url_fov_nominal": 90,
+      "ue_yaw_pitch": [
+        -105,
+        0
+      ],
+      "expected_floor_m": -20.6005871692,
+      "expected_eye_m": -18.0005871692,
+      "eye_clearance_m": 2.6,
+      "source_top": "StreetSurface10/Tarmac",
+      "face_id_S29": 2579,
+      "source_north_edge_distance_m": 4.812,
+      "edge_down_angle_deg": 28.4,
+      "nonhistorical_aux_pitch_deg": null
+    },
+    {
+      "label": "Eastern_2775",
+      "pano": "wxncxKvpE_i013frVtQaIA",
+      "gps": [
+        54.0508083,
+        37.1770971
+      ],
+      "xy_m": [
+        360.0505288870057,
+        167.88272127382874
+      ],
+      "source_heading": 345,
+      "source_pitch": 0,
+      "source_url_fov_nominal": 90,
+      "ue_yaw_pitch": [
+        -105,
+        0
+      ],
+      "expected_floor_m": -22.0408659834,
+      "expected_eye_m": -19.4408659834,
+      "eye_clearance_m": 2.6,
+      "source_top": "StreetSurface10/Tarmac",
+      "face_id_S29": 2490,
+      "source_north_edge_distance_m": 5.148,
+      "edge_down_angle_deg": 26.8,
+      "nonhistorical_aux_pitch_deg": null
+    }
+  ],
+  "source_limit": "Direct pano GPS/heading verified; exact individual facade identification uncertain for some occluded dwellings. URL nominal90 not measured actual optical HFOV. Shared Asphalt lower4.5-6.5cm, Relief lower20.8-22.5cm; no Track/VillageDirt top, terrain_visual independent source ray. Native BlockAll query and full stationary sphere before any pose. No source pixels ingested, no geometry change.",
+  "scope_plan": "Two future three-view bounded groups (2770/2771/2772 and 2773/2774/2775) or one explicitly approved six-view warm session; optional game-only pitch\u221220 for near road edges not a historical pose. Not part of current Survey30 Matched5 or controls.",
+  "auxiliary_existing_approach": {
+    "pano": "LnyZ2s8f8NFgzeu8wM3tpQ",
+    "gps": [
+      54.0506783,
+      37.1758857
+    ],
+    "xy_m": [
+      280.705927,
+      153.412951
+    ],
+    "expected_floor_m": -18.342168,
+    "headings": [
+      285,
+      345
+    ],
+    "ue_yaw": [
+      -165,
+      -105
+    ],
+    "source_pitch": 0,
+    "note": "Longitudinal and silver frontage orientation same station, not independent triangulation."
+  }
+}

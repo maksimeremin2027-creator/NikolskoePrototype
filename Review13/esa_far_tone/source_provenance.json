@@ -1,0 +1,259 @@
+{
+  "product": "ESA WorldCover 10 m 2021 v200",
+  "doi": "https://doi.org/10.5281/zenodo.7254221",
+  "license": "CC BY 4.0",
+  "accessed_utc": "2026-12-31T02:30:50.641652+00:00",
+  "source_bytes": 551587,
+  "requests": 18,
+  "source_tiles": [
+    {
+      "tile": "N54E036",
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N54E036_Map.tif",
+      "header_range": {
+        "offset": 0,
+        "length": 25000,
+        "sha256": "ef7699119a4b6879e48d523dc3003e86eb2680c7eb1ac06840d5f55b37390d73",
+        "content_range": "bytes 0-24999/85551822",
+        "etag": "\"6a6a7ad5c2f2c8e1b285add408853ad2-11\""
+      },
+      "ranges": [
+        {
+          "offset": 82742409,
+          "length": 56909,
+          "sha256": "9bd128592ae373a7768e9eceb5b65060caef51232a76de272622678bc80facd5",
+          "content_range": "bytes 82742409-82799317/85551822",
+          "etag": "\"6a6a7ad5c2f2c8e1b285add408853ad2-11\"",
+          "tile_row": 33,
+          "tile_col": 12
+        },
+        {
+          "offset": 82799326,
+          "length": 44728,
+          "sha256": "a84693f7accd89b2efca8eb2477784219ce7603f15bd85510747bb3f03c21b19",
+          "content_range": "bytes 82799326-82844053/85551822",
+          "etag": "\"6a6a7ad5c2f2c8e1b285add408853ad2-11\"",
+          "tile_row": 33,
+          "tile_col": 13
+        },
+        {
+          "offset": 82844062,
+          "length": 31146,
+          "sha256": "2b47ac55a2e50888627e11d431feca82c0d20017f9504faf1e8779202be34bd6",
+          "content_range": "bytes 82844062-82875207/85551822",
+          "etag": "\"6a6a7ad5c2f2c8e1b285add408853ad2-11\"",
+          "tile_row": 33,
+          "tile_col": 14
+        },
+        {
+          "offset": 82875216,
+          "length": 39404,
+          "sha256": "0a90fbbef7b8eb442c38a085d5ab1636b1b40945a390f162999a1c88e239f16d",
+          "content_range": "bytes 82875216-82914619/85551822",
+          "etag": "\"6a6a7ad5c2f2c8e1b285add408853ad2-11\"",
+          "tile_row": 33,
+          "tile_col": 15
+        },
+        {
+          "offset": 84202296,
+          "length": 49062,
+          "sha256": "d83bd62fe764a5e2a57002ab67a6ad870c6848e3beb312634ff6127534d724e5",
+          "content_range": "bytes 84202296-84251357/85551822",
+          "etag": "\"6a6a7ad5c2f2c8e1b285add408853ad2-11\"",
+          "tile_row": 34,
+          "tile_col": 12
+        },
+        {
+          "offset": 84251366,
+          "length": 45741,
+          "sha256": "1c4dbbbe8c8c08f4ecd743b5e0267b1fc15480f19a73bb3f7f477b7646261a26",
+          "content_range": "bytes 84251366-84297106/85551822",
+          "etag": "\"6a6a7ad5c2f2c8e1b285add408853ad2-11\"",
+          "tile_row": 34,
+          "tile_col": 13
+        },
+        {
+          "offset": 84297115,
+          "length": 24065,
+          "sha256": "6f69abf6d2cb266cc08d5c65ecddc4ae8f7116682c4882a6d7034c1f86c7ab43",
+          "content_range": "bytes 84297115-84321179/85551822",
+          "etag": "\"6a6a7ad5c2f2c8e1b285add408853ad2-11\"",
+          "tile_row": 34,
+          "tile_col": 14
+        },
+        {
+          "offset": 84321188,
+          "length": 25867,
+          "sha256": "98568d6e77dbb565914fc6e7481f58f8f4292b17040d2216da33a53492eb0675",
+          "content_range": "bytes 84321188-84347054/85551822",
+          "etag": "\"6a6a7ad5c2f2c8e1b285add408853ad2-11\"",
+          "tile_row": 34,
+          "tile_col": 15
+        },
+        {
+          "offset": 85333132,
+          "length": 6103,
+          "sha256": "809f97e04c1692833c0b519acf652e830e503cb7cdc62475c7f5837cd630d722",
+          "content_range": "bytes 85333132-85339234/85551822",
+          "etag": "\"6a6a7ad5c2f2c8e1b285add408853ad2-11\"",
+          "tile_row": 35,
+          "tile_col": 12
+        },
+        {
+          "offset": 85339243,
+          "length": 7482,
+          "sha256": "d511182bb4dbd0577525799c1ca6047cb79b114536b70f4ffc7a59fd876fbaea",
+          "content_range": "bytes 85339243-85346724/85551822",
+          "etag": "\"6a6a7ad5c2f2c8e1b285add408853ad2-11\"",
+          "tile_row": 35,
+          "tile_col": 13
+        },
+        {
+          "offset": 85346733,
+          "length": 7938,
+          "sha256": "1e985fdef38513830ea9e5840fa15a74c3afd43f0f1f2174a5992b2a7af971f5",
+          "content_range": "bytes 85346733-85354670/85551822",
+          "etag": "\"6a6a7ad5c2f2c8e1b285add408853ad2-11\"",
+          "tile_row": 35,
+          "tile_col": 14
+        },
+        {
+          "offset": 85354679,
+          "length": 10116,
+          "sha256": "98baa43730863d719c71edb9e0b8eff75eb935ac5df978466cc7f50fb8bb8298",
+          "content_range": "bytes 85354679-85364794/85551822",
+          "etag": "\"6a6a7ad5c2f2c8e1b285add408853ad2-11\"",
+          "tile_row": 35,
+          "tile_col": 15
+        }
+      ],
+      "geo_scale_deg": [
+        0.00008333333333333333,
+        0.00008333333333333333,
+        0
+      ],
+      "geo_tiepoint": [
+        0,
+        0,
+        0,
+        36,
+        57,
+        0
+      ],
+      "source_window_rows": [
+        34384,
+        36000
+      ],
+      "source_window_cols": [
+        12318,
+        15800
+      ]
+    },
+    {
+      "tile": "N51E036",
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N51E036_Map.tif",
+      "header_range": {
+        "offset": 0,
+        "length": 25000,
+        "sha256": "14aa405734fbe3283e183eab2e4eb121c96e5240dafd33d8f09afa31eac6dc2d",
+        "content_range": "bytes 0-24999/70739549",
+        "etag": "\"17d83477157376dc1c3cd98cf600c0b3-9\""
+      },
+      "ranges": [
+        {
+          "offset": 27402772,
+          "length": 28538,
+          "sha256": "9b1ddc6c99461decdff814191dd7c73a48b69f75a622f3332c065f7f92ff25a1",
+          "content_range": "bytes 27402772-27431309/70739549",
+          "etag": "\"17d83477157376dc1c3cd98cf600c0b3-9\"",
+          "tile_row": 0,
+          "tile_col": 12
+        },
+        {
+          "offset": 27431318,
+          "length": 44677,
+          "sha256": "5a1c79bef3202623ecfd844948c6e735709f59d5bda022fee20f4379863af282",
+          "content_range": "bytes 27431318-27475994/70739549",
+          "etag": "\"17d83477157376dc1c3cd98cf600c0b3-9\"",
+          "tile_row": 0,
+          "tile_col": 13
+        },
+        {
+          "offset": 27476003,
+          "length": 33058,
+          "sha256": "b07236f49697de662675fbb4ec7da4e8af888e75a585de25c9cebbeec997ade3",
+          "content_range": "bytes 27476003-27509060/70739549",
+          "etag": "\"17d83477157376dc1c3cd98cf600c0b3-9\"",
+          "tile_row": 0,
+          "tile_col": 14
+        },
+        {
+          "offset": 27509069,
+          "length": 46753,
+          "sha256": "9ef8fe47138aaa0890d0e19ebd2939f47082e26e34669b4e9f8d6656f4223883",
+          "content_range": "bytes 27509069-27555821/70739549",
+          "etag": "\"17d83477157376dc1c3cd98cf600c0b3-9\"",
+          "tile_row": 0,
+          "tile_col": 15
+        }
+      ],
+      "geo_scale_deg": [
+        0.00008333333333333333,
+        0.00008333333333333333,
+        0
+      ],
+      "geo_tiepoint": [
+        0,
+        0,
+        0,
+        36,
+        54,
+        0
+      ],
+      "source_window_rows": [
+        0,
+        433
+      ],
+      "source_window_cols": [
+        12318,
+        15800
+      ]
+    }
+  ],
+  "origin_lat_lon": [
+    54.0493,
+    37.1716
+  ],
+  "window_half_extent_m": 9500,
+  "cell_m": 200,
+  "shape": [
+    95,
+    95,
+    4
+  ],
+  "count_channels": [
+    "tree class10",
+    "cropland class40",
+    "grassland class30",
+    "all valid source centres"
+  ],
+  "orientation": "row0 north; col0 west; exact 200m cell extents local tangent plane; count native categorical pixel centres, no resampling/color imagery",
+  "native_pixel_m": [
+    5.4581889979443075,
+    9.27549345147367
+  ],
+  "global_histogram": {
+    "10": 3720765,
+    "30": 1799453,
+    "40": 1516080,
+    "50": 37534,
+    "60": 2731,
+    "80": 50947,
+    "90": 5059
+  },
+  "min_max_centres_per_cell": [
+    756,
+    814
+  ],
+  "derived_npz_sha256": "23f5c7c8ccd7b33e5b82c10e3c78450c25567ebe20ab3d495b922c4c482ff067",
+  "modified_derivative": "cropped, reprojected to local tangent coordinates, categorical classes aggregated to 200m count cells; only counts, no actual optical colour or exact yard detail"
+}

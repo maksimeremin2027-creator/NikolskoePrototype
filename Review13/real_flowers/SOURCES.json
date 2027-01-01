@@ -1,0 +1,90 @@
+[
+  {
+    "slug": "periwinkle_plant",
+    "author": "Amal Kumar",
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/periwinkle_plant",
+    "license_url": "https://polyhaven.com/license",
+    "files": [
+      {
+        "file": "periwinkle_plant/periwinkle_plant_1k.fbx",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/periwinkle_plant/periwinkle_plant_1k.fbx",
+        "md5": "3ea6423424413a270f57bd0fc3321a29",
+        "sha256": "bf5d935504e32b6a498368b159b357fef13ff3e6b9b00961638a523fc76cf865",
+        "size": 1170860
+      },
+      {
+        "file": "periwinkle_plant/textures/periwinkle_plant_diff_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/periwinkle_plant/periwinkle_plant_diff_1k.jpg",
+        "md5": "32b2cba340cf12c976f0fb4c26cc5721",
+        "sha256": "32d61084e6c07fa3ca8e03b35b347a12717f971efc90e8fe1185931ee2298c56",
+        "size": 349879
+      },
+      {
+        "file": "periwinkle_plant/textures/periwinkle_plant_nor_gl_1k.exr",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/periwinkle_plant/periwinkle_plant_nor_gl_1k.exr",
+        "md5": "cd0b5ca28048313378a396adcf379198",
+        "sha256": "3f6bb8092a62ee228c9e10f17f51a1aed216995a66b0d14230ee0ee77706dc1e",
+        "size": 948959
+      },
+      {
+        "file": "periwinkle_plant/textures/periwinkle_plant_opacity_1k.png",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/periwinkle_plant/periwinkle_plant_opacity_1k.png",
+        "md5": "4386b4cf7a9cc7d79ad1db812b1d8e50",
+        "sha256": "e1dc2746b641606ae2772667c719e2b593b548759a51d86ce093322c22e903de",
+        "size": 86094
+      },
+      {
+        "file": "periwinkle_plant/textures/periwinkle_plant_rough_1k.exr",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/periwinkle_plant/periwinkle_plant_rough_1k.exr",
+        "md5": "ae2d0e3aafe77bbf19bc5d52e10f90c3",
+        "sha256": "6bcdbe28a574317c8414b8e0609a49c93778be9da8b7fba011cc8ef14d9c01fc",
+        "size": 188102
+      }
+    ]
+  },
+  {
+    "slug": "dandelion_01",
+    "author": "Rico Cilliers (modeling), Rob Tuytel (photography)",
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/dandelion_01",
+    "license_url": "https://polyhaven.com/license",
+    "files": [
+      {
+        "file": "dandelion_01/dandelion_01_1k.fbx",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/dandelion_01/dandelion_01_1k.fbx",
+        "md5": "dc1bcf858ae283fdbdade0eed6521c49",
+        "sha256": "e39c1bcaa29b6711607455b20bf3ac685314ee0936c4292fee3bbaf931d6c7c9",
+        "size": 2036796
+      },
+      {
+        "file": "dandelion_01/textures/dandelion_01_alpha_1k.png",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/dandelion_01/dandelion_01_alpha_1k.png",
+        "md5": "0602f861e5f2639060a6093a9c2cf446",
+        "sha256": "8fa462009b79d58741ba058418cd0ac7e9ec61b049b601f1351179204256c8eb",
+        "size": 130962
+      },
+      {
+        "file": "dandelion_01/textures/dandelion_01_nor_gl_1k.exr",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/dandelion_01/dandelion_01_nor_gl_1k.exr",
+        "md5": "9333f9f8971271cd1fbcbebfb8f37a8d",
+        "sha256": "c31ff18d9c53b95dda567b621b5dcd71a268f44ad30fef975d08bd3bf8cc1479",
+        "size": 1082158
+      },
+      {
+        "file": "dandelion_01/textures/dandelion_01_diff_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dandelion_01/dandelion_01_diff_1k.jpg",
+        "md5": "3516eea45aea05ed60188266abf68323",
+        "sha256": "17e49d535dfce890e539038a80eaa77d90dab5f1781350266dd8f736ee7370d6",
+        "size": 470035
+      },
+      {
+        "file": "dandelion_01/textures/dandelion_01_rough_1k.exr",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/dandelion_01/dandelion_01_rough_1k.exr",
+        "md5": "9fc1f130ee33497abaace39378606e2d",
+        "sha256": "6d9cbf9118fb98d264eece432e40263a7b20e5bbf7799749e13a7d34f6ed2872",
+        "size": 411740
+      }
+    ]
+  }
+]

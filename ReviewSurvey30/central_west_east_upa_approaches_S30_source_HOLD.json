@@ -1,0 +1,108 @@
+{
+  "status": "SOURCE_ONLY_S30_CURRENT_APPROACH_FIXTURES_HOLD",
+  "rows": [
+    {
+      "label": "CentralWest",
+      "pano": "LM6OU_QqCmb4zG4dPq2PhA",
+      "gps": [
+        54.0491904,
+        37.16795
+      ],
+      "heading": 80,
+      "xy": [
+        -239.0686781102958,
+        -12.199128987184375
+      ],
+      "yaw": -10,
+      "pitch": 0,
+      "local_relief_face": 4538,
+      "local_relief_z": -5.065973061369297,
+      "highest_source_role": "shared Asphalt_Roads",
+      "shared_face": 2707,
+      "expected_floor": -4.931296526,
+      "expected_eye_m": -2.3312965259999996,
+      "source_url_fov_nominal": 90,
+      "eye_clearance_m": 2.6
+    },
+    {
+      "label": "CentralEast",
+      "pano": "LnyZ2s8f8NFgzeu8wM3tpQ",
+      "gps": [
+        54.0506783,
+        37.1758857
+      ],
+      "heading": 76,
+      "xy": [
+        280.7059270619412,
+        153.41295148966665
+      ],
+      "yaw": -14,
+      "pitch": 0,
+      "local_relief_face": 141401,
+      "local_relief_z": -18.558974591663603,
+      "highest_source_role": "StreetSurface10/Tarmac",
+      "current_face": 2785,
+      "expected_floor": -18.342167538892983,
+      "optional_same_station_headings": [
+        285,
+        345
+      ],
+      "expected_eye_m": -15.742167538892984,
+      "source_url_fov_nominal": 90,
+      "eye_clearance_m": 2.6
+    },
+    {
+      "label": "BridgeWest",
+      "pano": "SBxVkK_j-3VCYpm4x1OgEw",
+      "gps": [
+        54.0508759,
+        37.1797242
+      ],
+      "heading": 104,
+      "xy": [
+        532.1210286852411,
+        175.4070015621028
+      ],
+      "yaw": 14,
+      "pitch": 0,
+      "local_relief_face": 132838,
+      "local_relief_z": -27.79075343759255,
+      "highest_source_role": "StreetSurface10/Tarmac",
+      "current_face": 1847,
+      "expected_floor": -27.58228237636427,
+      "source_nearest_deck_m": 1.674,
+      "expected_eye_m": -24.982282376364267,
+      "source_url_fov_nominal": 90,
+      "eye_clearance_m": 2.6
+    },
+    {
+      "label": "BridgeEast",
+      "pano": "TNKcev4MDNVYDnM6fJi4UQ",
+      "gps": [
+        54.0505175,
+        37.1811213
+      ],
+      "heading": 284,
+      "xy": [
+        623.6286588735869,
+        135.51495932587886
+      ],
+      "yaw": -166,
+      "pitch": 0,
+      "local_relief_face": 149093,
+      "local_relief_z": -29.379827854179457,
+      "highest_source_role": "shared Asphalt_Roads",
+      "shared_face": 11571,
+      "expected_floor": -29.219449835,
+      "source_nearest_deck_m": 5.163,
+      "expected_eye_m": -26.619449834999998,
+      "source_url_fov_nominal": 90,
+      "eye_clearance_m": 2.6
+    }
+  ],
+  "source_date": "2013-09",
+  "candidate_static_source": "Survey30 StreetSurface current hash 402a3bb91f954b9a81e56744399dfd2e946748b3815c2aad47b37a2f2110fbd8, inherited Relief exact protected; source current local triangle intersections independently computed; shared Asphalt authored source previous exact hash554661f206b6f7ebd69a88b8e4efaa578370ccfc53feec605284c320fee0e84a, actual local FBX SHA23cc945039e112394765abf3058f564779af5d30a87b34deca98d487eed9299e",
+  "source_limit": "All historical direct GPS; source optics nominal only. West/BridgeEast native top expected shared Asphalt, not raw DEM; neither bridge GPS is on deck, no projected deck ray. Use actual native BlockAll + stationary sphere and eye +2.6, floor within1m. No driving/geometry changes. Same-station East h285/h345 not independent triangulation.",
+  "prior_fixture_sha256": "a875e3b1479c080ef66211ba4bf89ee15f28eee6d49e67fcc29432887f20f858",
+  "no_runtime": true
+}

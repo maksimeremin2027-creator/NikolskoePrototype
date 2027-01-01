@@ -1,0 +1,283 @@
+{
+  "verified_gallery_report_sha256": "524034a0b62acdab8e95d3b12c729215eaf3e126030cc8962f9b569f8a3385ea",
+  "verified_gallery_manifest_sha256": "26d23853b8d549339f6def80682db36ceb4f97d4b820a265d2ef4b6d674773ae",
+  "camera_count": 23,
+  "rows": [
+    {
+      "region": "Клуб / река",
+      "n": 1,
+      "center": [
+        -86.32868213953901,
+        -23.41876586631156
+      ],
+      "clearance_m": 45.0,
+      "source_seq": 27,
+      "source_kind": "satellite_approx",
+      "count": 17
+    },
+    {
+      "region": "Клуб / река",
+      "n": 2,
+      "center": [
+        -82.14399779860527,
+        -36.63411791668549
+      ],
+      "clearance_m": 45.0,
+      "source_seq": 28,
+      "source_kind": "satellite_approx",
+      "count": 17
+    },
+    {
+      "region": "Клуб / река",
+      "n": 3,
+      "center": [
+        -47.79539610665656,
+        -25.139555411450015
+      ],
+      "clearance_m": 45.0,
+      "source_seq": 29,
+      "source_kind": "satellite_approx",
+      "count": 17
+    },
+    {
+      "region": "Клуб / река",
+      "n": 4,
+      "center": [
+        -11.511320596455631,
+        -25.7394943277053
+      ],
+      "clearance_m": 45.0,
+      "source_seq": 30,
+      "source_kind": "satellite_approx",
+      "count": 17
+    },
+    {
+      "region": "Клуб / река",
+      "n": 5,
+      "center": [
+        -26.972186751904612,
+        -88.29008298755754
+      ],
+      "clearance_m": 51.89,
+      "source_seq": 31,
+      "source_kind": "satellite_approx",
+      "count": 17
+    },
+    {
+      "region": "Клуб / река",
+      "n": 6,
+      "center": [
+        34.16913643727446,
+        -270.6548176973052
+      ],
+      "clearance_m": 48.554,
+      "source_seq": 32,
+      "source_kind": "satellite_approx",
+      "count": 17
+    },
+    {
+      "region": "Клуб / река",
+      "n": 7,
+      "center": [
+        27.532196943355224,
+        -249.48665756162842
+      ],
+      "clearance_m": 45.0,
+      "source_seq": 33,
+      "source_kind": "satellite_approx",
+      "count": 17
+    },
+    {
+      "region": "Клуб / река",
+      "n": 8,
+      "center": [
+        281.9844532526992,
+        -140.71071973777734
+      ],
+      "clearance_m": 45.0,
+      "source_seq": 34,
+      "source_kind": "satellite_approx",
+      "count": 17
+    },
+    {
+      "region": "Клуб / река",
+      "n": 9,
+      "center": [
+        3.8729125856370756,
+        -269.1399441064278
+      ],
+      "clearance_m": 45.0,
+      "source_seq": 35,
+      "source_kind": "satellite_approx",
+      "count": 17
+    },
+    {
+      "region": "СЗ окраина",
+      "n": 1,
+      "center": [
+        -212.58117854071207,
+        372.5631801693085
+      ],
+      "clearance_m": 45.0,
+      "source_seq": 36,
+      "source_kind": "satellite_approx",
+      "count": 6
+    },
+    {
+      "region": "СЗ окраина",
+      "n": 2,
+      "center": [
+        -182.92356280115263,
+        380.3267681875718
+      ],
+      "clearance_m": 45.0,
+      "source_seq": 37,
+      "source_kind": "satellite_approx",
+      "count": 6
+    },
+    {
+      "region": "СЗ окраина",
+      "n": 3,
+      "center": [
+        -152.94500554895205,
+        389.67090029103736
+      ],
+      "clearance_m": 45.0,
+      "source_seq": 38,
+      "source_kind": "satellite_approx",
+      "count": 6
+    },
+    {
+      "region": "СЗ окраина",
+      "n": 4,
+      "center": [
+        -122.19356873445307,
+        396.2490802469808
+      ],
+      "clearance_m": 45.0,
+      "source_seq": 39,
+      "source_kind": "satellite_approx",
+      "count": 6
+    },
+    {
+      "region": "Клуб / река",
+      "n": 10,
+      "center": [
+        146.5733340408732,
+        -321.80322776643374
+      ],
+      "clearance_m": 45.528,
+      "source_seq": 40,
+      "source_kind": "satellite_approx",
+      "count": 17
+    },
+    {
+      "region": "Клуб / река",
+      "n": 11,
+      "center": [
+        165.1263734273189,
+        -392.1641529314584
+      ],
+      "clearance_m": 45.0,
+      "source_seq": 41,
+      "source_kind": "satellite_approx",
+      "count": 17
+    },
+    {
+      "region": "Клуб / река",
+      "n": 12,
+      "center": [
+        161.21874676004037,
+        -412.09459122058394
+      ],
+      "clearance_m": 45.0,
+      "source_seq": 42,
+      "source_kind": "satellite_approx",
+      "count": 17
+    },
+    {
+      "region": "Клуб / река",
+      "n": 13,
+      "center": [
+        187.79139407774574,
+        -354.5438645508763
+      ],
+      "clearance_m": 45.0,
+      "source_seq": 43,
+      "source_kind": "satellite_approx",
+      "count": 17
+    },
+    {
+      "region": "Клуб / река",
+      "n": 14,
+      "center": [
+        -8.876980258790898,
+        -274.77758902607735
+      ],
+      "clearance_m": 45.0,
+      "source_seq": 44,
+      "source_kind": "satellite_approx",
+      "count": 17
+    },
+    {
+      "region": "Клуб / река",
+      "n": 15,
+      "center": [
+        11.622667652384122,
+        -288.89117986227023
+      ],
+      "clearance_m": 45.0,
+      "source_seq": 45,
+      "source_kind": "satellite_approx",
+      "count": 17
+    },
+    {
+      "region": "Клуб / река",
+      "n": 16,
+      "center": [
+        45.760364921221495,
+        -252.9850026717799
+      ],
+      "clearance_m": 45.0,
+      "source_seq": 46,
+      "source_kind": "satellite_approx",
+      "count": 17
+    },
+    {
+      "region": "Клуб / река",
+      "n": 17,
+      "center": [
+        23.51191325514573,
+        -336.9519636712539
+      ],
+      "clearance_m": 53.884,
+      "source_seq": 47,
+      "source_kind": "satellite_approx",
+      "count": 17
+    },
+    {
+      "region": "СЗ окраина",
+      "n": 5,
+      "center": [
+        -226.79757760451398,
+        287.5065341991543
+      ],
+      "clearance_m": 45.0,
+      "source_seq": 48,
+      "source_kind": "satellite_approx",
+      "count": 6
+    },
+    {
+      "region": "СЗ окраина",
+      "n": 6,
+      "center": [
+        -271.26762664643525,
+        245.96716432623947
+      ],
+      "clearance_m": 45.0,
+      "source_seq": 49,
+      "source_kind": "satellite_approx",
+      "count": 6
+    }
+  ]
+}

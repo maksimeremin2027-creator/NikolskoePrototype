@@ -1,0 +1,329 @@
+{
+  "status": "SOURCE_ONLY_SURVEY_MATCHED_CAMERA_QUEUE_HOLD",
+  "historical_source_date": "2013-09",
+  "candidate_static_source_version": "Survey30",
+  "source_sha256": {
+    "GeoSource/Survey30/StreetSurface10.mesh.json": "402a3bb91f954b9a81e56744399dfd2e946748b3815c2aad47b37a2f2110fbd8",
+    "GeoSource/Flight27/Relief10_01.mesh.json": "543c63c2d71af7da4a5f4182b377a3a0fa4a1e77a70a1ee88b8811ec85d3c599",
+    "GeoSource/Flight27/Relief10_11.mesh.json": "12e1d8ab011d55cf6d405a77aa0865d9efa9ef96ee811053b1b06c354a3ab36a",
+    "Saved/Logs/Capture_final.log": "349dd1bd9e0e42032f4b882c20e7bcf1723dec3a474e47e94892ed715a9060ea"
+  },
+  "scopes": {
+    "Selected5": [
+      {
+        "label": "D8_GateReplay",
+        "xy_m": [
+          -115.44,
+          262.55
+        ],
+        "fixed_z_m": -7.4,
+        "yaw": -104.6,
+        "pitch": 0,
+        "expected_floor_m": -9.809465985060342,
+        "expected_floor_face": 1298,
+        "expected_floor_role": "OldPavement",
+        "mode": "exact_old_replay",
+        "nominal_game_fov": 90,
+        "old_raw": "ScreenShot01008.png",
+        "old_sha256": "38fe5c9027284951a0bfa5419adde7d84e610d0802ba57665114c0d03b6bf05e",
+        "old_log": "Saved/Logs/Capture_final.log"
+      },
+      {
+        "label": "Molo020_Replay",
+        "xy_m": [
+          -74.386,
+          152.779
+        ],
+        "fixed_z_m": -7.208,
+        "yaw": -104.5,
+        "pitch": 0,
+        "expected_floor_m": -9.656591526821824,
+        "expected_floor_face": 7884,
+        "expected_floor_role": "MoloPavement13",
+        "mode": "exact_old_replay",
+        "nominal_game_fov": 90,
+        "old_raw": "ScreenShot01007.png",
+        "old_sha256": "75efa2adb0cfc2ea687865656950717e7238b19145be7e9fe3b49a3a372aaa6c",
+        "old_log": "Saved/Logs/Capture_final.log"
+      },
+      {
+        "label": "D8_SourceA",
+        "pano": "a_saFR17IKVE5Ytf6GI8hw",
+        "gps": [
+          54.0516578,
+          37.1698379
+        ],
+        "source_heading": 345.3,
+        "source_pitch": 0,
+        "source_url_fov_nominal": 90,
+        "xy_m": [
+          -115.41449799929202,
+          262.4371015188883
+        ],
+        "yaw": -104.69999999999999,
+        "pitch": 0,
+        "expected_floor_m": -9.810848847607508,
+        "expected_floor_face": 1378,
+        "expected_floor_role": "OldPavement",
+        "eye_clearance_m": 2.6,
+        "mode": "source_native_floor",
+        "approximate_focal": null
+      },
+      {
+        "label": "S29_StartupReplay",
+        "xy_m": [
+          -224.21,
+          223.23
+        ],
+        "fixed_z_m": -4.55,
+        "yaw": -109.18,
+        "pitch": 0,
+        "expected_floor_m": -7.133046039232224,
+        "expected_floor_face": 19248,
+        "expected_floor_role": "OldPavement",
+        "mode": "exact_old_replay",
+        "nominal_game_fov": 102.94,
+        "old_raw": "ScreenShot00997.png",
+        "old_sha256": "48560d7c96d2cbf6e05d2ee8ba8288a454e10004fe57257d2686f96cd1892212",
+        "old_log": "Saved/Logs/Capture_final.log"
+      },
+      {
+        "label": "D2_ExactC",
+        "pano": "zQFXMUupeDpC7eztl9j8bw",
+        "gps": [
+          54.0513295,
+          37.1682134
+        ],
+        "source_heading": 330,
+        "source_pitch": 0,
+        "source_url_fov_nominal": 90,
+        "xy_m": [
+          -221.81643432512394,
+          225.89536751684804
+        ],
+        "yaw": -120,
+        "pitch": 0,
+        "expected_floor_m": -7.119177740289862,
+        "expected_floor_face": 19518,
+        "expected_floor_role": "OldPavement",
+        "eye_clearance_m": 2.6,
+        "mode": "source_native_floor",
+        "approximate_focal": 0.34555598751915273
+      }
+    ],
+    "Molo4": [
+      {
+        "label": "Molo017_Long",
+        "pano": "G7T3IOhYOZHGR8_h2t_trA",
+        "gps": [
+          54.0505032,
+          37.1693747
+        ],
+        "source_heading": 76,
+        "source_pitch": 0,
+        "source_url_fov_nominal": 90,
+        "xy_m": [
+          -145.75329572551593,
+          133.92328464982637
+        ],
+        "yaw": -14,
+        "pitch": 0,
+        "expected_floor_m": -8.374902080351836,
+        "expected_floor_face": 7613,
+        "expected_floor_role": "MoloPavement13",
+        "eye_clearance_m": 2.6,
+        "mode": "source_native_floor",
+        "approximate_focal": null
+      },
+      {
+        "label": "Molo018_Long",
+        "pano": "7lvS8nkxyXUG_kPttMRNkw",
+        "gps": [
+          54.0505677,
+          37.1698097
+        ],
+        "source_heading": 76,
+        "source_pitch": 0,
+        "source_url_fov_nominal": 90,
+        "xy_m": [
+          -117.26154915608342,
+          141.10251658133254
+        ],
+        "yaw": -14,
+        "pitch": 0,
+        "expected_floor_m": -9.192678202758854,
+        "expected_floor_face": 7720,
+        "expected_floor_role": "MoloPavement13",
+        "eye_clearance_m": 2.6,
+        "mode": "source_native_floor",
+        "approximate_focal": null
+      },
+      {
+        "label": "Molo021_Long",
+        "pano": "MWejkUfb9D7wfEUgC8vLKw",
+        "gps": [
+          54.0506973,
+          37.1706147
+        ],
+        "source_heading": 76,
+        "source_pitch": 0,
+        "source_url_fov_nominal": 90,
+        "xy_m": [
+          -64.53544343578302,
+          155.52776399717632
+        ],
+        "yaw": -14,
+        "pitch": 0,
+        "expected_floor_m": -9.825401747569646,
+        "expected_floor_face": 7921,
+        "expected_floor_role": "MoloPavement13",
+        "eye_clearance_m": 2.6,
+        "mode": "source_native_floor",
+        "approximate_focal": null
+      },
+      {
+        "label": "Molo022_Front",
+        "pano": "fjOjGOmOenTid8fp4lUV0Q",
+        "gps": [
+          54.0507557,
+          37.1709267
+        ],
+        "source_heading": 345.5,
+        "source_pitch": 0,
+        "source_url_fov_nominal": 90,
+        "xy_m": [
+          -44.09998382750614,
+          162.02802980775726
+        ],
+        "yaw": -104.5,
+        "pitch": 0,
+        "expected_floor_m": -10.321492355628315,
+        "expected_floor_face": 8002,
+        "expected_floor_role": "MoloPavement13",
+        "eye_clearance_m": 2.6,
+        "mode": "source_native_floor",
+        "approximate_focal": null
+      }
+    ],
+    "Central5": [
+      {
+        "label": "Central2717_A",
+        "pano": "0vY6qcadrgESmCl2cZ2yVg",
+        "gps": [
+          54.0502134,
+          37.1733646
+        ],
+        "source_heading": 163.7,
+        "source_pitch": 0,
+        "source_url_fov_nominal": 90,
+        "xy_m": [
+          115.57824366904454,
+          101.66682862231822
+        ],
+        "yaw": 73.69999999999999,
+        "pitch": 0,
+        "expected_floor_m": -11.740262495337992,
+        "expected_floor_face": 163019,
+        "expected_floor_role": "Relief10_11/Hedge",
+        "eye_clearance_m": 2.6,
+        "mode": "source_native_floor",
+        "approximate_focal": null
+      },
+      {
+        "label": "Central2717_B",
+        "pano": "NWFmreJ2MMjM0mpwHU3SwQ",
+        "gps": [
+          54.0502434,
+          37.1735297
+        ],
+        "source_heading": 195,
+        "source_pitch": 0,
+        "source_url_fov_nominal": 90,
+        "xy_m": [
+          126.392007712282,
+          105.00600626530733
+        ],
+        "yaw": 105,
+        "pitch": 0,
+        "expected_floor_m": -11.227950345443933,
+        "expected_floor_face": 3375,
+        "expected_floor_role": "Tarmac",
+        "eye_clearance_m": 2.6,
+        "mode": "source_native_floor",
+        "approximate_focal": null
+      },
+      {
+        "label": "Central2767_A",
+        "pano": "mP1CN8INifZvmst0k0fKKg",
+        "gps": [
+          54.0503029,
+          37.1738618
+        ],
+        "source_heading": 334,
+        "source_pitch": 0,
+        "source_url_fov_nominal": 90,
+        "xy_m": [
+          148.14398250648554,
+          111.62870858964864
+        ],
+        "yaw": -116,
+        "pitch": 0,
+        "expected_floor_m": -11.107533757611275,
+        "expected_floor_face": 3295,
+        "expected_floor_role": "Tarmac",
+        "eye_clearance_m": 2.6,
+        "mode": "source_native_floor",
+        "approximate_focal": null
+      },
+      {
+        "label": "Central2768_A",
+        "pano": "_CK6Mg7pd_KmtYUsEQt-GA",
+        "gps": [
+          54.0503613,
+          37.1741901
+        ],
+        "source_heading": 334,
+        "source_pitch": 0,
+        "source_url_fov_nominal": 90,
+        "xy_m": [
+          169.64706388273197,
+          118.1289744002296
+        ],
+        "yaw": -116,
+        "pitch": 0,
+        "expected_floor_m": -12.36467904314673,
+        "expected_floor_face": 3211,
+        "expected_floor_role": "Tarmac",
+        "eye_clearance_m": 2.6,
+        "mode": "source_native_floor",
+        "approximate_focal": null
+      },
+      {
+        "label": "Central2768_B",
+        "pano": "Sl_un2uz5sl-5Dwq_vU2oA",
+        "gps": [
+          54.0504222,
+          37.1745187
+        ],
+        "source_heading": 285,
+        "source_pitch": 0,
+        "source_url_fov_nominal": 90,
+        "xy_m": [
+          191.16979473978202,
+          124.90750501474699
+        ],
+        "yaw": -165,
+        "pitch": 0,
+        "expected_floor_m": -14.276708342413023,
+        "expected_floor_face": 3130,
+        "expected_floor_role": "Tarmac",
+        "eye_clearance_m": 2.6,
+        "mode": "source_native_floor",
+        "approximate_focal": null
+      }
+    ]
+  },
+  "source_limit": "All direct source pano identities GPS/heading confirmed by visual_reference; source optical absolute HFOV unknown, nominal URL90 only. Default game nominal90 with actual projection readback unless empirical C focal. Central2717A prior F26 native same position floor\u221211.740237886, eye\u22129.140237886. Native highest collision+sphere required each; S31 floor changed >1m requires re-audit, no silent coercion. Central2767 facade concealed, no inferred hidden details.",
+  "replay_limit": "S29 Capture_final actual log frame0/10/11 and raw PNG SHA exactly same as ReviewSurvey29 labeled files. Older replay is intentional exact game pose (fixed z and nominal game lens), not exact geographic panorama. Selected5 first old D8 and Molo020 for geometry diff, source A/C distinct. Startup old optical preview preserved only as replay, not default production lens. No current Survey30/S31 native output.",
+  "runtime_gate": "Integrator only after explicit authorization, strict fresh native input idle >=600000, no active user UE. Native floor within1m of static, stationary sphere clear, exact XY/Z within5cm and yaw/pitch within.15deg, actual camera projection readback and unique raw PNG hash. First24s warm, later4s settle. Optional normal visible cap60 wall timing windows only, no performance claim until actual, no GPU utilization/internal raster inference. No geometry/vehicle/normal camera changes."
+}

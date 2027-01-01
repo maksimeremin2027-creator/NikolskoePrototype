@@ -1,0 +1,41 @@
+{
+  "Homes10": [
+    91,
+    "BlockAll",
+    "/Game/Nikolskoe/Survey29/Homes10.Homes10"
+  ],
+  "Fences10": [
+    26,
+    "NoCollision",
+    "/Game/Nikolskoe/Survey29/Fences10.Fences10"
+  ],
+  "Gardens10": [
+    19,
+    "NoCollision",
+    "/Game/Nikolskoe/Survey29/Gardens10.Gardens10"
+  ],
+  "Street10": [
+    27,
+    "NoCollision",
+    "/Game/Nikolskoe/Survey29/Street10.Street10"
+  ],
+  "VillageDirt11": [
+    2,
+    "BlockAll",
+    "/Game/Nikolskoe/Survey29/VillageDirt11.VillageDirt11"
+  ],
+  "StreetSurface10": [
+    11,
+    "BlockAll",
+    "/Game/Nikolskoe/Survey29/StreetSurface10.StreetSurface10"
+  ],
+  "Verge10": [
+    3,
+    "NoCollision",
+    "/Game/Nikolskoe/Survey29/Verge10.Verge10"
+  ],
+  "planting": {
+    "removed": 518,
+    "added": 1903
+  }
+}

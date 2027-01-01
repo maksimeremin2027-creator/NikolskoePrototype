@@ -1,0 +1,83 @@
+[
+  {
+    "file": "apple_lod0.glb",
+    "source": "https://tevy.dev/models/apple-tree",
+    "download": "https://tevy.dev/models/apple-tree/v1/lod0.glb",
+    "license": "CC0 1.0",
+    "author": "Tevy",
+    "sha256": "ff3495c993bdc682981760ad5cce0d3794c3d324015895553d60e1a405407adc",
+    "bytes": 3004044
+  },
+  {
+    "file": "apple_lod1.glb",
+    "source": "https://tevy.dev/models/apple-tree",
+    "download": "https://tevy.dev/models/apple-tree/v1/lod1.glb",
+    "license": "CC0 1.0",
+    "author": "Tevy",
+    "sha256": "876b9f6bd373dcbf7beb0bb9ce5aa28c6763908ecd012d1e9d495828c6ec67ec",
+    "bytes": 1200976
+  },
+  {
+    "file": "apple_lod2.glb",
+    "source": "https://tevy.dev/models/apple-tree",
+    "download": "https://tevy.dev/models/apple-tree/v1/lod2.glb",
+    "license": "CC0 1.0",
+    "author": "Tevy",
+    "sha256": "d842a75ff1923e8558f028f36ff1bd48fe9209df06e5932aa30ec946e61ae100",
+    "bytes": 482968
+  },
+  {
+    "file": "wheelbarrow_lod0.glb",
+    "source": "https://tevy.dev/models/wheelbarrow",
+    "download": "https://tevy.dev/models/wheelbarrow/v1/lod0.glb",
+    "license": "CC0 1.0",
+    "author": "Tevy",
+    "sha256": "cb0c3e4a324ec1da17137fde27c60d6f4c7bf42a92d5ec636d36b1aff9566805",
+    "bytes": 476492
+  },
+  {
+    "file": "wheelbarrow_lod1.glb",
+    "source": "https://tevy.dev/models/wheelbarrow",
+    "download": "https://tevy.dev/models/wheelbarrow/v1/lod1.glb",
+    "license": "CC0 1.0",
+    "author": "Tevy",
+    "sha256": "16392757e511c04540fa831207f4d725309da7d06d85d5cf5b3d9bc8c3aaf2f8",
+    "bytes": 169616
+  },
+  {
+    "file": "wheelbarrow_lod2.glb",
+    "source": "https://tevy.dev/models/wheelbarrow",
+    "download": "https://tevy.dev/models/wheelbarrow/v1/lod2.glb",
+    "license": "CC0 1.0",
+    "author": "Tevy",
+    "sha256": "d0a0279bed56b7dc2b87721d7e3de48285b6983701b96ccd0418e1a700873ca6",
+    "bytes": 56648
+  },
+  {
+    "file": "tilled-vegetable-bed_lod0.glb",
+    "source": "https://tevy.dev/models/tilled-vegetable-bed",
+    "download": "https://tevy.dev/models/tilled-vegetable-bed/v1/lod0.glb",
+    "license": "CC0 1.0",
+    "author": "Tevy",
+    "sha256": "fb4a5fb96e230bb90f6dd76874c585c6838448efa9540f656a75c1548f151e6f",
+    "bytes": 1303088
+  },
+  {
+    "file": "tilled-vegetable-bed_lod1.glb",
+    "source": "https://tevy.dev/models/tilled-vegetable-bed",
+    "download": "https://tevy.dev/models/tilled-vegetable-bed/v1/lod1.glb",
+    "license": "CC0 1.0",
+    "author": "Tevy",
+    "sha256": "ffb8f9c0d2d05b6e81d5e726ebb0624cdb5a08356e1e9b7a3de07a9aca0e821d",
+    "bytes": 366072
+  },
+  {
+    "file": "tilled-vegetable-bed_lod2.glb",
+    "source": "https://tevy.dev/models/tilled-vegetable-bed",
+    "download": "https://tevy.dev/models/tilled-vegetable-bed/v1/lod2.glb",
+    "license": "CC0 1.0",
+    "author": "Tevy",
+    "sha256": "d65a848999e16767ff5ef5e7cd5c3d9d5e2a2ebb382eb5f4fd79101fb02f5ecd",
+    "bytes": 106944
+  }
+]

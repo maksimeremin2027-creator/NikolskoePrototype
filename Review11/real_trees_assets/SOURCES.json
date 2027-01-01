@@ -1,0 +1,56 @@
+[
+  {
+    "file": "birch_tree.glb",
+    "source": "https://terraintale.com/library/realistic-surfaces/birch-tree",
+    "download": "https://terraintale.com/library/realistic-surfaces/birch_tree.glb",
+    "license": "CC0 1.0",
+    "author": "TerrainTale; ambientCG; ez-tree by Daniel Greenheck MIT",
+    "sha256": "1bb0935ec5f8d51d859344e34db4a54275f5590da9155f8442dcff888ea67f48",
+    "bytes": 384404
+  },
+  {
+    "file": "oak_tree.glb",
+    "source": "https://terraintale.com/library/realistic-surfaces/oak-tree",
+    "download": "https://terraintale.com/library/realistic-surfaces/oak_tree.glb",
+    "license": "CC0 1.0",
+    "author": "TerrainTale; ambientCG; ez-tree by Daniel Greenheck MIT",
+    "sha256": "c787399f6f61402de82bc7672e7676c48da49a3155239e47ef2fda4f7b7ae3b1",
+    "bytes": 517968
+  },
+  {
+    "file": "CorrugatedSteel002_1K-JPG.zip",
+    "source": "https://ambientcg.com/view?id=CorrugatedSteel002",
+    "download": "https://ambientcg.com/get?file=CorrugatedSteel002_1K-JPG.zip",
+    "license": "CC0 1.0",
+    "author": "ambientCG",
+    "sha256": "862b07f01ea0c285c7e23d80329b43146e7c0c3c642399886fd8d3a93bdddd98",
+    "bytes": 5614977
+  },
+  {
+    "source": "https://polyhaven.com/a/old_planks_02",
+    "license": "CC0 1.0",
+    "source_files": [
+      {
+        "size": 334200,
+        "md5": "c3f0cbe96566c8c0001e325475065fd4",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/old_planks_02/old_planks_02_diff_1k.jpg",
+        "sha256": "fda6019406a61ce5eb0ccb1cb92fd8f196eca6421cb2e118791ffa51ea005d45",
+        "kind": "Diffuse"
+      },
+      {
+        "size": 547245,
+        "md5": "5ec957143f8022e09af2277b93247da5",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/old_planks_02/old_planks_02_nor_dx_1k.jpg",
+        "sha256": "7cc5a378df249ab459ba82c19cebe9d6d326448282cd9a8cfd7b672f0326a114",
+        "kind": "nor_dx"
+      },
+      {
+        "size": 189699,
+        "md5": "c60d656648e02a16558fcf709ca6a38f",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/old_planks_02/old_planks_02_rough_1k.jpg",
+        "sha256": "2f1d087fe0b48d6723273ac1857dad45f6edecc04513c48852a7da4643246061",
+        "kind": "Rough"
+      }
+    ]
+  }
+]

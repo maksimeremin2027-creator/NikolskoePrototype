@@ -1,0 +1,364 @@
+{
+  "status": "SOURCE_ONLY_FUTURE_BATCH_PLAN_HOLD_NO_RUNTIME_AUTHORIZATION",
+  "queue_sha256": "78fd139a841867144702a791819582f50a37187c9caf9893c9937ad2cec0d134",
+  "scope": "SourceBatch8, one standalone guarded session per verified version; F26 baseline then future F27 comparison, never both concurrently",
+  "execution_plan_seconds_runtime": 54.5,
+  "estimated_total_wall_seconds_with_native_startup": {
+    "nominal": 70,
+    "not_a_guarantee": true
+  },
+  "strict_timeout_seconds": 120,
+  "resolution_px": [
+    1280,
+    720
+  ],
+  "mode": "offscreen DX11 FlightQA, same unchanged default game camera lens, actual projection readback, not normal60 benchmark",
+  "poses": [
+    {
+      "label": "D2_A",
+      "scope": "D2AB",
+      "fixture": "ReviewVisual27/d2_ab_qa/D2_AB_fixture.json",
+      "fixture_sha256": "3482a2d208037416278cfa45882b69d4eb8ebaad00c963fb4fec4c09812d1e3f",
+      "fixture_key": "source_pose_A",
+      "pano": "ArdQGMA4TyoOfjjwHXgovw",
+      "source_heading_deg": 314.7,
+      "source_pitch_deg": 0,
+      "game_xy_m": [
+        -202.639,
+        238.551
+      ],
+      "game_yaw_pitch_deg": [
+        -135.3,
+        0
+      ],
+      "expected_top_collision_floor_m": -7.126038943343556,
+      "camera_clearance_m": 2.6
+    },
+    {
+      "label": "D2_B",
+      "scope": "D2AB",
+      "fixture": "ReviewVisual27/d2_ab_qa/D2_AB_fixture.json",
+      "fixture_sha256": "3482a2d208037416278cfa45882b69d4eb8ebaad00c963fb4fec4c09812d1e3f",
+      "fixture_key": "source_pose_B",
+      "pano": "HlpTqeu0qlguGK5Qo0eV5Q",
+      "source_heading_deg": 282,
+      "source_pitch_deg": 0,
+      "game_xy_m": [
+        -188.04552735710902,
+        242.6023863217683
+      ],
+      "game_yaw_pitch_deg": [
+        -168,
+        0
+      ],
+      "expected_top_collision_floor_m": -7.337778788759589,
+      "camera_clearance_m": 2.6
+    },
+    {
+      "label": "Snap004",
+      "scope": "Druzhby04_09",
+      "fixture": "ReviewVisual27/druzhby_pair_qa/Druzhby04_09_fixture.json",
+      "fixture_sha256": "67bdbcf871f60cd682ea20aaf5fed66064eaa5479d3e72eff239972288213279",
+      "fixture_key": "source_pose_A",
+      "pano": "yiiu8OursDoWdSHOwlf8nA",
+      "source_heading_deg": 164.1,
+      "source_pitch_deg": 0,
+      "game_xy_m": [
+        -177.919,
+        244.884
+      ],
+      "game_yaw_pitch_deg": [
+        74.1,
+        0.0
+      ],
+      "expected_top_collision_floor_m": -7.498751555453255,
+      "camera_clearance_m": 2.6
+    },
+    {
+      "label": "Snap009",
+      "scope": "Druzhby04_09",
+      "fixture": "ReviewVisual27/druzhby_pair_qa/Druzhby04_09_fixture.json",
+      "fixture_sha256": "67bdbcf871f60cd682ea20aaf5fed66064eaa5479d3e72eff239972288213279",
+      "fixture_key": "source_pose_B",
+      "pano": "vI4VE91_l4lBSxuaMNeByQ",
+      "source_heading_deg": 345.3,
+      "source_pitch_deg": 0,
+      "game_xy_m": [
+        -94.972,
+        267.835
+      ],
+      "game_yaw_pitch_deg": [
+        -104.7,
+        0.0
+      ],
+      "expected_top_collision_floor_m": -10.364678354305275,
+      "camera_clearance_m": 2.6
+    },
+    {
+      "label": "Snap008",
+      "scope": "Druzhby08_14",
+      "fixture": "ReviewVisual27/source_pair_queue/Druzhby08_14_fixture.json",
+      "fixture_sha256": "91b07704bdb75ca85753832c7b001e6f730645c06afb5c333ff1d8a0339f5f50",
+      "fixture_key": "source_pose_A",
+      "pano": "iRMdk3lkAD837Cne4h4GvA",
+      "source_heading_deg": 164.0,
+      "source_pitch_deg": 0,
+      "game_xy_m": [
+        -105.112,
+        265.22
+      ],
+      "game_yaw_pitch_deg": [
+        74.0,
+        0.0
+      ],
+      "expected_top_collision_floor_m": -10.076768265951301,
+      "camera_clearance_m": 2.6
+    },
+    {
+      "label": "Snap014",
+      "scope": "Druzhby08_14",
+      "fixture": "ReviewVisual27/source_pair_queue/Druzhby08_14_fixture.json",
+      "fixture_sha256": "91b07704bdb75ca85753832c7b001e6f730645c06afb5c333ff1d8a0339f5f50",
+      "fixture_key": "source_pose_B",
+      "pano": "BK2gJS4QE-p4JbMcHgLO2A",
+      "source_heading_deg": 163.9,
+      "source_pitch_deg": 0,
+      "game_xy_m": [
+        -8.999,
+        292.078
+      ],
+      "game_yaw_pitch_deg": [
+        73.9,
+        0.0
+      ],
+      "expected_top_collision_floor_m": -11.489514080502518,
+      "camera_clearance_m": 2.6
+    },
+    {
+      "label": "Snap016",
+      "scope": "Molo16_20",
+      "fixture": "ReviewVisual27/molo_pair_qa/Molo16_20_fixture.json",
+      "fixture_sha256": "7a0f7f3ce8661d2612a530b7fffc57fc57ea842bd778ed472321ba241b3304ab",
+      "fixture_key": "source_pose_A",
+      "pano": "liW28ShsT3BnDmW4gJBh0g",
+      "source_heading_deg": 345.4,
+      "source_pitch_deg": 0,
+      "game_xy_m": [
+        -183.559,
+        123.449
+      ],
+      "game_yaw_pitch_deg": [
+        -104.6,
+        0.0
+      ],
+      "expected_top_collision_floor_m": -7.594235641061109,
+      "camera_clearance_m": 2.6
+    },
+    {
+      "label": "Snap020",
+      "scope": "Molo16_20",
+      "fixture": "ReviewVisual27/molo_pair_qa/Molo16_20_fixture.json",
+      "fixture_sha256": "7a0f7f3ce8661d2612a530b7fffc57fc57ea842bd778ed472321ba241b3304ab",
+      "fixture_key": "source_pose_B",
+      "pano": "Iv6sd0HxbpI0zTNIogkU0Q",
+      "source_heading_deg": 345.5,
+      "source_pitch_deg": 0,
+      "game_xy_m": [
+        -74.386,
+        152.779
+      ],
+      "game_yaw_pitch_deg": [
+        -104.5,
+        0.0
+      ],
+      "expected_top_collision_floor_m": -9.656591526821824,
+      "camera_clearance_m": 2.6
+    }
+  ],
+  "steps": [
+    [
+      1.0,
+      "pose",
+      "D2_A"
+    ],
+    [
+      25.0,
+      "capture",
+      "D2_A"
+    ],
+    [
+      26.0,
+      "pose",
+      "D2_B"
+    ],
+    [
+      29.0,
+      "capture",
+      "D2_B"
+    ],
+    [
+      30.0,
+      "pose",
+      "Snap004"
+    ],
+    [
+      33.0,
+      "capture",
+      "Snap004"
+    ],
+    [
+      34.0,
+      "pose",
+      "Snap009"
+    ],
+    [
+      37.0,
+      "capture",
+      "Snap009"
+    ],
+    [
+      38.0,
+      "pose",
+      "Snap008"
+    ],
+    [
+      41.0,
+      "capture",
+      "Snap008"
+    ],
+    [
+      42.0,
+      "pose",
+      "Snap014"
+    ],
+    [
+      45.0,
+      "capture",
+      "Snap014"
+    ],
+    [
+      46.0,
+      "pose",
+      "Snap016"
+    ],
+    [
+      49.0,
+      "capture",
+      "Snap016"
+    ],
+    [
+      50.0,
+      "pose",
+      "Snap020"
+    ],
+    [
+      53.0,
+      "capture",
+      "Snap020"
+    ],
+    [
+      54.0,
+      "restore_HUD",
+      "One"
+    ],
+    [
+      54.5,
+      "finish",
+      "SOURCE_BATCH8_QA_DONE"
+    ]
+  ],
+  "separate_extension_scope": {
+    "status": "SOURCE_ONLY_FIXTURE_NO_RUNTIME_AUTHORIZATION",
+    "scope": "Druzhby11_12 (separate bounded 2-view batch to avoid extending main8)",
+    "fixture_sha256": "d74864430e1699f5d290a867ffdfba1e7001ead851884128c7d773f652fdcf88",
+    "poses": [
+      {
+        "label": "Snap011",
+        "scope": "Druzhby11_12",
+        "fixture": "ReviewVisual27/source_pair_queue/Druzhby11_12_fixture.json",
+        "fixture_sha256": "d74864430e1699f5d290a867ffdfba1e7001ead851884128c7d773f652fdcf88",
+        "fixture_key": "source_pose_A",
+        "pano": "SWL0kZ6mgwn1a4YCVG-wJw",
+        "source_heading_deg": 165.4,
+        "source_pitch_deg": 0,
+        "game_xy_m": [
+          -74.334,
+          272.499
+        ],
+        "game_yaw_pitch_deg": [
+          75.4,
+          0.0
+        ],
+        "expected_top_collision_floor_m": -10.539232390607694,
+        "camera_clearance_m": 2.6
+      },
+      {
+        "label": "Snap012",
+        "scope": "Druzhby11_12",
+        "fixture": "ReviewVisual27/source_pair_queue/Druzhby11_12_fixture.json",
+        "fixture_sha256": "d74864430e1699f5d290a867ffdfba1e7001ead851884128c7d773f652fdcf88",
+        "fixture_key": "source_pose_B",
+        "pano": "yqLatQHH8wvv3dREb6rcrg",
+        "source_heading_deg": 163.9,
+        "source_pitch_deg": 0,
+        "game_xy_m": [
+          -41.474,
+          280.97
+        ],
+        "game_yaw_pitch_deg": [
+          73.9,
+          0.0
+        ],
+        "expected_top_collision_floor_m": -10.831384830404382,
+        "camera_clearance_m": 2.6
+      }
+    ],
+    "steps": [
+      [
+        1.0,
+        "pose",
+        "Snap011"
+      ],
+      [
+        25.0,
+        "capture",
+        "Snap011"
+      ],
+      [
+        26.0,
+        "pose",
+        "Snap012"
+      ],
+      [
+        29.0,
+        "capture",
+        "Snap012"
+      ],
+      [
+        30.0,
+        "restore_HUD",
+        "One"
+      ],
+      [
+        30.5,
+        "finish",
+        "SOURCE_EXTENSION2_QA_DONE"
+      ]
+    ],
+    "runtime_seconds": 30.5,
+    "strict_timeout_seconds": 90
+  },
+  "safety": [
+    "Do not launch until parent explicitly authorizes batch scope and sole integrator confirms fresh native >=600000ms same-sample Default/no active user UE/RAM>=4GiB.",
+    "Keep strict 250ms input/desktop polling and owned process identity stop; no bypass, no input injection, no user session closure.",
+    "Each pose actual native floor within1m expected upper baked road, stationary sphere clear, +2.6m actual clearance, movement error <5cm, yaw/pitch<.15deg, HUD hidden.",
+    "Actual each capture projection nominal default90, measured HFOV approx106.2, actual viewport same, no camera setting changes.",
+    "First warm24s; 3s settle each remaining, shader compiling/blank frame or native sphere blocked = no fabricated result.",
+    "Verify raw PNG actual SHA+CRC/nonblank, unique labels and ordered actual pose/projection logs; final marker+natural exit for complete scope.",
+    "If guard interrupts, only already captured actual prefix valid individually; no complete batch claim and never force next pose. Resume missing views in separately authorized future smaller scope.",
+    "F26 and F27 paired per-view actual position within5cm, yaw/pitch<.15\u00b0, measured effective HFOV within.6\u00b0, else disclose pose/lens drift. Source GPS/altitude/optics uncertain, no survey/current-day claim."
+  ],
+  "retained_source_template": "Use reviewed source_pair_queue fixture pins and the existing D2/Molo/Druzhby capture-only branch/strict runner mechanism in a future isolated multi-view QA wrapper. No production controls/route change. Do not copy separate runner for each pair when one batch is authorized. The #008/#014 and #011/#012 fixtures remain non-executable until batch source reviewed.",
+  "native_build_output_required": "Current F26 frozen map/pins; F27 future clean native Build+sourceReady and scope-reviewed geometry/receipt pins. No current F27 map or capture.",
+  "schedule_is_plan_only": true
+}

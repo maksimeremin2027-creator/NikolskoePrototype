@@ -1,0 +1,1251 @@
+{
+  "source_date": "September 2013",
+  "source_fov_definition": "https://developers.google.com/maps/documentation/urls/get-started",
+  "candidate": "Flight19 source",
+  "source_index_sha256": "024078a2dc518c3758993637f9a8e203a5cd030f0ab2cf21f066d7661c35f2bc",
+  "counts": {
+    "total": 26,
+    "direct_observed": 26,
+    "inferred_shared": 0,
+    "pending": 0,
+    "large_offset_all_confirmed_or_inferred": 13,
+    "static_safe_direct_large": 13
+  },
+  "qa_only_ranked_top_10": [
+    26,
+    13,
+    1,
+    2,
+    20,
+    3,
+    16,
+    18,
+    10,
+    19
+  ],
+  "records": [
+    {
+      "seq": 1,
+      "id": "1415972753",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0514391,37.1684182&heading=314.7&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0514391,
+        37.1684182
+      ],
+      "existing_actual_camera": [
+        -208.4,
+        238.1,
+        -4.69,
+        -135.3000030517578,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 314.7,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct",
+      "pano_actual_lat_lon": [
+        54.0514432,
+        37.1685062
+      ],
+      "pano_id": "ArdQGMA4TyoOfjjwHXgovw",
+      "qa_camera": [
+        -202.639,
+        238.551,
+        -4.746,
+        -135.3,
+        0.0
+      ],
+      "snap_delta_m": 5.779,
+      "large_offset": true,
+      "ground_height_approx_m": -7.346,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.37,
+      "nearest_mapped_footprint_m": 16.362,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 15.054,
+        "Fences10": 5.867,
+        "Gardens10": 28.758
+      },
+      "rough_tree_envelope_distance_m": 7.138,
+      "road_edge_signed_distance_m": -1.423,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 2,
+      "id": "1415972746",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0514391,37.1684182&heading=168.1&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0514391,
+        37.1684182
+      ],
+      "existing_actual_camera": [
+        -208.4,
+        238.1,
+        -4.69,
+        78.0999984741211,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 168.1,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct separately opened Sep2013; same actual panorama as #001, distinct 168.1 degree heading",
+      "pano_actual_lat_lon": [
+        54.0514432,
+        37.1685062
+      ],
+      "pano_id": "ArdQGMA4TyoOfjjwHXgovw",
+      "qa_camera": [
+        -202.639,
+        238.551,
+        -4.746,
+        78.1,
+        0.0
+      ],
+      "snap_delta_m": 5.779,
+      "large_offset": true,
+      "ground_height_approx_m": -7.346,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.37,
+      "nearest_mapped_footprint_m": 16.362,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 15.054,
+        "Fences10": 5.867,
+        "Gardens10": 28.758
+      },
+      "rough_tree_envelope_distance_m": 7.138,
+      "road_edge_signed_distance_m": -1.423,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 3,
+      "id": "1415972754",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0514766,37.1686623&heading=345.4&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0514766,
+        37.1686623
+      ],
+      "existing_actual_camera": [
+        -192.41,
+        242.27,
+        -4.89,
+        -104.5999984741211,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 345.4,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct",
+      "pano_actual_lat_lon": [
+        54.0514796,
+        37.168729
+      ],
+      "pano_id": "HlpTqeu0qlguGK5Qo0eV5Q",
+      "qa_camera": [
+        -188.046,
+        242.602,
+        -4.96,
+        -104.6,
+        0.0
+      ],
+      "snap_delta_m": 4.377,
+      "large_offset": true,
+      "ground_height_approx_m": -7.56,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.37,
+      "nearest_mapped_footprint_m": 15.584,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 15.194,
+        "Fences10": 4.308,
+        "Gardens10": 32.493
+      },
+      "rough_tree_envelope_distance_m": 4.943,
+      "road_edge_signed_distance_m": -1.664,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 4,
+      "id": "1415972747",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0515123,37.1688951&heading=164.1&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0515123,
+        37.1688951
+      ],
+      "existing_actual_camera": [
+        -177.16,
+        246.24,
+        -5.15,
+        74.0999984741211,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 164.1,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct",
+      "pano_actual_lat_lon": [
+        54.0515001,
+        37.1688836
+      ],
+      "pano_id": "yiiu8OursDoWdSHOwlf8nA",
+      "qa_camera": [
+        -177.919,
+        244.884,
+        -5.13,
+        74.1,
+        0.0
+      ],
+      "snap_delta_m": 1.554,
+      "large_offset": false,
+      "ground_height_approx_m": -7.73,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.369,
+      "nearest_mapped_footprint_m": 16.264,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 14.845,
+        "Fences10": 4.41,
+        "Gardens10": 32.052
+      },
+      "rough_tree_envelope_distance_m": 4.685,
+      "road_edge_signed_distance_m": -1.32,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 5,
+      "id": "1415972755",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0515679,37.1692580&heading=345.4&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0515679,
+        37.169258
+      ],
+      "existing_actual_camera": [
+        -153.4,
+        252.43,
+        -6.15,
+        -104.5999984741211,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 345.4,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct",
+      "pano_actual_lat_lon": [
+        54.0515651,
+        37.169268
+      ],
+      "pano_id": "nsj2627VRSgYlQQT-QVyzQ",
+      "qa_camera": [
+        -152.742,
+        252.119,
+        -6.183,
+        -104.6,
+        0.0
+      ],
+      "snap_delta_m": 0.728,
+      "large_offset": false,
+      "ground_height_approx_m": -8.783,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.375,
+      "nearest_mapped_footprint_m": 16.624,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 16.164,
+        "Fences10": 5.044,
+        "Gardens10": 30.157
+      },
+      "rough_tree_envelope_distance_m": 9.739,
+      "road_edge_signed_distance_m": -1.973,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 6,
+      "id": "1415972748",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0515959,37.1694407&heading=164.1&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0515959,
+        37.1694407
+      ],
+      "existing_actual_camera": [
+        -141.43,
+        255.55,
+        -6.64,
+        74.0999984741211,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 164.1,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct",
+      "pano_actual_lat_lon": [
+        54.0515893,
+        37.1694079
+      ],
+      "pano_id": "1LC4yFcDSSXhP0cSM22udg",
+      "qa_camera": [
+        -143.579,
+        254.813,
+        -6.567,
+        74.1,
+        0.0
+      ],
+      "snap_delta_m": 2.272,
+      "large_offset": true,
+      "ground_height_approx_m": -9.167,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.372,
+      "nearest_mapped_footprint_m": 15.99,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 15.53,
+        "Fences10": 4.496,
+        "Gardens10": 33.14
+      },
+      "rough_tree_envelope_distance_m": 8.768,
+      "road_edge_signed_distance_m": -2.27,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 7,
+      "id": "1415972756",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0516320,37.1696760&heading=345.4&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.051632,
+        37.169676
+      ],
+      "existing_actual_camera": [
+        -126.02,
+        259.56,
+        -7.14,
+        -104.5999984741211,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 345.4,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct",
+      "pano_actual_lat_lon": [
+        54.0516345,
+        37.1696932
+      ],
+      "pano_id": "jY5qU-8RZZLbcHBXLf_N1A",
+      "qa_camera": [
+        -124.892,
+        259.844,
+        -7.174,
+        -104.6,
+        0.0
+      ],
+      "snap_delta_m": 1.163,
+      "large_offset": false,
+      "ground_height_approx_m": -9.774,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.372,
+      "nearest_mapped_footprint_m": 17.22,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 16.66,
+        "Fences10": 4.605,
+        "Gardens10": 32.975
+      },
+      "rough_tree_envelope_distance_m": 5.036,
+      "road_edge_signed_distance_m": -2.427,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 8,
+      "id": "1415972749",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0516737,37.1699479&heading=164.0&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0516737,
+        37.1699479
+      ],
+      "existing_actual_camera": [
+        -108.21,
+        264.2,
+        -7.62,
+        74.0,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 164.0,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct",
+      "pano_actual_lat_lon": [
+        54.0516828,
+        37.1699952
+      ],
+      "pano_id": "iRMdk3lkAD837Cne4h4GvA",
+      "qa_camera": [
+        -105.112,
+        265.22,
+        -7.703,
+        74.0,
+        0.0
+      ],
+      "snap_delta_m": 3.262,
+      "large_offset": true,
+      "ground_height_approx_m": -10.303,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.372,
+      "nearest_mapped_footprint_m": 12.704,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 12.114,
+        "Fences10": 4.193,
+        "Gardens10": 34.629
+      },
+      "rough_tree_envelope_distance_m": 4.102,
+      "road_edge_signed_distance_m": -2.257,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 9,
+      "id": "1415972757",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0517033,37.1701409&heading=345.3&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0517033,
+        37.1701409
+      ],
+      "existing_actual_camera": [
+        -95.57,
+        267.5,
+        -7.98,
+        -104.69999694824219,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 345.3,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct",
+      "pano_actual_lat_lon": [
+        54.0517063,
+        37.17015
+      ],
+      "pano_id": "vI4VE91_l4lBSxuaMNeByQ",
+      "qa_camera": [
+        -94.972,
+        267.835,
+        -7.994,
+        -104.7,
+        0.0
+      ],
+      "snap_delta_m": 0.685,
+      "large_offset": false,
+      "ground_height_approx_m": -10.594,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.369,
+      "nearest_mapped_footprint_m": 13.02,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 12.554,
+        "Fences10": 4.464,
+        "Gardens10": 33.189
+      },
+      "rough_tree_envelope_distance_m": 5.961,
+      "road_edge_signed_distance_m": -2.282,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 10,
+      "id": "1415972758",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0517700,37.1705762&heading=345.2&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.05177,
+        37.1705762
+      ],
+      "existing_actual_camera": [
+        -67.06,
+        274.93,
+        -8.18,
+        -104.80000305175781,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 345.2,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct",
+      "pano_actual_lat_lon": [
+        54.0517709,
+        37.1706322
+      ],
+      "pano_id": "Ij7C2XQfXICcu2Tiox3x1g",
+      "qa_camera": [
+        -63.389,
+        275.026,
+        -8.204,
+        -104.8,
+        0.0
+      ],
+      "snap_delta_m": 3.672,
+      "large_offset": true,
+      "ground_height_approx_m": -10.804,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.375,
+      "nearest_mapped_footprint_m": 13.037,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 12.576,
+        "Fences10": 4.366,
+        "Gardens10": 33.463
+      },
+      "rough_tree_envelope_distance_m": 4.244,
+      "road_edge_signed_distance_m": -1.613,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 11,
+      "id": "1415972752",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0517536,37.1704693&heading=165.4&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0517536,
+        37.1704693
+      ],
+      "existing_actual_camera": [
+        -74.06,
+        273.1,
+        -8.16,
+        75.4000015258789,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 165.4,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct",
+      "pano_actual_lat_lon": [
+        54.0517482,
+        37.1704651
+      ],
+      "pano_id": "SWL0kZ6mgwn1a4YCVG-wJw",
+      "qa_camera": [
+        -74.334,
+        272.499,
+        -8.163,
+        75.4,
+        0.0
+      ],
+      "snap_delta_m": 0.66,
+      "large_offset": false,
+      "ground_height_approx_m": -10.763,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.371,
+      "nearest_mapped_footprint_m": 12.958,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 12.494,
+        "Fences10": 4.31,
+        "Gardens10": 32.411
+      },
+      "rough_tree_envelope_distance_m": 5.811,
+      "road_edge_signed_distance_m": -1.927,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 12,
+      "id": "1415972750",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0518288,37.1709593&heading=163.9&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0518288,
+        37.1709593
+      ],
+      "existing_actual_camera": [
+        -41.97,
+        281.47,
+        -8.45,
+        73.9000015258789,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 163.9,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct",
+      "pano_actual_lat_lon": [
+        54.0518243,
+        37.1709668
+      ],
+      "pano_id": "yqLatQHH8wvv3dREb6rcrg",
+      "qa_camera": [
+        -41.474,
+        280.97,
+        -8.455,
+        73.9,
+        0.0
+      ],
+      "snap_delta_m": 0.705,
+      "large_offset": false,
+      "ground_height_approx_m": -11.055,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.371,
+      "nearest_mapped_footprint_m": 15.023,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 14.405,
+        "Fences10": 4.083,
+        "Gardens10": 31.305
+      },
+      "rough_tree_envelope_distance_m": 4.29,
+      "road_edge_signed_distance_m": -1.84,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 13,
+      "id": "1415972759",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0518684,37.1712176&heading=345.2&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0518684,
+        37.1712176
+      ],
+      "existing_actual_camera": [
+        -25.05,
+        285.87,
+        -8.77,
+        -104.80000305175781,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 345.2,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct",
+      "pano_actual_lat_lon": [
+        54.0518876,
+        37.1713028
+      ],
+      "pano_id": "Y_1KuJpn62-IPsKcjsLr_Q",
+      "qa_camera": [
+        -19.466,
+        288.015,
+        -8.9,
+        -104.8,
+        0.0
+      ],
+      "snap_delta_m": 5.982,
+      "large_offset": true,
+      "ground_height_approx_m": -11.5,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.374,
+      "nearest_mapped_footprint_m": 12.924,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 12.465,
+        "Fences10": 3.722,
+        "Gardens10": 33.586
+      },
+      "rough_tree_envelope_distance_m": 3.392,
+      "road_edge_signed_distance_m": -1.791,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 14,
+      "id": "1415972751",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0519064,37.1714659&heading=163.9&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0519064,
+        37.1714659
+      ],
+      "existing_actual_camera": [
+        -8.78,
+        290.11,
+        -9.1,
+        73.9000015258789,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 163.9,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct",
+      "pano_actual_lat_lon": [
+        54.0519241,
+        37.1714626
+      ],
+      "pano_id": "BK2gJS4QE-p4JbMcHgLO2A",
+      "qa_camera": [
+        -8.999,
+        292.078,
+        -9.103,
+        73.9,
+        0.0
+      ],
+      "snap_delta_m": 1.98,
+      "large_offset": false,
+      "ground_height_approx_m": -11.703,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.375,
+      "nearest_mapped_footprint_m": 11.85,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 10.619,
+        "Fences10": 2.736,
+        "Gardens10": 30.693
+      },
+      "rough_tree_envelope_distance_m": 4.418,
+      "road_edge_signed_distance_m": -0.498,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 15,
+      "id": "1415972760",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0519378,37.1716704&heading=345.2&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0519378,
+        37.1716704
+      ],
+      "existing_actual_camera": [
+        4.61,
+        293.6,
+        -9.29,
+        -104.80000305175781,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 345.2,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct",
+      "pano_actual_lat_lon": [
+        54.0519359,
+        37.1716755
+      ],
+      "pano_id": "3kUgD294pJAabssCzQjDog",
+      "qa_camera": [
+        4.945,
+        293.391,
+        -9.29,
+        -104.8,
+        0.0
+      ],
+      "snap_delta_m": 0.395,
+      "large_offset": false,
+      "ground_height_approx_m": -11.89,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.368,
+      "nearest_mapped_footprint_m": 13.039,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 12.573,
+        "Fences10": 3.947,
+        "Gardens10": 33.471
+      },
+      "rough_tree_envelope_distance_m": 3.284,
+      "road_edge_signed_distance_m": -2.157,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 16,
+      "id": "1415972732",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0504337,37.1688482&heading=345.4&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0504337,
+        37.1688482
+      ],
+      "existing_actual_camera": [
+        -180.23,
+        126.19,
+        -5.19,
+        -104.5999984741211,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 345.4,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct agent3 browser resolved Sep2013",
+      "pano_actual_lat_lon": [
+        54.0504091,
+        37.1687975
+      ],
+      "pano_id": "liW28ShsT3BnDmW4gJBh0g",
+      "qa_camera": [
+        -183.559,
+        123.449,
+        -5.148,
+        -104.6,
+        0.0
+      ],
+      "snap_delta_m": 4.312,
+      "large_offset": true,
+      "ground_height_approx_m": -7.748,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.435,
+      "nearest_mapped_footprint_m": 15.358,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 14.992,
+        "Fences10": 5.716,
+        "Gardens10": 29.714
+      },
+      "rough_tree_envelope_distance_m": 5.439,
+      "road_edge_signed_distance_m": -0.039,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 17,
+      "id": "1415972733",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0505130,37.1693663&heading=345.4&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.050513,
+        37.1693663
+      ],
+      "existing_actual_camera": [
+        -146.3,
+        135.02,
+        -5.9,
+        -104.5999984741211,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 345.4,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct agent3 browser resolved Sep2013",
+      "pano_actual_lat_lon": [
+        54.0505032,
+        37.1693747
+      ],
+      "pano_id": "G7T3IOhYOZHGR8_h2t_trA",
+      "qa_camera": [
+        -145.753,
+        133.923,
+        -5.923,
+        -104.6,
+        0.0
+      ],
+      "snap_delta_m": 1.225,
+      "large_offset": false,
+      "ground_height_approx_m": -8.523,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.44,
+      "nearest_mapped_footprint_m": 15.632,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 15.266,
+        "Fences10": 5.138,
+        "Gardens10": 29.427
+      },
+      "rough_tree_envelope_distance_m": 3.722,
+      "road_edge_signed_distance_m": -0.653,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 18,
+      "id": "1415972734",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0505878,37.1698563&heading=345.5&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0505878,
+        37.1698563
+      ],
+      "existing_actual_camera": [
+        -114.21,
+        143.34,
+        -6.75,
+        -104.5,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 345.5,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct agent3 browser resolved Sep2013",
+      "pano_actual_lat_lon": [
+        54.0505677,
+        37.1698097
+      ],
+      "pano_id": "7lvS8nkxyXUG_kPttMRNkw",
+      "qa_camera": [
+        -117.262,
+        141.103,
+        -6.738,
+        -104.5,
+        0.0
+      ],
+      "snap_delta_m": 3.784,
+      "large_offset": true,
+      "ground_height_approx_m": -9.338,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.442,
+      "nearest_mapped_footprint_m": 15.449,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 15.084,
+        "Fences10": 2.912,
+        "Gardens10": 31.314
+      },
+      "rough_tree_envelope_distance_m": 2.945,
+      "road_edge_signed_distance_m": -0.444,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 19,
+      "id": "1415972738",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0506258,37.1701053&heading=165.5&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0506258,
+        37.1701053
+      ],
+      "existing_actual_camera": [
+        -97.9,
+        147.56,
+        -6.93,
+        75.5,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 165.5,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct agent3 browser resolved Sep2013",
+      "pano_actual_lat_lon": [
+        54.050623,
+        37.170156
+      ],
+      "pano_id": "bRiskUzNEjphYW5jRd0TTQ",
+      "qa_camera": [
+        -94.579,
+        147.258,
+        -6.984,
+        75.5,
+        0.0
+      ],
+      "snap_delta_m": 3.334,
+      "large_offset": true,
+      "ground_height_approx_m": -9.584,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.436,
+      "nearest_mapped_footprint_m": 15.648,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 15.283,
+        "Fences10": 2.811,
+        "Gardens10": 31.198
+      },
+      "rough_tree_envelope_distance_m": 8.159,
+      "road_edge_signed_distance_m": -0.721,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 20,
+      "id": "1415972735",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0506683,37.1703849&heading=345.5&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0506683,
+        37.1703849
+      ],
+      "existing_actual_camera": [
+        -79.59,
+        152.3,
+        -7.14,
+        -104.5,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 345.5,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct agent3 browser resolved Sep2013",
+      "pano_actual_lat_lon": [
+        54.0506726,
+        37.1704643
+      ],
+      "pano_id": "Iv6sd0HxbpI0zTNIogkU0Q",
+      "qa_camera": [
+        -74.386,
+        152.779,
+        -7.208,
+        -104.5,
+        0.0
+      ],
+      "snap_delta_m": 5.226,
+      "large_offset": true,
+      "ground_height_approx_m": -9.808,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.442,
+      "nearest_mapped_footprint_m": 15.54,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 15.174,
+        "Fences10": 3.325,
+        "Gardens10": 30.487
+      },
+      "rough_tree_envelope_distance_m": 7.42,
+      "road_edge_signed_distance_m": -1.008,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 21,
+      "id": "1415972739",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0507070,37.1706388&heading=165.5&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.050707,
+        37.1706388
+      ],
+      "existing_actual_camera": [
+        -62.96,
+        156.61,
+        -7.42,
+        75.5,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 165.5,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct additional browser resolved Sep2013",
+      "pano_actual_lat_lon": [
+        54.0506973,
+        37.1706147
+      ],
+      "pano_id": "MWejkUfb9D7wfEUgC8vLKw",
+      "qa_camera": [
+        -64.535,
+        155.528,
+        -7.38,
+        75.5,
+        0.0
+      ],
+      "snap_delta_m": 1.911,
+      "large_offset": false,
+      "ground_height_approx_m": -9.98,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.436,
+      "nearest_mapped_footprint_m": 15.933,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 15.505,
+        "Fences10": 3.359,
+        "Gardens10": 30.937
+      },
+      "rough_tree_envelope_distance_m": 3.954,
+      "road_edge_signed_distance_m": -1.202,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 22,
+      "id": "1415972736",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0507473,37.1709038&heading=345.5&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0507473,
+        37.1709038
+      ],
+      "existing_actual_camera": [
+        -45.6,
+        161.1,
+        -7.83,
+        -104.5,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 345.5,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct additional browser resolved Sep2013",
+      "pano_actual_lat_lon": [
+        54.0507557,
+        37.1709267
+      ],
+      "pano_id": "fjOjGOmOenTid8fp4lUV0Q",
+      "qa_camera": [
+        -44.1,
+        162.028,
+        -7.876,
+        -104.5,
+        0.0
+      ],
+      "snap_delta_m": 1.764,
+      "large_offset": false,
+      "ground_height_approx_m": -10.476,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.44,
+      "nearest_mapped_footprint_m": 14.89,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 14.52,
+        "Fences10": 3.476,
+        "Gardens10": 31.611
+      },
+      "rough_tree_envelope_distance_m": 7.005,
+      "road_edge_signed_distance_m": -1.324,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 23,
+      "id": "1415972740",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0507793,37.1711139&heading=165.5&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0507793,
+        37.1711139
+      ],
+      "existing_actual_camera": [
+        -31.84,
+        164.66,
+        -8.23,
+        75.5,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 165.5,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct additional browser resolved Sep2013",
+      "pano_actual_lat_lon": [
+        54.0507841,
+        37.1710837
+      ],
+      "pano_id": "9wjjpU4OYw370aaKDMVTTA",
+      "qa_camera": [
+        -33.817,
+        165.189,
+        -8.194,
+        75.5,
+        0.0
+      ],
+      "snap_delta_m": 2.046,
+      "large_offset": true,
+      "ground_height_approx_m": -10.794,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.437,
+      "nearest_mapped_footprint_m": 14.678,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 14.31,
+        "Fences10": 3.167,
+        "Gardens10": 29.258
+      },
+      "rough_tree_envelope_distance_m": 3.272,
+      "road_edge_signed_distance_m": -0.839,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 24,
+      "id": "1415972737",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0508249,37.1714131&heading=345.5&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0508249,
+        37.1714131
+      ],
+      "existing_actual_camera": [
+        -12.24,
+        169.73,
+        -8.62,
+        -104.5,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 345.5,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct final browser resolved Sep2013; heading345.5 pitch0 hfov90",
+      "pano_actual_lat_lon": [
+        54.0508348,
+        37.1714102
+      ],
+      "pano_id": "KERAV-MJxHFoiCox-acyyg",
+      "qa_camera": [
+        -12.432,
+        170.832,
+        -8.62,
+        -104.5,
+        0.0
+      ],
+      "snap_delta_m": 1.119,
+      "large_offset": false,
+      "ground_height_approx_m": -11.22,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.445,
+      "nearest_mapped_footprint_m": 14.257,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 13.875,
+        "Fences10": 2.865,
+        "Gardens10": 30.207
+      },
+      "rough_tree_envelope_distance_m": 12.447,
+      "road_edge_signed_distance_m": -0.733,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 25,
+      "id": "1415972741",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0508543,37.1716062&heading=165.5&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0508543,
+        37.1716062
+      ],
+      "existing_actual_camera": [
+        0.41,
+        173.0,
+        -8.8,
+        75.5,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 165.5,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct final browser resolved Sep2013; same panorama as #026; heading165.5 pitch0 hfov90",
+      "pano_actual_lat_lon": [
+        54.0508584,
+        37.1716026
+      ],
+      "pano_id": "pZpF4hPBrYMEO0eKcqJlGw",
+      "qa_camera": [
+        0.17,
+        173.459,
+        -8.799,
+        75.5,
+        0.0
+      ],
+      "snap_delta_m": 0.518,
+      "large_offset": false,
+      "ground_height_approx_m": -11.399,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.44,
+      "nearest_mapped_footprint_m": 13.296,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 12.931,
+        "Fences10": 3.686,
+        "Gardens10": 28.332
+      },
+      "rough_tree_envelope_distance_m": 6.731,
+      "road_edge_signed_distance_m": -1.347,
+      "static_safe_for_qa": true
+    },
+    {
+      "seq": 26,
+      "id": "1415972742",
+      "source_link": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=54.0508812,37.1717832&heading=71.4&pitch=0&fov=90",
+      "requested_lat_lon": [
+        54.0508812,
+        37.1717832
+      ],
+      "existing_actual_camera": [
+        12.0,
+        176.0,
+        -9.03,
+        -18.600000381469727,
+        -3.0
+      ],
+      "horizontal_fov_deg": 90,
+      "source_heading_deg": 71.4,
+      "source_pitch_deg": 0,
+      "status": "direct observed",
+      "evidence": "direct",
+      "pano_actual_lat_lon": [
+        54.0508584,
+        37.1716026
+      ],
+      "pano_id": "pZpF4hPBrYMEO0eKcqJlGw",
+      "qa_camera": [
+        0.17,
+        173.459,
+        -8.799,
+        -18.6,
+        0.0
+      ],
+      "snap_delta_m": 12.099,
+      "large_offset": true,
+      "ground_height_approx_m": -11.399,
+      "camera_clearance_over_dem_m": 2.6,
+      "actual_old_pose_ground_margin_m": 2.436,
+      "nearest_mapped_footprint_m": 13.296,
+      "nearest_actual_mesh_plan_m": {
+        "Homes10": 12.931,
+        "Fences10": 3.686,
+        "Gardens10": 28.332
+      },
+      "rough_tree_envelope_distance_m": 6.731,
+      "road_edge_signed_distance_m": -1.347,
+      "static_safe_for_qa": true
+    }
+  ],
+  "limits": "Public browser resolved URLs directly checked September 2013, except expressly flagged inferred shared or pending. Height is DEM+2.6m, not a measured camera altitude. Static plan clearance not collision test; integrated actual floor and sphere trace required before view capture. Preserve current N/P route. No images or live edits."
+}

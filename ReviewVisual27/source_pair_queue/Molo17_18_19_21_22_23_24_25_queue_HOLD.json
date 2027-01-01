@@ -1,0 +1,620 @@
+{
+  "status": "SOURCE_ONLY_MOLO_EIGHT_DIRECT_SNAP_QUEUE_HOLD_NO_RUNTIME_AUTHORIZATION",
+  "source_date": "September 2013, all eight exact direct prior pano IDs/GPS/headings freshly reconfirmed by reference agent",
+  "source_alignment_sha256": "55680ae1e2f054f2c2b8e7379d77e31ea448335002204882023c85b6344ca107",
+  "source_alignment_path": "Review13/camera_source_alignment_all/camera_poses_all.json",
+  "F26_source_mesh_sha256": {
+    "Relief10_01.mesh.json": "543c63c2d71af7da4a5f4182b377a3a0fa4a1e77a70a1ee88b8811ec85d3c599",
+    "Relief10_11.mesh.json": "12e1d8ab011d55cf6d405a77aa0865d9efa9ef96ee811053b1b06c354a3ab36a",
+    "Homes10.mesh.json": "c55aa518342c03a2f6f96d3b6d976932f2fc1a74364cef99030bb0728a4f4c14",
+    "Fences10.mesh.json": "a8eb0caa073dd691fe6c61df9ec82529786fd4b2fe94d9bd55486512f8fccd89",
+    "Gardens10.mesh.json": "b1546ba73a3661932aec10b1db0798988edf1e2898ece43fd84af917ab34a60f",
+    "Street10.mesh.json": "c917012e66d53f995a1c0447333951359a9bfda60439186797f222f6e9327d97",
+    "StreetSurface10.mesh.json": "be9bbde33b3830eb182b50c94c72ac66c825b1350d283a4dfa0d836c02555087",
+    "VillageDirt11.mesh.json": "24d735d17a482ab6d0c43827ac34a0cef3fa9a3b6b56b70b3d459deaee83cada"
+  },
+  "F27_source_note": "Current F27 reviewed Homes material-only source geometry exact; final source pin review required before native scope.",
+  "rows": [
+    {
+      "label": "Snap017",
+      "house_id": "1415972733",
+      "direct_pano": "G7T3IOhYOZHGR8_h2t_trA",
+      "actual_GPS_lat_lon": [
+        54.0505032,
+        37.1693747
+      ],
+      "source_heading_deg": 345.4,
+      "source_pitch_deg": 0,
+      "source_URL_HFOV_deg": 90,
+      "source_optics_unknown": true,
+      "source_ALT_unknown": true,
+      "requested_GPS_lat_lon": [
+        54.050513,
+        37.1693663
+      ],
+      "exact_project_XY_m": [
+        -145.75329572545377,
+        133.9232846496541
+      ],
+      "game_XY_m": [
+        -145.753,
+        133.923
+      ],
+      "game_yaw_pitch_deg": [
+        -104.6,
+        0.0
+      ],
+      "prior_source_qa_DEM_pose": [
+        -145.753,
+        133.923,
+        -5.923,
+        -104.6,
+        0.0
+      ],
+      "old_production_route": [
+        -146.3,
+        135.02,
+        -5.9,
+        -104.5999984741211,
+        -3.0
+      ],
+      "baked_relief_floor_m": -8.527901935353805,
+      "baked_road_bank_z_m": -8.469325866447448,
+      "baked_upper_MoloPavement13_z_m": -8.374914963882357,
+      "expected_native_floor_m": -8.374914963882357,
+      "expected_camera_z_m": -5.774914963882358,
+      "clearance_m": 2.6,
+      "static_plan_clearance_m": {
+        "Homes10": 15.266129730485503,
+        "Fences10": 5.138205231401324,
+        "Gardens10": 29.42760956992601,
+        "Street10": 3.6826562434243084,
+        "legacy_grove_proxy": 6.578113379481644
+      },
+      "caution": "Existing static source not collision proof; native actual floor/sphere mandatory",
+      "actual_source_snap_not_yet_captured": true
+    },
+    {
+      "label": "Snap018",
+      "house_id": "1415972734",
+      "direct_pano": "7lvS8nkxyXUG_kPttMRNkw",
+      "actual_GPS_lat_lon": [
+        54.0505677,
+        37.1698097
+      ],
+      "source_heading_deg": 345.5,
+      "source_pitch_deg": 0,
+      "source_URL_HFOV_deg": 90,
+      "source_optics_unknown": true,
+      "source_ALT_unknown": true,
+      "requested_GPS_lat_lon": [
+        54.0505878,
+        37.1698563
+      ],
+      "exact_project_XY_m": [
+        -117.26154915598329,
+        141.10251658115908
+      ],
+      "game_XY_m": [
+        -117.262,
+        141.103
+      ],
+      "game_yaw_pitch_deg": [
+        -104.5,
+        0.0
+      ],
+      "prior_source_qa_DEM_pose": [
+        -117.262,
+        141.103,
+        -6.738,
+        -104.5,
+        0.0
+      ],
+      "old_production_route": [
+        -114.21,
+        143.34,
+        -6.75,
+        -104.5,
+        -3.0
+      ],
+      "baked_relief_floor_m": -9.379517379137933,
+      "baked_road_bank_z_m": -9.286427034752002,
+      "baked_upper_MoloPavement13_z_m": -9.192661541646729,
+      "expected_native_floor_m": -9.192661541646729,
+      "expected_camera_z_m": -6.592661541646729,
+      "clearance_m": 2.6,
+      "static_plan_clearance_m": {
+        "Homes10": 15.083705688192476,
+        "Fences10": 2.912184231809526,
+        "Gardens10": 31.31371533370001,
+        "Street10": 3.382937847828071,
+        "legacy_grove_proxy": 2.94581299327129
+      },
+      "caution": "Existing static source not collision proof; native actual floor/sphere mandatory",
+      "actual_source_snap_not_yet_captured": true
+    },
+    {
+      "label": "Snap019",
+      "house_id": "1415972738",
+      "direct_pano": "bRiskUzNEjphYW5jRd0TTQ",
+      "actual_GPS_lat_lon": [
+        54.050623,
+        37.170156
+      ],
+      "source_heading_deg": 165.5,
+      "source_pitch_deg": 0,
+      "source_URL_HFOV_deg": 90,
+      "source_optics_unknown": true,
+      "source_ALT_unknown": true,
+      "requested_GPS_lat_lon": [
+        54.0506258,
+        37.1701053
+      ],
+      "exact_project_XY_m": [
+        -94.57949895633539,
+        147.25773403551773
+      ],
+      "game_XY_m": [
+        -94.579,
+        147.258
+      ],
+      "game_yaw_pitch_deg": [
+        75.5,
+        0.0
+      ],
+      "prior_source_qa_DEM_pose": [
+        -94.579,
+        147.258,
+        -6.984,
+        75.5,
+        0.0
+      ],
+      "old_production_route": [
+        -97.9,
+        147.56,
+        -6.93,
+        75.5,
+        -3.0
+      ],
+      "baked_relief_floor_m": -9.591249035683086,
+      "baked_road_bank_z_m": -9.529711492598551,
+      "baked_upper_MoloPavement13_z_m": -9.434907062787621,
+      "expected_native_floor_m": -9.434907062787621,
+      "expected_camera_z_m": -6.834907062787622,
+      "clearance_m": 2.6,
+      "static_plan_clearance_m": {
+        "Homes10": 15.28285693520774,
+        "Fences10": 2.8109820348056287,
+        "Gardens10": 31.197990960957735,
+        "Street10": 3.5685737137786995,
+        "legacy_grove_proxy": 8.159285258688103
+      },
+      "caution": "Existing static source not collision proof; native actual floor/sphere mandatory",
+      "actual_source_snap_not_yet_captured": true
+    },
+    {
+      "label": "Snap021",
+      "house_id": "1415972739",
+      "direct_pano": "MWejkUfb9D7wfEUgC8vLKw",
+      "actual_GPS_lat_lon": [
+        54.0506973,
+        37.1706147
+      ],
+      "source_heading_deg": 165.5,
+      "source_pitch_deg": 0,
+      "source_URL_HFOV_deg": 90,
+      "source_optics_unknown": true,
+      "source_ALT_unknown": true,
+      "requested_GPS_lat_lon": [
+        54.050707,
+        37.1706388
+      ],
+      "exact_project_XY_m": [
+        -64.53544343585945,
+        155.52776399700915
+      ],
+      "game_XY_m": [
+        -64.535,
+        155.528
+      ],
+      "game_yaw_pitch_deg": [
+        75.5,
+        0.0
+      ],
+      "prior_source_qa_DEM_pose": [
+        -64.535,
+        155.528,
+        -7.38,
+        75.5,
+        0.0
+      ],
+      "old_production_route": [
+        -62.96,
+        156.61,
+        -7.42,
+        75.5,
+        -3.0
+      ],
+      "baked_relief_floor_m": -9.982712579799744,
+      "baked_road_bank_z_m": -9.920191223313687,
+      "baked_upper_MoloPavement13_z_m": -9.825409988038501,
+      "expected_native_floor_m": -9.825409988038501,
+      "expected_camera_z_m": -7.225409988038502,
+      "clearance_m": 2.6,
+      "static_plan_clearance_m": {
+        "Homes10": 15.505351398791337,
+        "Fences10": 3.3589188736853983,
+        "Gardens10": 30.93699565245467,
+        "Street10": 1.8044134781141354,
+        "legacy_grove_proxy": 5.142867931279119
+      },
+      "caution": "Street10 detail nearest1.804m; native sphere mandatory, do not force",
+      "actual_source_snap_not_yet_captured": true
+    },
+    {
+      "label": "Snap022",
+      "house_id": "1415972736",
+      "direct_pano": "fjOjGOmOenTid8fp4lUV0Q",
+      "actual_GPS_lat_lon": [
+        54.0507557,
+        37.1709267
+      ],
+      "source_heading_deg": 345.5,
+      "source_pitch_deg": 0,
+      "source_URL_HFOV_deg": 90,
+      "source_optics_unknown": true,
+      "source_ALT_unknown": true,
+      "requested_GPS_lat_lon": [
+        54.0507473,
+        37.1709038
+      ],
+      "exact_project_XY_m": [
+        -44.09998382749188,
+        162.02802980784054
+      ],
+      "game_XY_m": [
+        -44.1,
+        162.028
+      ],
+      "game_yaw_pitch_deg": [
+        -104.5,
+        0.0
+      ],
+      "prior_source_qa_DEM_pose": [
+        -44.1,
+        162.028,
+        -7.876,
+        -104.5,
+        0.0
+      ],
+      "old_production_route": [
+        -45.6,
+        161.1,
+        -7.83,
+        -104.5,
+        -3.0
+      ],
+      "baked_relief_floor_m": -10.476253504468787,
+      "baked_road_bank_z_m": -10.416935936418039,
+      "baked_upper_MoloPavement13_z_m": -10.32149124145451,
+      "expected_native_floor_m": -10.32149124145451,
+      "expected_camera_z_m": -7.72149124145451,
+      "clearance_m": 2.6,
+      "static_plan_clearance_m": {
+        "Homes10": 14.51989266955029,
+        "Fences10": 3.4764586866522835,
+        "Gardens10": 31.611049666216395,
+        "Street10": 3.3595558720974084,
+        "legacy_grove_proxy": 8.124469311899421
+      },
+      "caution": "Existing static source not collision proof; native actual floor/sphere mandatory",
+      "actual_source_snap_not_yet_captured": true
+    },
+    {
+      "label": "Snap023",
+      "house_id": "1415972740",
+      "direct_pano": "9wjjpU4OYw370aaKDMVTTA",
+      "actual_GPS_lat_lon": [
+        54.0507841,
+        37.1710837
+      ],
+      "source_heading_deg": 165.5,
+      "source_pitch_deg": 0,
+      "source_URL_HFOV_deg": 90,
+      "source_optics_unknown": true,
+      "source_ALT_unknown": true,
+      "requested_GPS_lat_lon": [
+        54.0507793,
+        37.1711139
+      ],
+      "exact_project_XY_m": [
+        -33.81675575573084,
+        165.18911797587236
+      ],
+      "game_XY_m": [
+        -33.817,
+        165.189
+      ],
+      "game_yaw_pitch_deg": [
+        75.5,
+        0.0
+      ],
+      "prior_source_qa_DEM_pose": [
+        -33.817,
+        165.189,
+        -8.194,
+        75.5,
+        0.0
+      ],
+      "old_production_route": [
+        -31.84,
+        164.66,
+        -8.23,
+        75.5,
+        -3.0
+      ],
+      "baked_relief_floor_m": -10.794191203548149,
+      "baked_road_bank_z_m": -10.737650593072303,
+      "baked_upper_MoloPavement13_z_m": -10.642873612691318,
+      "expected_native_floor_m": -10.642873612691318,
+      "expected_camera_z_m": -8.042873612691318,
+      "clearance_m": 2.6,
+      "static_plan_clearance_m": {
+        "Homes10": 14.309790192885098,
+        "Fences10": 3.1675337132859527,
+        "Gardens10": 29.258375758062872,
+        "Street10": 2.86983055808063,
+        "legacy_grove_proxy": 6.0730691430582295
+      },
+      "caution": "Existing static source not collision proof; native actual floor/sphere mandatory",
+      "actual_source_snap_not_yet_captured": true
+    },
+    {
+      "label": "Snap024",
+      "house_id": "1415972737",
+      "direct_pano": "KERAV-MJxHFoiCox-acyyg",
+      "actual_GPS_lat_lon": [
+        54.0508348,
+        37.1714102
+      ],
+      "source_heading_deg": 345.5,
+      "source_pitch_deg": 0,
+      "source_URL_HFOV_deg": 90,
+      "source_optics_unknown": true,
+      "source_ALT_unknown": true,
+      "requested_GPS_lat_lon": [
+        54.0508249,
+        37.1714131
+      ],
+      "exact_project_XY_m": [
+        -12.431571261791834,
+        170.83232819126246
+      ],
+      "game_XY_m": [
+        -12.432,
+        170.832
+      ],
+      "game_yaw_pitch_deg": [
+        -104.5,
+        0.0
+      ],
+      "prior_source_qa_DEM_pose": [
+        -12.432,
+        170.832,
+        -8.62,
+        -104.5,
+        0.0
+      ],
+      "old_production_route": [
+        -12.24,
+        169.73,
+        -8.62,
+        -104.5,
+        -3.0
+      ],
+      "baked_relief_floor_m": -11.220649398561925,
+      "baked_road_bank_z_m": -11.166593901956253,
+      "baked_upper_MoloPavement13_z_m": -11.071775020808364,
+      "expected_native_floor_m": -11.071775020808364,
+      "expected_camera_z_m": -8.471775020808364,
+      "clearance_m": 2.6,
+      "static_plan_clearance_m": {
+        "Homes10": 13.874828467408149,
+        "Fences10": 2.865198073432284,
+        "Gardens10": 30.207265682282465,
+        "Street10": 5.482207944998819,
+        "legacy_grove_proxy": 16.750559964432817
+      },
+      "caution": "Existing static source not collision proof; native actual floor/sphere mandatory",
+      "actual_source_snap_not_yet_captured": true
+    },
+    {
+      "label": "Snap025",
+      "house_id": "1415972741",
+      "direct_pano": "pZpF4hPBrYMEO0eKcqJlGw",
+      "actual_GPS_lat_lon": [
+        54.0508584,
+        37.1716026
+      ],
+      "source_heading_deg": 165.5,
+      "source_pitch_deg": 0,
+      "source_URL_HFOV_deg": 90,
+      "source_optics_unknown": true,
+      "source_ALT_unknown": true,
+      "requested_GPS_lat_lon": [
+        54.0508543,
+        37.1716062
+      ],
+      "exact_project_XY_m": [
+        0.17029549686437942,
+        173.45914793736378
+      ],
+      "game_XY_m": [
+        0.17,
+        173.459
+      ],
+      "game_yaw_pitch_deg": [
+        75.5,
+        0.0
+      ],
+      "prior_source_qa_DEM_pose": [
+        0.17,
+        173.459,
+        -8.799,
+        75.5,
+        0.0
+      ],
+      "old_production_route": [
+        0.41,
+        173.0,
+        -8.8,
+        75.5,
+        -3.0
+      ],
+      "baked_relief_floor_m": -11.398933841811706,
+      "baked_road_bank_z_m": -11.338532156712265,
+      "baked_upper_MoloPavement13_z_m": -11.243147906178551,
+      "expected_native_floor_m": -11.243147906178551,
+      "expected_camera_z_m": -8.643147906178552,
+      "clearance_m": 2.6,
+      "static_plan_clearance_m": {
+        "Homes10": 12.930818573915287,
+        "Fences10": 3.6859910471947774,
+        "Gardens10": 28.33226584655734,
+        "Street10": 4.818850239843871,
+        "legacy_grove_proxy": 17.263632007902505
+      },
+      "caution": "Existing static source not collision proof; native actual floor/sphere mandatory",
+      "actual_source_snap_not_yet_captured": true
+    }
+  ],
+  "future_bounded_batches": [
+    {
+      "scope": "Molo17_18_19_21",
+      "labels": [
+        "Snap017",
+        "Snap018",
+        "Snap019",
+        "Snap021"
+      ],
+      "steps": [
+        [
+          1.0,
+          "pose",
+          "Snap017"
+        ],
+        [
+          25.0,
+          "capture",
+          "Snap017"
+        ],
+        [
+          26.0,
+          "pose",
+          "Snap018"
+        ],
+        [
+          29.0,
+          "capture",
+          "Snap018"
+        ],
+        [
+          30.0,
+          "pose",
+          "Snap019"
+        ],
+        [
+          33.0,
+          "capture",
+          "Snap019"
+        ],
+        [
+          34.0,
+          "pose",
+          "Snap021"
+        ],
+        [
+          37.0,
+          "capture",
+          "Snap021"
+        ],
+        [
+          38.0,
+          "restore_HUD",
+          "One"
+        ],
+        [
+          38.5,
+          "finish",
+          "SOURCE_MOLO4_QA_DONE"
+        ]
+      ],
+      "runtime_seconds": 38.5
+    },
+    {
+      "scope": "Molo22_23_24_25",
+      "labels": [
+        "Snap022",
+        "Snap023",
+        "Snap024",
+        "Snap025"
+      ],
+      "steps": [
+        [
+          1.0,
+          "pose",
+          "Snap022"
+        ],
+        [
+          25.0,
+          "capture",
+          "Snap022"
+        ],
+        [
+          26.0,
+          "pose",
+          "Snap023"
+        ],
+        [
+          29.0,
+          "capture",
+          "Snap023"
+        ],
+        [
+          30.0,
+          "pose",
+          "Snap024"
+        ],
+        [
+          33.0,
+          "capture",
+          "Snap024"
+        ],
+        [
+          34.0,
+          "pose",
+          "Snap025"
+        ],
+        [
+          37.0,
+          "capture",
+          "Snap025"
+        ],
+        [
+          38.0,
+          "restore_HUD",
+          "One"
+        ],
+        [
+          38.5,
+          "finish",
+          "SOURCE_MOLO4_QA_DONE"
+        ]
+      ],
+      "runtime_seconds": 38.5
+    }
+  ],
+  "strict_timeout_seconds_each": 110,
+  "runtime_gate": "No new runner; reuse queued reviewed source batch mechanism after explicit coordinator authorization. Sole integrator, fresh strict native 600000ms same-sample/no active user UE. Native ray floor within1m expected, stationary sphere clear, +2.6 actual ground margin, pose movement<5cm yaw/pitch<.15\u00b0, default lens actual projection readback same output. No normal route/controls changes, no geometry change, no source optics/altitude claims, no current source snap actual frames. If guard interrupts only actual completed prefix valid; no fake final marker.",
+  "different_heading_same_pano": "#025 shares source pano with #026 but distinct observed heading; do not treat as new location."
+}

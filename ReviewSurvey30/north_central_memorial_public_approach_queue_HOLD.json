@@ -1,0 +1,247 @@
+{
+  "status": "SOURCE_ONLY_NORTH_CENTRAL_AND_PUBLIC_APPROACH_FIXTURES_HOLD",
+  "source_date": "2013-09",
+  "candidate_static_source_version": "Survey30 (Survey31 planned mask-only, same geometry)",
+  "source_mesh_sha256": {
+    "GeoSource/Survey30/StreetSurface10.mesh.json": "402a3bb91f954b9a81e56744399dfd2e946748b3815c2aad47b37a2f2110fbd8",
+    "GeoSource/Flight27/Relief10_11.mesh.json": "12e1d8ab011d55cf6d405a77aa0865d9efa9ef96ee811053b1b06c354a3ab36a",
+    "GeoSource/Flight27/Relief10_01.mesh.json": "543c63c2d71af7da4a5f4182b377a3a0fa4a1e77a70a1ee88b8811ec85d3c599"
+  },
+  "scopes": {
+    "NorthWest3": [
+      {
+        "label": "North2730",
+        "pano": "vAG9dwsQ4RxFNevHMlscbA",
+        "gps": [
+          54.0495017,
+          37.1692683
+        ],
+        "source_heading": 344,
+        "source_pitch": 0,
+        "source_url_fov_nominal": 90,
+        "xy_m": [
+          -152.722311438,
+          22.4504043497
+        ],
+        "ue_yaw_pitch": [
+          -106,
+          0
+        ],
+        "expected_floor_m": -6.07812396746,
+        "expected_eye_m": -3.4781239674599997,
+        "eye_clearance_m": 2.6,
+        "expected_floor_role": "StreetSurface10/Tarmac",
+        "expected_floor_face": 4439,
+        "note": "clear projected house identity"
+      },
+      {
+        "label": "North2731",
+        "pano": "QDpQJHlnCaftuxUc5dqrmA",
+        "gps": [
+          54.049432,
+          37.1689795
+        ],
+        "source_heading": 332,
+        "source_pitch": 0,
+        "source_url_fov_nominal": 90,
+        "xy_m": [
+          -171.6382112293,
+          14.6923816272
+        ],
+        "ue_yaw_pitch": [
+          -118,
+          0
+        ],
+        "expected_floor_m": -5.98742636708,
+        "expected_eye_m": -3.3874263670800002,
+        "eye_clearance_m": 2.6,
+        "expected_floor_role": "StreetSurface10/Tarmac",
+        "expected_floor_face": 4515,
+        "note": "probable house identity"
+      },
+      {
+        "label": "North2743",
+        "pano": "wHd78fPLPStzqWKqvrYe8A",
+        "gps": [
+          54.0498413,
+          37.1712887
+        ],
+        "source_heading": 343,
+        "source_pitch": 0,
+        "source_url_fov_nominal": 90,
+        "xy_m": [
+          -20.3896108207,
+          60.2498952628
+        ],
+        "ue_yaw_pitch": [
+          -107,
+          0
+        ],
+        "expected_floor_m": -7.96780929637,
+        "expected_eye_m": -5.36780929637,
+        "eye_clearance_m": 2.6,
+        "expected_floor_role": "StreetSurface10/Tarmac",
+        "expected_floor_face": 3935,
+        "note": "probable house identity"
+      }
+    ],
+    "NorthMid2": [
+      {
+        "label": "North2744",
+        "pano": "9PzxcGIayNrte0UOuXeh4A",
+        "gps": [
+          54.0499172,
+          37.1717581
+        ],
+        "source_heading": 343,
+        "source_pitch": 0,
+        "source_url_fov_nominal": 90,
+        "xy_m": [
+          10.3552761669,
+          68.6980146991
+        ],
+        "ue_yaw_pitch": [
+          -107,
+          0
+        ],
+        "expected_floor_m": -8.99208847396,
+        "expected_eye_m": -6.392088473960001,
+        "eye_clearance_m": 2.6,
+        "expected_floor_role": "Relief10_11",
+        "expected_floor_face": 176604,
+        "note": "clear house identity; no current projected road at exact source GPS, nearest Tarmac .703469m/shared Asphalt .708471m, do not snap"
+      },
+      {
+        "label": "North2745",
+        "pano": "j4ttlKhA9ncKrvuLMklQlA",
+        "gps": [
+          54.05003,
+          37.172385
+        ],
+        "source_heading": 343,
+        "source_pitch": 0,
+        "source_url_fov_nominal": 90,
+        "xy_m": [
+          51.4161403607,
+          81.2533226346
+        ],
+        "ue_yaw_pitch": [
+          -107,
+          0
+        ],
+        "expected_floor_m": -10.77485645489,
+        "expected_eye_m": -8.17485645489,
+        "eye_clearance_m": 2.6,
+        "expected_floor_role": "Relief10_11",
+        "expected_floor_face": 171668,
+        "note": "clear house identity; no current projected road at exact source GPS, nearest Tarmac .825417m/shared Asphalt .830417m, do not snap"
+      }
+    ],
+    "NorthMemorial2": [
+      {
+        "label": "North2766_Memorial_A",
+        "pano": "0vY6qcadrgESmCl2cZ2yVg",
+        "gps": [
+          54.0502134,
+          37.1733646
+        ],
+        "source_heading": 344,
+        "source_pitch": 0,
+        "source_url_fov_nominal": 90,
+        "xy_m": [
+          115.57824366904454,
+          101.66682862231822
+        ],
+        "ue_yaw_pitch": [
+          -106,
+          0
+        ],
+        "expected_floor_m": -11.740262495337992,
+        "expected_eye_m": -9.140262495337993,
+        "eye_clearance_m": 2.6,
+        "expected_floor_role": "Relief10_11/Hedge",
+        "expected_floor_face": 163019,
+        "note": "same station as 2717A reverse north, historical house and memorial source evidence combined; approximate memorial center XY100.30,118.71; no current model"
+      },
+      {
+        "label": "North2766_Memorial_B",
+        "pano": "NWFmreJ2MMjM0mpwHU3SwQ",
+        "gps": [
+          54.0502434,
+          37.1735297
+        ],
+        "source_heading": 344,
+        "source_pitch": 0,
+        "source_url_fov_nominal": 90,
+        "xy_m": [
+          126.392007712282,
+          105.00600626530733
+        ],
+        "ue_yaw_pitch": [
+          -106,
+          0
+        ],
+        "expected_floor_m": -11.227950345443933,
+        "expected_eye_m": -8.627950345443933,
+        "eye_clearance_m": 2.6,
+        "expected_floor_role": "StreetSurface10/Tarmac",
+        "expected_floor_face": 3375,
+        "note": "same station as 2717B reverse north; independent second source; 2024 public photo corroborates memorial shape, no exact photographer station"
+      }
+    ],
+    "PublicApproach2": [
+      {
+        "label": "West2722_LaneMidpointB",
+        "pano": "rm9PD3y4W0v93ysU73fqew",
+        "gps": [
+          54.0496915,
+          37.1701466
+        ],
+        "source_heading": 180,
+        "source_pitch": 0,
+        "source_url_fov_nominal": 90,
+        "xy_m": [
+          -95.1951826751,
+          43.5762682349
+        ],
+        "ue_yaw_pitch": [
+          90,
+          0
+        ],
+        "expected_floor_m": -6.53924439487,
+        "expected_eye_m": -3.9392443948699998,
+        "eye_clearance_m": 2.6,
+        "expected_floor_role": "StreetSurface10/Tarmac",
+        "expected_floor_face": 4213,
+        "note": "direct historical road and cross-gable; source h180 ray no Track within40m; current mapped mouth6.75m east, h150 ray meets Track at26.2m; do not reorient or translate historical view"
+      },
+      {
+        "label": "East2772_BlockPavingApproach",
+        "pano": "3pSlcdD8YtHLz2Uw2uRHsA",
+        "gps": [
+          54.0507012,
+          37.1760437
+        ],
+        "source_heading": 345,
+        "source_pitch": 0,
+        "source_url_fov_nominal": 90,
+        "xy_m": [
+          291.05465340213163,
+          155.96185708987278
+        ],
+        "ue_yaw_pitch": [
+          -105,
+          0
+        ],
+        "expected_floor_m": -18.7585822093,
+        "expected_eye_m": -16.158582209299997,
+        "eye_clearance_m": 2.6,
+        "expected_floor_role": "StreetSurface10/Tarmac",
+        "expected_floor_face": 2745,
+        "note": "direct source gate/light gray paving; current dedicated path absent. edge depression40.4° exceeds actual game vertical half-angle≈37.02°; separate optional game-only pitch−20, not historical"
+      }
+    ]
+  },
+  "native_requirements": "Immutable direct source GPS and heading; require actual native BlockAll floor ray+stationary sphere, source floor expected only (reject unexplained drift >0.10m). Native camera Z=actual valid floor+2.6. Source p0 nominal90 is URL only; actual UE readback HFOV101.934 at nominal90 1490x906, not calibrated source. Never shift 2744/2745 onto road. No production controls/geometry mutation; no runtime until parent approves separate bounded queue. Existing Eastern2772 is same direct view, avoid duplicate run.",
+  "source_limit": "Street View historical observation only, no source pixels used as assets. No hidden or rear detail claimed. Memorial source approximate center, not surveyed. No launch."
+}

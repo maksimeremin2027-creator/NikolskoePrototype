@@ -1,0 +1,176 @@
+{
+  "status": "SOURCE_ONLY_WESTERN_CENTRAL_HOLD_NO_NATIVE_LAUNCH",
+  "source_date": "2013-09",
+  "candidate_static_source_version": "Survey30 unchanged StreetSurface10 from S29",
+  "source_mesh_sha256": "402a3bb91f954b9a81e56744399dfd2e946748b3815c2aad47b37a2f2110fbd8",
+  "rows": [
+    {
+      "label": "Western_2715",
+      "pano": "YNDqSTBDLvEqDDKuj_zVIw",
+      "gps": [
+        54.0501336,
+        37.1729049
+      ],
+      "xy_m": [
+        85.46868988080746,
+        92.7846160936098
+      ],
+      "source_heading": 163,
+      "source_pitch": 0,
+      "source_url_fov_nominal": 90,
+      "ue_yaw_pitch": [
+        73,
+        0
+      ],
+      "expected_floor_m": -11.279302876168533,
+      "expected_eye_m": -8.679302876168533,
+      "eye_clearance_m": 2.6,
+      "source_top": "Tarmac",
+      "face_id_S30_or_inherited": 3531
+    },
+    {
+      "label": "Western_2716",
+      "pano": "eu0f1Ptkn3MnLLmevqpIHQ",
+      "gps": [
+        54.050001,
+        37.1722286
+      ],
+      "xy_m": [
+        41.17221124901502,
+        78.02545091360871
+      ],
+      "source_heading": 163,
+      "source_pitch": 0,
+      "source_url_fov_nominal": 90,
+      "ue_yaw_pitch": [
+        73,
+        0
+      ],
+      "expected_floor_m": -10.36355008105305,
+      "expected_eye_m": -7.763550081053051,
+      "eye_clearance_m": 2.6,
+      "source_top": "Relief10_11/Hedge",
+      "face_id_S30_or_inherited": 172902,
+      "source_road_equivalence": "HOLD GPS exact current source no road projection",
+      "nearest_Tarmac_m": 0.886293,
+      "nearest_shared_Asphalt_m": 0.891291,
+      "optional_nonhistorical_nearest_road_xy": [
+        40.910643,
+        78.872267
+      ]
+    },
+    {
+      "label": "Western_2719",
+      "pano": "oGc1TW-Nqp_KN78bnHzpvw",
+      "gps": [
+        54.04989,
+        37.1716037
+      ],
+      "xy_m": [
+        0.24234359130035804,
+        65.67049363624824
+      ],
+      "source_heading": 163,
+      "source_pitch": 0,
+      "source_url_fov_nominal": 90,
+      "ue_yaw_pitch": [
+        73,
+        0
+      ],
+      "expected_floor_m": -8.599922075358903,
+      "expected_eye_m": -5.999922075358903,
+      "eye_clearance_m": 2.6,
+      "source_top": "Relief10_11/Hedge",
+      "face_id_S30_or_inherited": 177841,
+      "source_road_equivalence": "HOLD GPS exact current source no road projection",
+      "nearest_Tarmac_m": 0.6115769,
+      "nearest_shared_Asphalt_m": 0.616579,
+      "optional_nonhistorical_nearest_road_xy": [
+        0.061856,
+        66.254831
+      ],
+      "optional_same_station_headings": [
+        232,
+        96
+      ]
+    },
+    {
+      "label": "Western_2720",
+      "pano": "xGxiBaUJDI03MPFO6p9Feg",
+      "gps": [
+        54.0498188,
+        37.1711314
+      ],
+      "xy_m": [
+        -30.69248837318926,
+        57.74551203098541
+      ],
+      "source_heading": 163,
+      "source_pitch": 0,
+      "source_url_fov_nominal": 90,
+      "ue_yaw_pitch": [
+        73,
+        0
+      ],
+      "expected_floor_m": -7.99339435286091,
+      "expected_eye_m": -5.393394352860909,
+      "eye_clearance_m": 2.6,
+      "source_top": "Tarmac",
+      "face_id_S30_or_inherited": 3975
+    },
+    {
+      "label": "Western_2721",
+      "pano": "hAovBGQovndHW7Y13yA0IQ",
+      "gps": [
+        54.0497387,
+        37.1705617
+      ],
+      "xy_m": [
+        -68.00685163886902,
+        48.82990772586126
+      ],
+      "source_heading": 164,
+      "source_pitch": 0,
+      "source_url_fov_nominal": 90,
+      "ue_yaw_pitch": [
+        74,
+        0
+      ],
+      "expected_floor_m": -7.2333814017431,
+      "expected_eye_m": -4.633381401743099,
+      "eye_clearance_m": 2.6,
+      "source_top": "Tarmac",
+      "face_id_S30_or_inherited": 4113,
+      "optional_same_station_headings": [
+        195,
+        254
+      ]
+    },
+    {
+      "label": "Western_2722",
+      "pano": "Nlrd-p0hI1GMK22LZxu6QA",
+      "gps": [
+        54.0496326,
+        37.1698583
+      ],
+      "xy_m": [
+        -114.07833333256175,
+        37.02034946376308
+      ],
+      "source_heading": 164,
+      "source_pitch": 0,
+      "source_url_fov_nominal": 90,
+      "ue_yaw_pitch": [
+        74,
+        0
+      ],
+      "expected_floor_m": -6.194316720980435,
+      "expected_eye_m": -3.594316720980435,
+      "eye_clearance_m": 2.6,
+      "source_top": "Tarmac",
+      "face_id_S30_or_inherited": 4285
+    }
+  ],
+  "source_limit": "Direct pano GPS/heading verified; exact source optics nominal only. 2716/2719 exact GPS currently terrain, not road, projected no shared Asphalt/Track/Dirt; native ray and source equivalence hold, optional nearest road point explicitly nonhistorical. Other four highest local Tarmac above shared Asphalt, no Track/Dirt. Native BlockAll+sphere and eye+2.6 required; no synthetic road or camera translation. No source pixels ingested.",
+  "scope_plan": "Two future three-view bounded groups or one explicitly approved six-view warm session. Priority 2720 roof split /2721 gray wood vs red gable source differences. Same-station heading changes not independent triangulation. No changes to current S30/31 planned controls/mask-only native."
+}

@@ -1,0 +1,182 @@
+"""Build the separate 10% overview map. Original level and vehicle assets are read-only."""
+from pathlib import Path
+src=Path(__file__).resolve().parents[1]/'import_nikolskoe.py'
+def changed(source,name):
+ saved=PROJECT/'Content/Nikolskoe/Flight14'/(name+'.uasset')
+ return not saved.exists() or source.stat().st_mtime>saved.stat().st_mtime
+exec(src.read_text(encoding='utf-8-sig').split('try:\n    manifest=')[0].replace('if existing is not None:', 'if existing is not None and not changed(source,name):'))
+DATA=PROJECT/'GeoSource/Flight14'
+MESHROOT=MATROOT='/Game/Nikolskoe/Flight14'
+LEVEL='/Game/Nikolskoe/Maps/Lvl_Nikolskoe_Flight14'
+LIB.make_directory(MESHROOT)
+unreal.SystemLibrary.execute_console_command(ED.get_editor_world(),'Interchange.FeatureFlags.Import.FBX 0')
+def texture(name):
+ tex=get_asset(MESHROOT+'/'+name)
+ if not tex or changed(DATA/(name+'.png'),name):
+  t=unreal.AssetImportTask()
+  for k,v in dict(filename=str(DATA/(name+'.png')),destination_path=MESHROOT,destination_name=name,automated=True,replace_existing=True,save=True).items():t.set_editor_property(k,v)
+  TOOLS.import_asset_tasks([t])
+  tex=get_asset(MESHROOT+'/'+name)
+ assert tex,name
+ if name in ['T_Area','T_Centre','T_Pointer']:
+  tex.set_editor_property('compression_settings',unreal.TextureCompressionSettings.TC_EDITOR_ICON)
+ tex.set_editor_property('never_stream',True)
+ tex.set_editor_property('srgb',True)
+ LIB.save_loaded_asset(tex,False)
+ return tex
+pbr_cache={}
+def pbr_attach(m, surface):
+ ed=unreal.MaterialEditingLibrary
+ for channel,compression,sampler,prop,out,xy in (
+ ('NormalDX',unreal.TextureCompressionSettings.TC_NORMALMAP,unreal.MaterialSamplerType.SAMPLERTYPE_NORMAL,unreal.MaterialProperty.MP_NORMAL,'RGB',(-900,620)),
+ ('Roughness',unreal.TextureCompressionSettings.TC_MASKS,unreal.MaterialSamplerType.SAMPLERTYPE_MASKS,unreal.MaterialProperty.MP_ROUGHNESS,'R',(-900,810))):
+  key=surface+'_'+channel
+  if key not in pbr_cache:
+   tx=texture('T_PBR_'+key)
+   tx.set_editor_property('srgb',False);tx.set_editor_property('compression_settings',compression)
+   tx.set_editor_property('never_stream',False);assert LIB.save_loaded_asset(tx,False)
+   pbr_cache[key]=tx
+  tx=pbr_cache[key]
+  node=ed.create_material_expression(m,unreal.MaterialExpressionTextureSample,*xy)
+  node.set_editor_property('texture',tx);node.set_editor_property('sampler_type',sampler)
+  assert ed.connect_material_property(node,out,prop)
+def ground_mat(tex):
+ ed=unreal.MaterialEditingLibrary
+ name='M_RiverValley'
+ m=get_asset(MATROOT+'/'+name) or TOOLS.create_asset(name,MATROOT,unreal.Material,unreal.MaterialFactoryNew())
+ ed.delete_all_material_expressions(m)
+ def node(kind,pos,**kwargs):
+  e=ed.create_material_expression(m,getattr(unreal,'MaterialExpression'+kind),*pos)
+  for k,v in kwargs.items():e.set_editor_property(k,v)
+  return e
+ def join(a,b,name):assert ed.connect_material_expressions(a,'',b,name),name
+ pos=node('WorldPosition',(-1200,0))
+ mask=node('ComponentMask',(-980,0),r=True,g=True,b=False,a=False);join(pos,mask,'')
+ mul=node('Multiply',(-750,0),const_b=1/300000);join(mask,mul,'A')
+ add=node('Add',(-550,0),const_b=.5);join(mul,add,'A')
+ sample=node('TextureSample',(-320,0),texture=tex);join(add,sample,'UVs')
+ detail=node('TextureSample',(-310,420),texture=texture('T_Lawn'))
+ product=node('Multiply',(-80,270));join(sample,product,'A');join(detail,product,'B')
+ gain=node('Multiply',(140,200),const_b=1.38);join(product,gain,'A')
+ assert ed.connect_material_property(gain,'',unreal.MaterialProperty.MP_BASE_COLOR)
+ rough=node('Constant',(-320,280),r=.95);assert ed.connect_material_property(rough,'',unreal.MaterialProperty.MP_ROUGHNESS)
+ pbr_attach(m,'Lawn')
+ assert LIB.save_loaded_asset(m,False)
+ return m
+texture('T_Pointer');texture('T_Area');texture('T_Centre');ground=ground_mat(texture('T_Ground'))
+info=json.loads((DATA/'geometry_manifest.json').read_text())
+finish_map={
+ 'Brick':'Brick RedMasonry LightBrick',
+ 'Ribs':'Panel Fir Blue Rust Zinc Pewter Oxide Tile Slate Tin','RedFence':'Wine',
+ 'Lime':'Whitewash Stucco Plaster Ivory Ochre',
+ 'Siding':'Ice Sage Aqua',
+ 'Boards':'Bark','BoardFence':'OldWood PickBlue Wood Larch Timber DR2GreyTimber',
+ 'Leaves':'LeafDark LeafMid LeafPale LeafGreen LeafSun Greens Cabbage',
+ 'Water':'Pond','Asphalt':'Tarmac OldPavement BridgeRoadVisual MoloPavement13 MoloWearPatch13 MoloWearDust13 MoloWearMud13','Gravel':'BaseDirt11 WheelTrack11 Dust Mud Bank Sand Stone BridgeEdgeGrit',
+ 'BridgeConcrete':'BridgeConcretePaint BridgeConcreteWear BridgeConcreteDark'}
+texmaps={t:texture('T_'+t) for t in finish_map}
+def finish_mat(k,v):
+ m=build_mat(k,v)
+ ed=unreal.MaterialEditingLibrary
+ ed.delete_all_material_expressions(m)
+ m.set_editor_property('two_sided',True)
+ if k.startswith('Leaf') or k in ['Bone','Charcoal','Bark']:
+  m.set_editor_property('used_with_instanced_static_meshes',True)
+ def node(cls,x,y):return ed.create_material_expression(m,cls,x,y)
+ tint=node(unreal.MaterialExpressionConstant3Vector,-660,0)
+ tint.set_editor_property('constant',unreal.LinearColor(*[min(1.0,a*1.29) for a in v],1))
+ albedo=tint
+ for t,keys in finish_map.items():
+  if k not in keys.split():continue
+  sample=node(unreal.MaterialExpressionTextureSample,-660,180)
+  sample.set_editor_property('texture',texmaps[t]);prod=node(unreal.MaterialExpressionMultiply,-314,44)
+  assert ed.connect_material_expressions(tint,'',prod,'A')
+  assert ed.connect_material_expressions(sample,'RGB',prod,'B')
+  albedo=prod;break
+ assert ed.connect_material_property(albedo,'',unreal.MaterialProperty.MP_BASE_COLOR)
+ rough=node(unreal.MaterialExpressionConstant,-320,440)
+ rough.set_editor_property('r',.21 if k in ['SkyGlass','Glass','Pond'] else .61 if k in finish_map['Ribs'].split() else .88)
+ assert ed.connect_material_property(rough,'',unreal.MaterialProperty.MP_ROUGHNESS)
+ for surface,keys in finish_map.items():
+  if surface in ('Brick','Ribs','Lime','Asphalt','Gravel','RedFence','BoardFence','BridgeConcrete') and k in keys.split():
+   pbr_attach(m,surface);break
+ assert LIB.save_loaded_asset(m,False)
+ return m
+mats={k:finish_mat(k,v) for k,v in info['materials'].items()}
+extra=[]
+for item in info['meshes']:
+ name=item['name']
+ mesh,center,extent=import_one(name)
+ for index,slot in enumerate(mesh.get_editor_property('static_materials')):
+  key=str(slot.get_editor_property('material_slot_name'))
+  mesh.set_material(index,mats[key])
+ assign_collision(mesh,item['category'])
+ assert LIB.save_loaded_asset(mesh,False)
+ extra.append((mesh,name,item['category']))
+if LIB.does_asset_exist(LEVEL):
+ assert LEV.load_level(LEVEL)
+ prev=[a for a in ACT.get_all_level_actors() if a.get_actor_label().startswith('Flight14_')]
+ if prev:assert ACT.destroy_actors(prev)
+else:assert LEV.new_level(LEVEL,False)
+world=ED.get_editor_world()
+assert 'Lvl_Nikolskoe_Flight14' in world.get_path_name()
+world.get_world_settings().set_editor_property('default_game_mode',unreal.GameModeBase)
+def put(mesh,name,cat):
+ a=spawn(unreal.StaticMeshActor,'Flight14_'+name)
+ comp=a.get_editor_property('static_mesh_component')
+ comp.set_mobility(unreal.ComponentMobility.STATIC)
+ assert comp.set_static_mesh(mesh)
+ if cat=='terrain':
+  for idx in range(comp.get_num_materials()):comp.set_material(idx,ground)
+ comp.set_collision_profile_name('BlockAll' if cat in ['terrain','road','bridge','buildings'] else 'NoCollision')
+for item in json.loads((DATA.parent/'geometry_manifest.json').read_text(encoding='utf-8-sig'))['meshes']:
+ name,cat=item['name'],item['category']
+ if name in ['Terrain_01_01','Terrain_02_01','Terrain_01_02','Terrain_02_02','Dirt_road_Roads','Upa_Bridge_Structure']:continue
+ if cat not in ['terrain','road','bridge','bridge_structure']:continue
+ put(LIB.load_asset('/Game/Nikolskoe/Geo/'+name),name,cat)
+cls=unreal.load_class(None,'/Game/Nikolskoe/Flight10/BP_Canopy10.BP_Canopy10_C')
+assert cls
+for mesh,name,cat in extra:
+ if cat!='canopy':
+  put(mesh,name,cat);continue
+ tree=spawn(cls,'Flight14_'+name)
+ comp=tree.get_component_by_class(unreal.InstancedStaticMeshComponent)
+ comp.modify()
+ comp.set_static_mesh(mesh)
+ comp.set_collision_profile_name('NoCollision')
+ tr=[unreal.Transform(location=[x*100,-y*100,z*100],rotation=unreal.Rotator(yaw=float(yaw)),scale=[sz,sz,sz]) for x,y,z,yaw,sz in info['groves'][name]]
+ comp.add_instances(tr,False,True,False)
+ assert comp.get_instance_count()==len(tr)
+ zup=comp.get_instance_transform(0,True).rotation.rotator()
+ unreal.log('UPRIGHT '+str(zup))
+ assert abs(zup.pitch)<.1 and abs(zup.roll)<.1
+ unreal.log('CANOPY '+str(comp.get_instance_count()))
+exec((PROJECT/'Tools/Flight14/install_real_plants.py').read_text(encoding='utf-8-sig'))
+exec((PROJECT/'Tools/Flight14/install_real_trees.py').read_text(encoding='utf-8-sig'))
+exec((PROJECT/'Tools/Flight14/install_large_shrubs.py').read_text(encoding='utf-8-sig'))
+exec((PROJECT/'Tools/Flight14/install_orchard.py').read_text(encoding='utf-8-sig'))
+spawn_lights()
+for a in ACT.get_all_level_actors():
+ name=a.get_actor_label()
+ if name in ['Sky_Atmosphere','Sun','Sky_Ambient','Fill_Ambient','Horizon_Fog']:
+  a.set_actor_label('Flight14_'+name)
+ if name=='Sun':
+  light=a.get_component_by_class(unreal.DirectionalLightComponent)
+  light.set_editor_property('forward_shading_priority',1)
+  light.set_editor_property('dynamic_shadow_distance_movable_light',57000.0)
+  light.set_editor_property('dynamic_shadow_cascades',4)
+ if name=='Fill_Ambient':a.get_component_by_class(unreal.DirectionalLightComponent).set_editor_property('intensity',.55)
+exec((PROJECT/'Tools/Flight14/install_real_sky.py').read_text(encoding='utf-8-sig'))
+spawn(unreal.PlayerStart,'Flight14_Overview',unreal.Vector(0,44000,38000),unreal.Rotator(pitch=-42,yaw=-90,roll=0))
+exec((PROJECT/'Tools'/DATA.name/'install_real_water.py').read_text(encoding='utf-8-sig'))
+exec((PROJECT/'Tools'/DATA.name/'install_distant_horizon.py').read_text(encoding='utf-8-sig'))
+exec((PROJECT/'Tools/Flight14/install_glass_roof_materials.py').read_text(encoding='utf-8-sig'))
+assert LEV.save_current_level()
+unreal.log('FLIGHT14_LEVEL_SAVED '+world.get_path_name())
+
+
+
+
+
+
+

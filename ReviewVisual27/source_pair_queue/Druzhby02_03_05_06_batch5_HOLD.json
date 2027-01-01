@@ -1,0 +1,312 @@
+{
+  "status": "SOURCE_ONLY_FUTURE_DRUZHBY5_FIXTURE_HOLD_NO_RUNTIME_AUTHORIZATION",
+  "source_date": "September 2013",
+  "source_alignment_sha256": "55680ae1e2f054f2c2b8e7379d77e31ea448335002204882023c85b6344ca107",
+  "source_alignment_path": "Review13/camera_source_alignment_all/camera_poses_all.json",
+  "direct_reference_agent_confirmation": "Current reviewed source IDs, headings and manual #002 alternatives. No downloaded panorama pixels, no optical calibration.",
+  "poses": [
+    {
+      "label": "Snap002_A",
+      "house_id": "1415972746",
+      "pano": "ArdQGMA4TyoOfjjwHXgovw",
+      "actual_GPS_lat_lon": [
+        54.0514432,
+        37.1685062
+      ],
+      "exact_project_XY_m": [
+        -202.638541461749,
+        238.55085078227054
+      ],
+      "game_XY_m": [
+        -202.639,
+        238.551
+      ],
+      "source_heading_deg": 176,
+      "source_pitch_deg": 0,
+      "game_yaw_deg": 86,
+      "source_URL_HFOV_deg": 90,
+      "source_optics_unknown": true,
+      "source_ALT_unknown": true,
+      "expected_native_floor_m": -7.126038943343556,
+      "baked_relief_z_m": -7.346,
+      "clearance_m": 2.6,
+      "expected_camera_z_m": -4.526038943343556,
+      "static_plan_clearance_m": {
+        "Homes10": 15.054,
+        "Fences10": 5.867,
+        "Gardens10": 28.758
+      },
+      "old_production_route": [
+        -208.4,
+        238.1,
+        -4.69,
+        78.0999984741211,
+        -3.0
+      ],
+      "indexed_source_qa_pose": [
+        -202.639,
+        238.551,
+        -4.746,
+        78.1,
+        0.0
+      ],
+      "limit": "Manual alternative h176 independently observed by source agent; same pano A as D2, indexed h168.1 retained as metadata. Existing F26 native floor measured at exact same XY in D2 h314.7, not this new camera capture."
+    },
+    {
+      "label": "Snap002_B",
+      "house_id": "1415972746",
+      "pano": "HlpTqeu0qlguGK5Qo0eV5Q",
+      "actual_GPS_lat_lon": [
+        54.0514796,
+        37.168729
+      ],
+      "exact_project_XY_m": [
+        -188.04552735710902,
+        242.6023863217683
+      ],
+      "game_XY_m": [
+        -188.04552735710902,
+        242.6023863217683
+      ],
+      "source_heading_deg": 204.4,
+      "source_pitch_deg": 0,
+      "game_yaw_deg": 114.39999999999998,
+      "source_URL_HFOV_deg": 90,
+      "source_optics_unknown": true,
+      "source_ALT_unknown": true,
+      "expected_native_floor_m": -7.337778788759589,
+      "baked_relief_z_m": -7.560154195092232,
+      "clearance_m": 2.6,
+      "expected_camera_z_m": -4.73777878875959,
+      "static_plan_clearance_m": {
+        "Homes10": 15.193707841763933,
+        "Fences10": 4.307583082438462,
+        "Gardens10": 32.49276915803531,
+        "Street10": 3.77955816929145
+      },
+      "old_production_route": [
+        -208.4,
+        238.1,
+        -4.69,
+        78.0999984741211,
+        -3.0
+      ],
+      "indexed_source_qa_pose": [
+        -202.639,
+        238.551,
+        -4.746,
+        78.1,
+        0.0
+      ],
+      "limit": "Manual alternative h204.4 same direct source B pano as #003; different heading, native camera untested. Static geometry fallback from B coordinate."
+    },
+    {
+      "label": "Snap003",
+      "house_id": "1415972754",
+      "pano": "HlpTqeu0qlguGK5Qo0eV5Q",
+      "actual_GPS_lat_lon": [
+        54.0514796,
+        37.168729
+      ],
+      "exact_project_XY_m": [
+        -188.04552735710902,
+        242.6023863217683
+      ],
+      "game_XY_m": [
+        -188.046,
+        242.602
+      ],
+      "source_heading_deg": 345.4,
+      "source_pitch_deg": 0,
+      "game_yaw_deg": -104.60000000000002,
+      "source_URL_HFOV_deg": 90,
+      "source_optics_unknown": true,
+      "source_ALT_unknown": true,
+      "expected_native_floor_m": -7.337778788759589,
+      "baked_relief_z_m": -7.560154195092232,
+      "clearance_m": 2.6,
+      "expected_camera_z_m": -4.73777878875959,
+      "static_plan_clearance_m": {
+        "Homes10": 15.194,
+        "Fences10": 4.308,
+        "Gardens10": 32.493
+      },
+      "old_production_route": [
+        -192.41,
+        242.27,
+        -4.89,
+        -104.5999984741211,
+        -3.0
+      ],
+      "indexed_source_qa_pose": [
+        -188.046,
+        242.602,
+        -4.96,
+        -104.6,
+        0.0
+      ],
+      "limit": "Direct indexed source h345.4; source agent re-observed close55 and broad90. Native source snap untested."
+    },
+    {
+      "label": "Snap005",
+      "house_id": "1415972755",
+      "pano": "nsj2627VRSgYlQQT-QVyzQ",
+      "actual_GPS_lat_lon": [
+        54.0515651,
+        37.169268
+      ],
+      "exact_project_XY_m": [
+        -152.74196091818268,
+        252.11904260267934
+      ],
+      "game_XY_m": [
+        -152.742,
+        252.119
+      ],
+      "source_heading_deg": 345.4,
+      "source_pitch_deg": 0,
+      "game_yaw_deg": -104.60000000000002,
+      "source_URL_HFOV_deg": 90,
+      "source_optics_unknown": true,
+      "source_ALT_unknown": true,
+      "expected_native_floor_m": -8.558681981102579,
+      "baked_relief_z_m": -8.784672629527586,
+      "clearance_m": 2.6,
+      "expected_camera_z_m": -5.958681981102579,
+      "static_plan_clearance_m": {
+        "Homes10": 16.164,
+        "Fences10": 5.044,
+        "Gardens10": 30.157
+      },
+      "old_production_route": [
+        -153.4,
+        252.43,
+        -6.15,
+        -104.5999984741211,
+        -3.0
+      ],
+      "indexed_source_qa_pose": [
+        -152.742,
+        252.119,
+        -6.183,
+        -104.6,
+        0.0
+      ],
+      "limit": "Direct indexed source h345.4, broad90 and close55 observed; actual native source snap untested."
+    },
+    {
+      "label": "Snap006",
+      "house_id": "1415972748",
+      "pano": "1LC4yFcDSSXhP0cSM22udg",
+      "actual_GPS_lat_lon": [
+        54.0515893,
+        37.1694079
+      ],
+      "exact_project_XY_m": [
+        -143.57875322839206,
+        254.81264590162084
+      ],
+      "game_XY_m": [
+        -143.579,
+        254.813
+      ],
+      "source_heading_deg": 164.1,
+      "source_pitch_deg": 0,
+      "game_yaw_deg": 74.1,
+      "source_URL_HFOV_deg": 90,
+      "source_optics_unknown": true,
+      "source_ALT_unknown": true,
+      "expected_native_floor_m": -8.940633973467172,
+      "baked_relief_z_m": -9.167273375445198,
+      "clearance_m": 2.6,
+      "expected_camera_z_m": -6.340633973467172,
+      "static_plan_clearance_m": {
+        "Homes10": 15.53,
+        "Fences10": 4.496,
+        "Gardens10": 33.14
+      },
+      "old_production_route": [
+        -141.43,
+        255.55,
+        -6.64,
+        74.0999984741211,
+        -3.0
+      ],
+      "indexed_source_qa_pose": [
+        -143.579,
+        254.813,
+        -6.567,
+        74.1,
+        0.0
+      ],
+      "limit": "Direct indexed source h164.1 broad90; recent source agent close55 corroborated, native source snap untested."
+    }
+  ],
+  "steps": [
+    [
+      1.0,
+      "pose",
+      "Snap002_A"
+    ],
+    [
+      25.0,
+      "capture",
+      "Snap002_A"
+    ],
+    [
+      26.0,
+      "pose",
+      "Snap002_B"
+    ],
+    [
+      29.0,
+      "capture",
+      "Snap002_B"
+    ],
+    [
+      30.0,
+      "pose",
+      "Snap003"
+    ],
+    [
+      33.0,
+      "capture",
+      "Snap003"
+    ],
+    [
+      34.0,
+      "pose",
+      "Snap005"
+    ],
+    [
+      37.0,
+      "capture",
+      "Snap005"
+    ],
+    [
+      38.0,
+      "pose",
+      "Snap006"
+    ],
+    [
+      41.0,
+      "capture",
+      "Snap006"
+    ],
+    [
+      42.0,
+      "restore_HUD",
+      "One"
+    ],
+    [
+      42.5,
+      "finish",
+      "SOURCE_DRUZHBY5_QA_DONE"
+    ]
+  ],
+  "runtime_seconds": 42.5,
+  "strict_timeout_seconds": 110,
+  "mode": "Future F26 baseline and future verified F27 comparison separately, same default game lens/1280x720, native floor+sphere/actual pose/projection required. No normal camera or route changes, no runtime now.",
+  "same_pano_distinct_headings_allowed": true,
+  "hold": "Separate bounded batch only upon explicit parent authorization and sole integrator strict native idle. No new runner, reuse queued source batch mechanism after review. Do not force unsafe or fabricate missing actual frames."
+}
