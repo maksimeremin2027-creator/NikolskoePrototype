@@ -1,0 +1,27 @@
+{
+ "version": "Survey33",
+ "rows": 567,
+ "by_type": {
+  "дом": 180,
+  "крупное здание": 95,
+  "сарай": 94,
+  "забор": 198
+ },
+ "by_status": {
+  "не проверено": 567
+ },
+ "by_confidence": {
+  "низкая": 64,
+  "высокая": 122,
+  "средняя": 381
+ },
+ "by_reference": {
+  "нет": 64,
+  "OSM": 66,
+  "Microsoft ML": 239,
+  "геометрия v33 (Fences10)": 198
+ },
+ "cameras": 56,
+ "trees_from_engine": 0,
+ "tree_note": "instances33.json нет: деревья и кусты находятся только в .umap, их надо выгрузить на ПК с Unreal через Tools/Survey34/dump_instances.py"
+}

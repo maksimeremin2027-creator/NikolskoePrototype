@@ -23,3 +23,6 @@
 /Review*/**/*.jpeg
 /Review*/**/*.png
 /Review*/**/*.webp
+# Survey34: two small comparison plans are part of the review documents
+!ReviewSurvey34/audit/plan_core.png
+!ReviewSurvey34/audit/plan_tile.png
